@@ -173,11 +173,11 @@ function events(s) {
     if (!"HFM".includes(m)) return;
     const y = YEARS[i], a = s.em[i - 1], b = s.em[i], heat = `hot nights ${s.hot[i - 1]} to ${s.hot[i]}`;
     const change = b === null ? "no report followed" : `reported emissions ${b && b / a < .005 ? "down over 99%" : pct(b / a - 1)}`;
-    out.push([y, m === "H" ? "gone" : "held", m === "H" ? `Flagged ${y}, and emissions had collapsed: ${heat}, ${change}.`
-      : m === "F" ? `Flagged ${y}, but emissions had not collapsed: ${heat}, ${change}.` : `Missed ${y}: ${change}, but no flag, with ${heat}.`]);
+    out.push([y, m === "H" ? "gone" : "held", m === "H" ? `Flagged ${y}, and emissions had a big drop: ${heat}, ${change}.`
+      : m === "F" ? `Flagged ${y}, but emissions had no big drop: ${heat}, ${change}.` : `Missed ${y}: ${change}, but no flag, with ${heat}.`]);
   });
   for (const [id, y, a, b, r, c] of fresh) if (id === s.id) out.push([y, r === "fell" ? "gone" : r === "held" ? "held" : "wait",
-    `Flagged ${y} by NOAA-20: hot nights ${a} to ${b}. ` + (r === "pending" ? "Not scored yet." : `Reported emissions ${c > -.26 && c < -.25 ? "−25.1%" : pct(c)}${r === "fell" ? ", a collapse" : ", not a collapse"} (unofficial copy of EPA reports).`)]);
+    `Flagged ${y} by NOAA-20: hot nights ${a} to ${b}. ` + (r === "pending" ? "Not scored yet." : `Reported emissions ${c > -.26 && c < -.25 ? "−25.1%" : pct(c)}${r === "fell" ? ", a big drop" : ", not a big drop"} (unofficial copy of EPA reports).`)]);
   for (const [id, c] of missed) if (id === s.id) out.push([2024, "held", `Missed 2024: reported emissions ${c > -.26 ? "−25.1%" : pct(c)} (unofficial copy of EPA reports), but no NOAA-20 flag.`]);
   return out.sort((a, b) => a[0] - b[0]);
 }
@@ -212,7 +212,7 @@ function pick(id, go) {
 <h4 id="c-h">Hot nights a year, S-NPP satellite</h4>
 <div id="c-box" tabindex="0" role="slider" aria-label="Year in the charts for ${esc(s.name)}" aria-valuemin="2012" aria-valuemax="2025"></div>
 <p class="say-year" id="c-say"></p>
-<p class="small">Bricks between the charts mark flagged years: filled if emissions had collapsed, outlined if not or not yet known. EPA has published nothing after 2023. S-NPP lost 25 nights in 2024, so flags for 2024 and 2025 use NOAA-20, whose counts differ a little.</p>
+<p class="small">Bricks between the charts mark flagged years: filled if emissions fell 25% or more, or no report came, outlined if not or not yet known. EPA has published nothing after 2023. S-NPP lost 25 nights in 2024, so flags for 2024 and 2025 use NOAA-20, whose counts differ a little.</p>
 <details><summary>Numbers as a table</summary><table><thead><tr><th scope="col">Year</th><th scope="col">Hot nights</th><th scope="col">Emissions, tonnes</th></tr></thead><tbody>${YEARS.map((y, i) => `<tr><th scope="row">${y}</th><td>${s.hot[i]}</td><td>${s.em[i] !== null ? s.em[i].toLocaleString("en-US") : y > 2023 ? "Not published" : "No report"}</td></tr>`).join("")}</tbody></table></details>`;
   const box = $("c-box"), draw = i => {
     on = Math.max(0, Math.min(13, i)); box.innerHTML = chart(s, on);

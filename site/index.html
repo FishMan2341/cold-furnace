@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cold Furnace: satellites can see a steel mill go dark</title>
-<meta name="description" content="When a steel, cement or lime site's hot nights fell by half or more in a year, its reported emissions had collapsed 13 of 25 times, against 21 of 566 otherwise.">
+<meta name="description" content="When a steel, cement or lime site's hot nights fell by half or more in a year, its reported emissions had fallen 25% or more, or stopped, 13 of 25 times, against 21 of 566 otherwise.">
 <link rel="canonical" href="https://fishman2341.github.io/cold-furnace/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cold Furnace: satellites can see a steel mill go dark">
@@ -35,30 +35,30 @@
 <section class="hero wrap">
 <div class="say">
 <h1>Satellites can see a steel mill go dark</h1>
-<p>Weather satellites that spot wildfires also see the heat of steel mills and kilns at night. When a site’s hot nights fell by half or more in a year, its reported emissions had collapsed <strong>13 of 25 times</strong>, against 21 of 566 otherwise.</p>
-<p class="but">About half the flags are not drops that size, and it missed 21 of the 34 big drops in the test. Collapsed means down 25% or more, or no report.</p>
+<p>Weather satellites that spot wildfires also see the heat of steel mills and kilns at night. When a site’s hot nights fell by half or more in a year, its reported emissions had dropped 25% or more, or stopped, <strong>13 of 25 times</strong>, against 21 of 566 otherwise.</p>
+<p class="but">About half the flags are wrong: 12 of 25 were not drops that big. It also missed 21 of the 34 big drops in the test.</p>
 </div>
 <figure class="furnace" id="furnace" data-hot='[[2012,187,2390538],[2013,180,2348031],[2014,145,1661155],[2015,172,1337116],[2016,0,93138],[2017,0,95128],[2018,0,88497],[2019,0,68109]]'>
 <div class="read" aria-hidden="true"><p><b id="f-n">187</b> hot nights</p><p id="f-y">2012</p></div>
 <canvas id="wall" role="img" aria-label="A brick wall with one brick for each night of the year. Glowing bricks are nights the satellite saw heat at the Ashland steelworks: 187 in 2012, 172 in 2015, none from 2016 on."></canvas>
 <div class="ctl"><button type="button" id="f-play" hidden>Pause</button>
 <label class="vh" for="f-range">Year</label><input type="range" id="f-range" min="2012" max="2019" value="2012" step="1" aria-valuetext="2012: 187 hot nights"></div>
-<figcaption><strong>AK Steel, Ashland, Kentucky.</strong> One brick per night. Lit bricks are nights with satellite heat, stacked as a count, not by date: 187 in 2012, 172 in 2015, none in any year since. <span id="f-e">Reported emissions in 2012: 2.39 million tonnes.</span> The owner <a href="https://www.aist.org/ak-steel-temporarily-idles-kentucky-steel-works">announced in October 2015</a> that it would idle the blast furnace, <a href="https://steelmarketupdate.com/2019/01/29/ak-steel-to-permanently-close-ashland-works">idled it that year</a> and later closed the works.</figcaption>
+<figcaption><strong>AK Steel, Ashland, Kentucky.</strong> One brick per night. Lit bricks are nights with satellite heat, stacked as a count, not by date: 187 in 2012, 172 in 2015, none in any year since. <span id="f-e">Reported emissions in 2012: 2.39 million tonnes.</span> The owner <a href="https://www.aist.org/ak-steel-temporarily-idles-kentucky-steel-works">announced in October 2015</a> that it would idle the blast furnace, <a href="https://steelmarketupdate.com/2019/01/29/ak-steel-to-permanently-close-ashland-works">idled it that year</a> and said in 2019 that it would close the works.</figcaption>
 </figure>
 </section>
 
 <section class="hot" id="test">
 <div class="wrap">
-<h2>Half the flagged sites had collapsed. Almost none of the others had.</h2>
+<h2>About half the flags matched a big drop in emissions. Few other years did.</h2>
 <p class="lede">The rule was fixed first, then run once on 70 held-out sites, kept back while it was being worked out. Each brick is one site in one year, 2013 to 2023: 591 <span class="nb">site-years</span> in all.</p>
-<p class="key"><span><i class="b gone"></i>Emissions collapsed</span><span><i class="b held"></i>Did not</span></p>
+<p class="key"><span><i class="b gone"></i>Big drop: emissions down 25% or more, or no report</span><span><i class="b held"></i>No big drop</span></p>
 <div class="pair">
 <div><h3><b>13 of 25</b> flagged: hot nights fell by half or more</h3><div class="count" data-n="25" data-k="13" role="img" aria-label="25 bricks, 13 filled"></div></div>
 <div><h3><b>21 of 566</b> not flagged</h3><div class="count" data-n="566" data-k="21" role="img" aria-label="566 bricks, 21 filled"></div></div>
 </div>
 <p class="small">The gap is 48 points, with a 95% interval of 28 to 71. A flag covers the same year as the emissions, so it describes that year and does not forecast the next.</p>
 <details><summary>By industry</summary>
-<table><thead><tr><th scope="col">Industry</th><th scope="col">Flagged, collapsed</th><th scope="col">Not flagged, collapsed</th></tr></thead><tbody>
+<table><thead><tr><th scope="col">Industry</th><th scope="col">Flagged, big drop</th><th scope="col">Not flagged, big drop</th></tr></thead><tbody>
 <tr><th scope="row">Steel</th>
 <td>5 of 10</td>
 <td>14 of 314</td></tr>
@@ -77,10 +77,10 @@
 <div class="wrap">
 <h2>It misses most big drops</h2>
 <div class="missed"><div class="count" data-n="34" data-k="13" role="img" aria-label="34 bricks, 13 filled"></div>
-<p class="key"><span><i class="b gone"></i>13 collapses it flagged</span><span><i class="b held"></i>21 it missed</span></p></div>
+<p class="key"><span><i class="b gone"></i>13 big drops it flagged</span><span><i class="b held"></i>21 it missed</span></p></div>
 <ul class="why">
 <li><h3>Heat that stays on</h3><p>US Steel’s Granite City site in Illinois showed 213 hot nights in 2023 and 197 in 2024. Its reported emissions fell 80%, and it got no flag.</p><button type="button" data-site="1003757">See Granite City</button></li>
-<li><h3>Heat from something else</h3><p>The Georgetown, South Carolina mill <a href="https://aist.org/arcelormittal-finalizes-south-carolina-rod-mill-closure">closed in August 2015</a>. The satellite still counted 12 hot nights there in 2016 and 15 in 2017, perhaps from a neighbour.</p><button type="button" data-site="1001699">See Georgetown</button></li>
+<li><h3>Heat from something else</h3><p>The Georgetown, South Carolina mill <a href="https://aist.org/arcelormittal-finalizes-south-carolina-rod-mill-closure">closed in August 2015</a>. The satellite still counted 12 hot nights there in 2016 and 15 in 2017, perhaps from a neighbour. The mill <a href="https://foxbusiness.com/markets/south-carolina-steel-plant-reopened-by-uk-industrialist-avoiding-tariffs">restarted in 2018</a>.</p><button type="button" data-site="1001699">See Georgetown</button></li>
 <li><h3>Small or cool plants</h3><p>A site with fewer than 20 hot nights the year before is never judged. Cloud also hides plants, so a missing night is not proof of a cold one.</p></li>
 </ul>
 </div>
@@ -107,8 +107,8 @@
 <section class="ash" id="scored">
 <div class="wrap">
 <h2>Then the rule was locked for 2024</h2>
-<p class="lede">The 2024 flags were locked before any 2024 emissions figure was looked up. <strong>5 of 8 flagged</strong> sites had collapsed, against 4 of 129 others.</p>
-<p class="small">The gap is 59 points, with a 95% interval of 23 to 98. The 2024 figures are not an EPA release. They come from an <a href="https://environmentalintegrity.org/2024-greenhouse-gas-reporting-program-data/">unofficial copy of EPA reports</a> that the Environmental Integrity Project got through a records request and posted. These flags use a second satellite, NOAA-20, because the first, <span class="nb">S-NPP</span>, lost 25 nights in 2024.</p>
+<p class="lede">The 2024 flags were locked before any 2024 emissions figure was looked up. <strong>5 of 8 flagged</strong> sites had a big drop in emissions, against 4 of 129 others.</p>
+<p class="small">The gap is 59 points, with a 95% interval of 23 to 98. One hit and one miss sit right at the cutoff, both down 25.1%. This is a new year, not new plants: 135 of the 137 sites are in the earlier data. The 2024 figures are not an EPA release. They come from an <a href="https://environmentalintegrity.org/2024-greenhouse-gas-reporting-program-data/">unofficial copy of EPA reports</a> that the Environmental Integrity Project got through a records request and posted. These flags use a second satellite, NOAA-20, because the first, <span class="nb">S-NPP</span>, lost 25 nights in 2024.</p>
 <h3 class="cap">Hot nights before and after, change in reported emissions, and what a news search found</h3>
 <ol class="list">
 <!--list2024-->
@@ -116,56 +116,56 @@
 <h3><button type="button" data-site="1007346">Austin White Lime, McNeil</button></h3>
 <p class="kind">Lime, TX</p>
 <div class="fall" role="img" aria-label="Hot nights: 127 in 2023, 8 in 2024"><span class="yr">2023</span><span class="bar"><i style="width:84.7%"></i><b>127</b></span><span class="yr">2024</span><span class="bar"><i style="width:5.3%"></i><b>8</b></span></div>
-<p class="verdict"><i class="b gone"></i>Collapsed<b>−85%</b></p>
+<p class="verdict"><i class="b gone"></i>Big drop<b>−85%</b></p>
 <p class="hand"><b>Weak support.</b> Wikipedia says the last day of operation was 31 March 2024 but its cited page does not say so. No news report found. <a href="https://en.wikipedia.org/wiki/McNeil,_Travis_County,_Texas">Source: en.wikipedia.org</a></p>
 </li>
 <li>
 <h3><button type="button" data-site="1002553">Lhoist North America, Giles County</button></h3>
 <p class="kind">Lime, VA</p>
 <div class="fall" role="img" aria-label="Hot nights: 149 in 2023, 39 in 2024"><span class="yr">2023</span><span class="bar"><i style="width:99.3%"></i><b>149</b></span><span class="yr">2024</span><span class="bar"><i style="width:26.0%"></i><b>39</b></span></div>
-<p class="verdict"><i class="b gone"></i>Collapsed<b>−63%</b></p>
+<p class="verdict"><i class="b gone"></i>Big drop<b>−63%</b></p>
 <p class="hand"><b>Nothing found.</b> No report of a cut found. <a href="https://www.wvtf.org/news/2022-10-14/significantly-high-levels-of-sulphur-dioxide-detected-in-giles-county-near-lime-plant">Background: wvtf.org</a></p>
 </li>
 <li>
 <h3><button type="button" data-site="1005742">Heidelberg Materials, Evansville</button></h3>
 <p class="kind">Cement, PA</p>
 <div class="fall" role="img" aria-label="Hot nights: 64 in 2023, 29 in 2024"><span class="yr">2023</span><span class="bar"><i style="width:42.7%"></i><b>64</b></span><span class="yr">2024</span><span class="bar"><i style="width:19.3%"></i><b>29</b></span></div>
-<p class="verdict"><i class="b gone"></i>Collapsed<b>−34%</b></p>
+<p class="verdict"><i class="b gone"></i>Big drop<b>−34%</b></p>
 <p class="hand"><b>Nothing found.</b> No 2024 report of an outage or cut found. <a href="https://www.gem.wiki/Heidelberg_Materials_US_Fleetwood_Cement_Plant">Background: gem.wiki</a></p>
 </li>
 <li>
 <h3><button type="button" data-site="1002566">Tehachapi Cement</button></h3>
 <p class="kind">Cement, CA</p>
 <div class="fall" role="img" aria-label="Hot nights: 23 in 2023, 9 in 2024"><span class="yr">2023</span><span class="bar"><i style="width:15.3%"></i><b>23</b></span><span class="yr">2024</span><span class="bar"><i style="width:6.0%"></i><b>9</b></span></div>
-<p class="verdict"><i class="b gone"></i>Collapsed<b>−31%</b></p>
+<p class="verdict"><i class="b gone"></i>Big drop<b>−31%</b></p>
 <p class="hand"><b>Nothing found.</b> No report of a cut found. The owner reported 159000 t shipped in one 2024 quarter so the plant was selling cement. <a href="https://www.globalcement.com/news/item/17664-unacem-reports-growth-in-us-cement-sales">Background: globalcement.com</a></p>
 </li>
 <li>
 <h3><button type="button" data-site="1001840">Evraz Oregon Steel</button></h3>
 <p class="kind">Steel, OR</p>
 <div class="fall" role="img" aria-label="Hot nights: 25 in 2023, 6 in 2024"><span class="yr">2023</span><span class="bar"><i style="width:16.7%"></i><b>25</b></span><span class="yr">2024</span><span class="bar"><i style="width:4.0%"></i><b>6</b></span></div>
-<p class="verdict"><i class="b gone"></i>Collapsed<b>−25.1%</b></p>
+<p class="verdict"><i class="b gone"></i>Big drop<b>−25.1%</b></p>
 <p class="hand"><b>Nothing found.</b> No 2024 report of an outage or cut found. <a href="https://www.steelmarketupdate.com/2022/01/16/evraz-na-confirms-one-week-outages-at-portland-plate-mill">Background: steelmarketupdate.com</a></p>
 </li>
 <li>
 <h3><button type="button" data-site="1004078">Holcim, Hagerstown</button></h3>
 <p class="kind">Cement, MD</p>
 <div class="fall" role="img" aria-label="Hot nights: 20 in 2023, 7 in 2024"><span class="yr">2023</span><span class="bar"><i style="width:13.3%"></i><b>20</b></span><span class="yr">2024</span><span class="bar"><i style="width:4.7%"></i><b>7</b></span></div>
-<p class="verdict"><i class="b held"></i>Did not collapse<b>−21%</b></p>
+<p class="verdict"><i class="b held"></i>No big drop<b>−21%</b></p>
 <p class="hand"><b>Nothing found.</b> No 2024 report of an outage or cut found. <a href="https://www.gem.wiki/Amrize_Hagerstown_Cement_Plant">Background: gem.wiki</a></p>
 </li>
 <li>
 <h3><button type="button" data-site="1007606">Ash Grove Cement, Foreman</button></h3>
 <p class="kind">Cement, AR</p>
 <div class="fall" role="img" aria-label="Hot nights: 28 in 2023, 11 in 2024"><span class="yr">2023</span><span class="bar"><i style="width:18.7%"></i><b>28</b></span><span class="yr">2024</span><span class="bar"><i style="width:7.3%"></i><b>11</b></span></div>
-<p class="verdict"><i class="b held"></i>Did not collapse<b>−7%</b></p>
+<p class="verdict"><i class="b held"></i>No big drop<b>−7%</b></p>
 <p class="hand"><b>Nothing found.</b> No 2024 report of an outage or cut found. <a href="https://www.ashgrove.com/foreman">Background: ashgrove.com</a></p>
 </li>
 <li>
 <h3><button type="button" data-site="1006761">California Steel Industries</button></h3>
 <p class="kind">Steel, CA</p>
 <div class="fall" role="img" aria-label="Hot nights: 71 in 2023, 33 in 2024"><span class="yr">2023</span><span class="bar"><i style="width:47.3%"></i><b>71</b></span><span class="yr">2024</span><span class="bar"><i style="width:22.0%"></i><b>33</b></span></div>
-<p class="verdict"><i class="b held"></i>Did not collapse<b>−2%</b></p>
+<p class="verdict"><i class="b held"></i>No big drop<b>−2%</b></p>
 <p class="hand"><b>Nothing found.</b> No 2024 report of an outage or cut found. <a href="https://en.wikipedia.org/wiki/California_Steel_Industries">Background: en.wikipedia.org</a></p>
 </li>
 <!--/list2024-->
@@ -176,7 +176,7 @@
 <section class="ash" id="open">
 <div class="wrap">
 <h2>Six flags for 2025 are still open</h2>
-<p class="lede">At these sites the satellite heat signal fell by half or more in 2025. That alone does not show that a plant closed or did anything wrong. By past record, expect 35 to 45% of flags to be right.</p>
+<p class="lede">At these sites the satellite heat signal fell by half or more in 2025. That alone does not show that a plant closed or did anything wrong. By past record, expect about 33 to 45% of flags to be right.</p>
 <ol class="list">
 <!--list2025-->
 <li>
@@ -272,8 +272,8 @@ cold-furnace history Georgetown</code></pre><button type="button" id="copy">Copy
 <footer class="night">
 <div class="wrap">
 <p>AI agents did the research, the code, the tests, this page and its text, including the choice of idea. Not investment advice.</p>
-<p>We acknowledge the use of data and/or imagery from <a href="https://earthdata.nasa.gov/firms">NASA’s Fire Information for Resource Management System (FIRMS)</a>, part of NASA’s Earth Science Data and Information System (ESDIS). The data come “as is” and <a href="https://www.earthdata.nasa.gov/data/projects/lance/disclaimer">NASA’s disclaimer</a> applies. Emissions are from the US EPA <a href="https://www.epa.gov/ghgreporting/data-sets">Greenhouse Gas Reporting Program</a>, as reported by the plants. Neither NASA nor EPA endorses this project.</p>
-<p>Map outline: US Census Bureau. Type: Big Shoulders and Atkinson Hyperlegible Next, SIL Open Font License. Code: MIT license.</p>
+<p>We acknowledge the use of data and/or imagery from <a href="https://earthdata.nasa.gov/firms">NASA’s Fire Information for Resource Management System (FIRMS)</a>, part of NASA’s <a href="https://earthdata.nasa.gov/lance">Land, Atmosphere Near real-time Capability for Earth observations (LANCE)</a> and NASA’s Earth Science Data and Information System (ESDIS). The data come “as is” and <a href="https://www.earthdata.nasa.gov/data/projects/lance/disclaimer">NASA’s disclaimer</a> applies. Emissions are from the US EPA <a href="https://www.epa.gov/ghgreporting/data-sets">Greenhouse Gas Reporting Program</a>, as reported by the plants; the 2024 figures are EPA records posted by the <a href="https://environmentalintegrity.org/2024-greenhouse-gas-reporting-program-data/">Environmental Integrity Project</a>. None of them endorses this project.</p>
+<p>Map outline: US Census Bureau. Type: Big Shoulders and Atkinson Hyperlegible Next, SIL Open Font License. Code: MIT license, which does not cover the data.</p>
 </div>
 </footer>
 </body>

@@ -119,7 +119,7 @@ def entry(r):
             change = "−25.1%"
         fell = r["early_outcome"] == "fell"
         verdict = (f'<p class="verdict"><i class="b {"gone" if fell else "held"}"></i>'
-                   f'{"Collapsed" if fell else "Did not collapse"}<b>{change}</b></p>')
+                   f'{"Big drop" if fell else "No big drop"}<b>{change}</b></p>')
     bar = lambda y, n: f'<span class="yr">{y}</span><span class="bar"><i style="width:{n / 1.5:.1f}%"{" hidden" if n == 0 else ""}></i><b>{n}</b></span>'
     return f"""<li>
 <h3><button type="button" data-site="{sid}">{html.escape(NAMES[sid])}</button></h3>
@@ -142,7 +142,7 @@ def main():
             r = by[s["site_id"], y]
             hot.append(int(r["hot_nights"]))
             tonnes.append(round(float(r["emissions_t"])) if r["emissions_t"] else None)
-            # H flagged and collapsed, F flagged only, M collapsed without a flag, o judged and neither, - not judged
+            # H flagged and big drop, F flagged only, M big drop without a flag, o judged and neither, - not judged
             mark += {("1", "fell"): "H", ("1", "held"): "F", ("0", "fell"): "M", ("0", "held"): "o"}.get((r["flag"], r["outcome"]), "-")
         sid = int(s["site_id"])
         x, y = place(float(s["longitude"]), float(s["latitude"]))
