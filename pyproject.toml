@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cold-furnace"
+version = "0.1.0"
+description = "Lists US steel, cement and lime sites whose satellite heat signal fell by half or more in a year"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2", "pandas>=2.2", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+cold-furnace = "coldfurnace.cli:main"
+
+[tool.setuptools]
+packages = ["coldfurnace"]
+
+[tool.setuptools.package-data]
+coldfurnace = ["data/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

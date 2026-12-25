@@ -4,3 +4,9 @@ raw_sealed
 __pycache__
 venv
 .venv
+cold-furnace-cache
+cold-furnace-data
+*.egg-info
+build
+dist
+.pytest_cache
