@@ -1,0 +1,5 @@
+AFTER THE FACT. false alarms: emissions change [-0.24, -0.21, -0.2, -0.13, -0.13, -0.12, -0.11, -0.1, -0.07, 0.06, 0.14, 0.24]
+median emissions change: cold -0.27 other 0.00
+prior hot nights 20 39 flagged 18 hits 8 falls 9 n 103
+prior hot nights 40 99 flagged 5 hits 3 falls 14 n 170
+prior hot nights 100 999 flagged 2 hits 2 falls 11 n 318

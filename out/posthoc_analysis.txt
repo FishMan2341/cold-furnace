@@ -1,0 +1,73 @@
+all            flagged  25 hits  13 false alarms  12 precision 0.52 | falls  34 missed  21 caught 0.38 | false-alarm rate 0.022
+cement         flagged   4 hits   3 false alarms   1 precision 0.75 | falls   6 missed   3 caught 0.50 | false-alarm rate 0.009
+lime           flagged  11 hits   5 false alarms   6 precision 0.45 | falls   9 missed   4 caught 0.56 | false-alarm rate 0.044
+steel          flagged  10 hits   5 false alarms   5 precision 0.50 | falls  19 missed  14 caught 0.26 | false-alarm rate 0.016
+2013-19        flagged  13 hits   7 false alarms   6 precision 0.54 | falls  22 missed  15 caught 0.32 | false-alarm rate 0.017
+2020-23        flagged  12 hits   6 false alarms   6 precision 0.50 | falls  12 missed   6 caught 0.50 | false-alarm rate 0.030
+reports missing altogether among falls: 1 sites with a hit: 12
+95% site bootstrap: precision [0.31 0.75] caught [0.21 0.56]
+AUC (1 = perfect, .5 = chance), n, falls
+  heat change                                  0.821 591.0 34.0
+  heat net of industry-year median             0.808 591.0 34.0
+  last year's emissions change (fell = risk)   0.519 504.0 31.0
+  last year's change reversed                  0.481 504.0 31.0
+  industry-wide change that year (hindsight)   0.591 591.0 34.0
+  smaller plant                                0.538 591.0 34.0
+  few prior hot nights                         0.598 591.0 34.0
+same number of flags (17) on the 504 site-years with a prior change, falls 31:
+  heat rule hits 11
+   biggest falls last year 4
+   biggest rises last year 3
+   worst industry-years (hindsight) 0
+   smallest plants 2
+   rule "emissions fell >=25% last year": flags 21, hits 4, others 0.056
+   rule "industry fell >=5% (hindsight)": flags 126, hits 10, others 0.056
+linear model, cold coefficient with lag, industry, prior heat, size: 0.608 CI [0.364, 0.853]
+leave one site out, lowest difference: 0.441
+                                                name       id  st       c     y   n0   n1         e0         e1   cold    big
+9                         REPUBLIC STEEL, LACKAWANNA  1000077  NY   steel  2023   32   11    59931.0    25828.0   True   True
+131                         HANSON PERMANENTE CEMENT  1002431  CA  cement  2021   24    0   185626.0       20.0   True   True
+60                            US STEEL - IRVIN WORKS  1000802  PA   steel  2020   65    6   564950.0   371239.0   True   True
+130                         HANSON PERMANENTE CEMENT  1002431  CA  cement  2020  111   24   771203.0   185626.0   True   True
+345         CARMEUSE LIME & STONE ROCKWELL OPERATION  1004375  WI    lime  2020   34   17   178853.0   118684.0   True   True
+435                 WHEATLAND TUBE COMPANY - COUNCIL  1005918  PA   steel  2020   69   23   210096.0   146163.0   True   True
+246                          CARMEUSE LIME AND STONE  1003487  VA    lime  2019   30   11   233868.0   127335.0   True   True
+339               CARMEUSE LIME INC/MILLARD LIME PLT  1004273  PA    lime  2019   22    0    31991.0        NaN   True   True
+369                 CalPortland Redding Cement Plant  1004612  CA  cement  2016   29    9   281164.0   181722.0   True   True
+377                                   MERCER LIME CO  1005030  PA    lime  2016   37    2   174121.0    46782.0   True   True
+405           AK STEEL CORP ASHLAND WORKS COKE PLANT  1005614  KY   steel  2016  172    0  1337116.0    93138.0   True   True
+482        CARMEUSE LIME INC MILLERSVILLE OPERATIONS  1007289  OH    lime  2015   50    0   271322.0    44282.0   True   True
+572                          Felman Production, Inc.  1009437  WV   steel  2013   36   16   151846.0    88182.0   True   True
+62                            US STEEL - IRVIN WORKS  1000802  PA   steel  2023   31   15   316989.0   362318.0   True  False
+186                      O-N MINERALS (LUTTRELL) CO.  1002722  TN    lime  2023   29    7   188719.0   150549.0   True  False
+195          GRAYMONT WESTERN U.S. INC. INDIAN CREEK  1002773  MT    lime  2023   37   15   318796.0   276271.0   True  False
+468                                    CHARTER STEEL  1006901  WI   steel  2022   23    3   148805.0   133896.0   True  False
+590                                    IronUnits LLC  1014155  OH   steel  2022   20    0   781297.0   829060.0   True  False
+277                    TIMKENSTEEL CORP (1576000613)  1003860  OH   steel  2021   27    3   203449.0   251409.0   True  False
+182                ASH GROVE CEMENT CO-CHANUTE PLANT  1002665  KS  cement  2019   42   17  1137223.0  1009027.0   True  False
+191          GRAYMONT WESTERN U.S. INC. INDIAN CREEK  1002773  MT    lime  2018   51   23   335805.0   266246.0   True  False
+75             Liberty Steel Georgetown Holdings LLC  1001699  SC   steel  2015   24   12    32826.0    28799.0   True  False
+342         CARMEUSE LIME & STONE ROCKWELL OPERATION  1004375  WI    lime  2015   37   10   186374.0   162664.0   True  False
+187          GRAYMONT WESTERN U.S. INC. INDIAN CREEK  1002773  MT    lime  2013   37   11   231400.0   214297.0   True  False
+577           Mississippi Lime Company - Bonne Terre  1010632  MO    lime  2013   34   12    89785.0    68686.0   True  False
+164             LHOIST NORTH AMERICA OF VIRGINIA INC  1002553  VA    lime  2023  177  137   425836.0   246826.0  False   True
+589                          ArcelorMittal Texas HBI  1012625  TX   steel  2023  191  168   788416.0   556933.0  False   True
+87                 LEHIGH CEMENT CO LLC / WACO PLANT  1002049  TX  cement  2022   81   82   111676.0    79348.0  False   True
+437                 WHEATLAND TUBE COMPANY - COUNCIL  1005918  PA   steel  2022   74   39   209855.0   130575.0  False   True
+570                     NATIONAL CEMENT COMPANY INC.  1007985  AL  cement  2022   77   44   846061.0   611584.0  False   True
+276                    TIMKENSTEEL CORP (1576000613)  1003860  OH   steel  2020   48   27   307145.0   203449.0  False   True
+275                    TIMKENSTEEL CORP (1576000613)  1003860  OH   steel  2019   76   48   433422.0   307145.0  False   True
+522            NUCOR STEEL MARION, INC. (0351010017)  1007577  OH   steel  2019  108   94    96177.0    69578.0  False   True
+338               CARMEUSE LIME INC/MILLARD LIME PLT  1004273  PA    lime  2018   41   22    76066.0    31991.0  False   True
+337               CARMEUSE LIME INC/MILLARD LIME PLT  1004273  PA    lime  2017   81   41   201952.0    76066.0  False   True
+383                                     CMC Steel SC  1005346  SC   steel  2016   93  118   120397.0    89942.0  False   True
+271                    TIMKENSTEEL CORP (1576000613)  1003860  OH   steel  2015   85   55   380118.0   273250.0  False   True
+313                              NUCOR STEEL INDIANA  1004151  IN   steel  2015  161  170   292535.0   203443.0  False   True
+350                           GERDAU MACSTEEL MONROE  1004411  MI   steel  2015   30   33   154020.0   106144.0  False   True
+485  AUSTIN WHITE LIME COMPANY MCNEIL PLANT & QUARRY  1007346  TX    lime  2015   96   52   357904.0   221514.0  False   True
+541                           NUCOR STEEL - ARKANSAS  1007921  AR   steel  2015  208  185   349026.0   249104.0  False   True
+563                     NATIONAL CEMENT COMPANY INC.  1007985  AL  cement  2015   68   85  1454755.0   605118.0  False   True
+11                        Cleveland-Cliffs Steel LLC  1000156  IN   steel  2014  193  162  7387407.0  5421539.0  False   True
+403           AK STEEL CORP ASHLAND WORKS COKE PLANT  1005614  KY   steel  2014  180  145  2348031.0  1661156.0  False   True
+470                              CMC STEEL TENNESSEE  1006906  TN   steel  2014  116  114    88808.0    62512.0  False   True
+539                           NUCOR STEEL - ARKANSAS  1007921  AR   steel  2013  214  205   644832.0   362863.0  False   True

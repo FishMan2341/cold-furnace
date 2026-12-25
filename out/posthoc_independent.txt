@@ -1,0 +1,1 @@
+independent: site-years 591, cold 25, falls among cold 13 (0.520), among others 21/566 (0.037), difference +0.483
