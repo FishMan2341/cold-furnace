@@ -1,0 +1,69 @@
+{
+ "frozen_test": {
+  "satellite": "snpp",
+  "years": "2013-2023",
+  "sites": 70,
+  "site_years": 591,
+  "flags": 25,
+  "flags_followed_by_fall": 13,
+  "not_flagged": 566,
+  "not_flagged_but_fell": 21,
+  "gap": 0.483,
+  "gap_interval_95": [
+   0.275,
+   0.707
+  ],
+  "permutation_p": 0.0002,
+  "flag_precision_interval_95": [
+   0.31,
+   0.75
+  ],
+  "result": "pass",
+  "by_industry": {
+   "cement": {
+    "flags": 4,
+    "flags_followed_by_fall": 3,
+    "not_flagged": 118,
+    "not_flagged_but_fell": 3
+   },
+   "lime": {
+    "flags": 11,
+    "flags_followed_by_fall": 5,
+    "not_flagged": 134,
+    "not_flagged_but_fell": 4
+   },
+   "steel": {
+    "flags": 10,
+    "flags_followed_by_fall": 5,
+    "not_flagged": 314,
+    "not_flagged_but_fell": 14
+   }
+  }
+ },
+ "discovery_side_2020_2023": {
+  "flags": 15,
+  "flags_followed_by_fall": 4,
+  "not_flagged": 294,
+  "not_flagged_but_fell": 10
+ },
+ "early_check_2024": {
+  "source": "EPA 2024 reports obtained and posted by the Environmental Integrity Project (unofficial copy)",
+  "year": 2024,
+  "satellite": "noaa20",
+  "sites": 137,
+  "set_aside": 0,
+  "sites_without_2024_report": 0,
+  "flags": 8,
+  "flags_followed_by_fall": 5,
+  "not_flagged": 129,
+  "not_flagged_but_fell": 4,
+  "gap": 0.594,
+  "interval": [
+   0.227,
+   0.976
+  ],
+  "permutation_p_within_industry": 0.0002,
+  "repeat_of_finding": true
+ },
+ "fall_means": "EPA-reported emissions 25% or more below the year before, or no report"
+}

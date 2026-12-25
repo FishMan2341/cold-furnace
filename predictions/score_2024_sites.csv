@@ -1,0 +1,13 @@
+site_id,name,state,industry,test_group,flag,outcome,note,emissions_2023_t,emissions_2024_t,change
+1004078,"Holcim (US), Inc.",MD,cement,discovery_side,1.0,held,,451527.498,357674.3,-0.208
+1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,discovery_side,1.0,held,,164102.332,161043.9,-0.019
+1007606,ASH GROVE CEMENT-FOREMAN,AR,cement,held_out,1.0,held,,884374.698,823665.8,-0.069
+1001840,Evraz Oregon Steel,OR,steel,held_out,1.0,fell,,92843.0,69569.5,-0.251
+1002553,LHOIST NORTH AMERICA OF VIRGINIA INC,VA,lime,held_out,1.0,fell,,246826.346,91693.6,-0.629
+1002566,Tehachapi Cement Plant,CA,cement,discovery_side,1.0,fell,,510013.166,351880.3,-0.31
+1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,discovery_side,1.0,fell,,558292.002,367184.0,-0.342
+1007346,AUSTIN WHITE LIME COMPANY MCNEIL PLANT & QUARRY,TX,lime,held_out,1.0,fell,,232312.512,35154.3,-0.849
+1001834,US Steel - Great Lakes Works,MI,steel,discovery_side,0.0,fell,,418955.94200000004,79529.6,-0.81
+1003757,US STEEL - GRANITE CITY,IL,steel,discovery_side,0.0,fell,,1757626.36,350668.8,-0.8
+1004612,CalPortland Redding Cement Plant,CA,cement,held_out,0.0,fell,,365332.298,273772.5,-0.251
+1006185,Trident,MT,cement,held_out,0.0,fell,,250489.474,141179.7,-0.436

@@ -29,8 +29,18 @@ def test_flags_and_history(capsys):
     assert code == 0 and "2015" in out and "FELL" in out
 
 
+def test_new_year_list_matches_the_frozen_file(capsys):
+    frozen = pd.read_csv("predictions/flags_frozen.csv")
+    data = cli.load(cli.PACKAGED, "noaa20")
+    for year, count in ((2024, 8), (2025, 6)):
+        now = cli.flags(*data, year)
+        assert set(now.site_id) == set(frozen.site_id[frozen.year == year]) and len(now) == count
+    code, out, _ = run(capsys, "flags", 2024, "--satellite", "noaa20")
+    assert code == 0 and out.count("early check: emissions fell") == 5
+
+
 @pytest.mark.parametrize("args,message", [
-    (("flags", 2026), "no data for 2026"), (("flags", 2012), "2012 cannot be flagged"),
+    (("flags", 2024), "Try --satellite noaa20"), (("flags", 2026), "no data for 2026"), (("flags", 2012), "2012 cannot be flagged"),
     (("history", "zzzz"), "no site matches"), (("history", "nucor"), "Use one of these ids"),
     (("flags", 2020, "--data", "missing-folder"), "cold-furnace rebuild")])
 def test_clear_errors(capsys, args, message):

@@ -14,7 +14,7 @@ WORDS = {"fell": "emissions fell 25%+ or stopped", "held": "emissions did not fa
          "pending": "not known yet", "": "-"}
 CAUTION = {
     "snpp": "A flag means the satellite heat signal fell. It does not show that a plant closed. In the test 13 of 25 flags were right.",
-    "noaa20": "A flag means the satellite heat signal fell. It does not show that a plant closed. For 2020-23, 8 of 23 NOAA-20 flags were right."}
+    "noaa20": "A flag means the satellite heat signal fell. It does not show that a plant closed. For 2020-23, 8 of 23 NOAA-20 flags were right, and 5 of 8 for 2024 in an early check."}
 
 
 class UserError(Exception):
@@ -58,14 +58,31 @@ def find_site(sites, query):
     return hit.iloc[0]
 
 
+def add_early_check(t, folder):
+    """Fill in what an unofficial copy of EPA's 2024 reports says, where the official one is still pending."""
+    path = Path(folder) / "new_flags.csv"
+    t = t.assign(early_outcome="", hand_check="")
+    if path.exists() and not t.empty and (t.outcome == "pending").all():
+        n = pd.read_csv(path).set_index(["satellite", "site_id", "year"])
+        for i, r in t.iterrows():
+            key = ("noaa20", r.site_id, r.year)
+            if key in n.index:
+                t.loc[i, ["early_outcome", "hand_check"]] = n.loc[key, ["early_outcome", "hand_check"]].values
+    return t
+
+
 def show_flags(a):
     t = flags(*load(a.data, a.satellite), a.year)
+    if a.satellite == "noaa20":
+        t = add_early_check(t, a.data)
     if a.csv:
         t.to_csv(sys.stdout, index=False, lineterminator="\n")
         return
     print(f"{len(t)} sites where the satellite heat signal fell by half or more in {a.year} ({a.satellite})")
     for r in t.to_dict("records"):
         extra = " (conditional on 2024 emissions)" if r["status"] == "conditional" else ""
+        if r.get("early_outcome") in ("fell", "held"):
+            extra = f"; early check: {WORDS[r['early_outcome']]}"
         print(f"  {r['site_id']}  {r['name']}, {r['state']} ({r['industry']}): {r['before']} -> {r['hot_nights']} hot nights; {WORDS[r['outcome']]}{extra}")
     print(CAUTION[a.satellite])
 

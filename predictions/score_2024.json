@@ -1,0 +1,19 @@
+{
+ "source": "EPA 2024 reports obtained and posted by the Environmental Integrity Project (unofficial copy)",
+ "year": 2024,
+ "satellite": "noaa20",
+ "sites": 137,
+ "set_aside": 0,
+ "sites_without_2024_report": 0,
+ "flags": 8,
+ "flags_followed_by_fall": 5,
+ "not_flagged": 129,
+ "not_flagged_but_fell": 4,
+ "gap": 0.594,
+ "interval": [
+  0.227,
+  0.976
+ ],
+ "permutation_p_within_industry": 0.0002,
+ "repeat_of_finding": true
+}
