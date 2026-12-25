@@ -14,7 +14,7 @@ WORDS = {"fell": "emissions fell 25%+ or stopped", "held": "emissions did not fa
          "pending": "not known yet", "": "-"}
 CAUTION = {
     "snpp": "A flag means the satellite heat signal fell. It does not show that a plant closed. In the test 13 of 25 flags were right.",
-    "noaa20": "A flag means the satellite heat signal fell. It does not show that a plant closed. For 2020-23, 8 of 23 NOAA-20 flags were right, and 5 of 8 for 2024 in an early check."}
+    "noaa20": "A flag means the satellite heat signal fell. It does not show that a plant closed. For 2020-23, 9 of 27 NOAA-20 flags were right, and 5 of 8 for 2024 in an early check."}
 
 
 class UserError(Exception):
