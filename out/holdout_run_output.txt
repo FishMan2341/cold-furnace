@@ -1,0 +1,31 @@
+2012 267269 138150
+2013 168485 266960
+2014 162110 392780
+2015 216555 517995
+2016 172746 649084
+2017 288556 787394
+2018 266970 923327
+2019 164861 1065930
+2020 363527 1194532
+2021 354438 1337052
+2022 197015 1472255
+2023 164859 1611901
+=== FROZEN TEST v2 (decides pass or fail)
+unseen sites 2013-23: ambiguous endings set aside 0 (cold 0) {}
+unseen sites 2013-23 PRIMARY: site-years 591 sites 70 cold 25 | fall>=25%/stopped: cold 13/25=0.520, other 21/566=0.037, diff +0.483 CI [+0.275,+0.707] p(industry-year) 0.0002 p(industry x prior-heat band) 0.0002 | fall>=10%: 0.840 vs 0.200
+unseen sites 2013-23 WORST CASE for the claim: site-years 591 sites 70 cold 25 | fall>=25%/stopped: cold 13/25=0.520, other 21/566=0.037, diff +0.483 CI [+0.275,+0.707] p(industry-year) 0.0002 p(industry x prior-heat band) 0.0002 | fall>=10%: 0.840 vs 0.200
+RESULT: PASS (primary True , worst case True )
+sec unseen 2013-19: site-years 378 sites 61 cold 13 | fall>=25%/stopped: cold 7/13=0.538, other 15/365=0.041, diff +0.497 CI [+0.212,+0.803] p(industry-year) 0.0002 p(industry x prior-heat band) 0.0002 | fall>=10%: 0.923 vs 0.178
+sec unseen 2020-23: site-years 213 sites 62 cold 12 | fall>=25%/stopped: cold 6/12=0.500, other 6/201=0.030, diff +0.470 CI [+0.151,+0.754] p(industry-year) 0.0002 p(industry x prior-heat band) 0.0002 | fall>=10%: 0.750 vs 0.239
+sec discovery-side sites 2020-23: site-years 309 sites 87 cold 15 | fall>=25%/stopped: cold 4/15=0.267, other 10/294=0.034, diff +0.233 CI [+0.023,+0.490] p(industry-year) 0.0044 p(industry x prior-heat band) 0.0002 | fall>=10%: 0.533 vs 0.214
+sec steel: site-years 324 sites 36 cold 10 | fall>=25%/stopped: cold 5/10=0.500, other 14/314=0.045, diff +0.455 CI [+0.152,+0.769] p(industry-year) 0.0006 p(industry x prior-heat band) 0.0002 | fall>=10%: 0.700 vs 0.223
+sec cement: site-years 122 sites 17 cold 4 | fall>=25%/stopped: cold 3/4=0.750, other 3/118=0.025, diff +0.725 CI [-0.032,+1.000] p(industry-year) 0.0006 p(industry x prior-heat band) 0.0002 | fall>=10%: 1.000 vs 0.136
+sec lime: site-years 145 sites 17 cold 11 | fall>=25%/stopped: cold 5/11=0.455, other 4/134=0.030, diff +0.425 CI [+0.143,+0.814] p(industry-year) 0.0008 p(industry x prior-heat band) 0.0040 | fall>=10%: 0.909 vs 0.201
+=== ORIGINAL v1 SPECIFICATION (descriptive, cannot rescue a failure)
+PRIMARY unseen plants 2013-23: plant-years 630 plants 74 cold 27 | P(fall>=25%|cold) 0.481 vs 0.040 diff +0.442 CI [+0.238,+0.651] perm p 0.0002 | >=10% fall 0.778 vs 0.202
+CONFIRMED
+sec: unseen plants 2020-23: plant-years 225 plants 65 cold 14 | P(fall>=25%|cold) 0.429 vs 0.028 diff +0.400 CI [+0.111,+0.673] perm p 0.0002 | >=10% fall 0.643 vs 0.237
+sec: discovery plants 2020-23: plant-years 315 plants 89 cold 17 | P(fall>=25%|cold) 0.176 vs 0.040 diff +0.136 CI [-0.038,+0.358] perm p 0.0118 | >=10% fall 0.471 vs 0.218
+sec: steel: plant-years 331 plants 37 cold 10 | P(fall>=25%|cold) 0.500 vs 0.053 diff +0.447 CI [+0.124,+0.753] perm p 0.0002 | >=10% fall 0.700 vs 0.231
+sec: cement: plant-years 133 plants 18 cold 5 | P(fall>=25%|cold) 0.600 vs 0.023 diff +0.577 CI [-0.039,+0.992] perm p 0.0008 | >=10% fall 0.800 vs 0.141
+sec: lime: plant-years 166 plants 19 cold 12 | P(fall>=25%|cold) 0.417 vs 0.026 diff +0.391 CI [+0.121,+0.748] perm p 0.0008 | >=10% fall 0.833 vs 0.195
