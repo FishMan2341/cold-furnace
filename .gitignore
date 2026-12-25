@@ -1,0 +1,6 @@
+raw_disc
+raw_sealed
+*.parquet
+__pycache__
+venv
+.venv

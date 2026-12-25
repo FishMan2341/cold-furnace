@@ -1,0 +1,521 @@
+id,name,st,c,y,n0,n1,e0,e1,cold,big,gone,ten,why,amb,band
+1000029,NUCOR STEEL SEATTLE INC,WA,cement,2013,105,123,431861.334,483515.074,False,False,False,False,,False,c
+1000029,NUCOR STEEL SEATTLE INC,WA,cement,2014,123,126,483515.074,689090.364,False,False,False,False,,False,c
+1000029,NUCOR STEEL SEATTLE INC,WA,cement,2015,126,158,689090.364,610202.69,False,False,False,True,,False,c
+1000029,NUCOR STEEL SEATTLE INC,WA,cement,2016,158,138,610202.69,479392.25,False,False,False,True,,False,c
+1000029,NUCOR STEEL SEATTLE INC,WA,cement,2017,138,160,479392.25,524375.8759999999,False,False,False,False,,False,c
+1000029,NUCOR STEEL SEATTLE INC,WA,cement,2018,160,160,524375.8759999999,509135.63599999994,False,False,False,False,,False,c
+1000029,NUCOR STEEL SEATTLE INC,WA,cement,2019,160,135,509135.63599999994,545211.86,False,False,False,False,,False,c
+1000159,US Steel (Fairfield Works),AL,steel,2013,226,192,3540759.876,2887836.492,False,False,False,True,,False,c
+1000159,US Steel (Fairfield Works),AL,steel,2014,192,208,2887836.492,3251171.6,False,False,False,False,,False,c
+1000159,US Steel (Fairfield Works),AL,steel,2015,208,90,3251171.6,928834.936,True,True,False,True,,False,c
+1000159,US Steel (Fairfield Works),AL,steel,2016,90,0,928834.936,89288.964,True,True,False,True,,False,b
+1000198,LEHIGH WHITE CEMENT CO LLC,PA,cement,2013,48,36,72673.196,75039.386,False,False,False,False,,False,b
+1000198,LEHIGH WHITE CEMENT CO LLC,PA,cement,2014,36,18,75039.386,63996.2,True,False,False,True,,False,a
+1000198,LEHIGH WHITE CEMENT CO LLC,PA,cement,2016,24,14,102169.4,74144.4,False,True,False,True,,False,a
+1000243,Holcim (US) INC JOPPA PLANT,IL,cement,2013,72,61,408702.57,304717.732,False,True,False,True,,False,b
+1000243,Holcim (US) INC JOPPA PLANT,IL,cement,2014,61,81,304717.732,332316.162,False,False,False,False,,False,b
+1000243,Holcim (US) INC JOPPA PLANT,IL,cement,2015,81,96,332316.162,553485.174,False,False,False,False,,False,b
+1000243,Holcim (US) INC JOPPA PLANT,IL,cement,2016,96,102,553485.174,543671.222,False,False,False,False,,False,b
+1000243,Holcim (US) INC JOPPA PLANT,IL,cement,2017,102,74,543671.222,370546.476,False,True,False,True,,False,c
+1000243,Holcim (US) INC JOPPA PLANT,IL,cement,2018,74,49,370546.476,322382.136,False,False,False,True,,False,b
+1000243,Holcim (US) INC JOPPA PLANT,IL,cement,2019,49,51,322382.136,325475.806,False,False,False,False,,False,b
+1000274,Cleveland-Cliffs Steel Corporation - Middletown Works,OH,steel,2013,128,113,4595951.786,4159746.102,False,False,False,False,,False,c
+1000274,Cleveland-Cliffs Steel Corporation - Middletown Works,OH,steel,2014,113,102,4159746.102,5265994.726,False,False,False,False,,False,c
+1000274,Cleveland-Cliffs Steel Corporation - Middletown Works,OH,steel,2015,102,111,5265994.726,4485150.388,False,False,False,True,,False,c
+1000274,Cleveland-Cliffs Steel Corporation - Middletown Works,OH,steel,2016,111,113,4485150.388,4569484.428,False,False,False,False,,False,c
+1000274,Cleveland-Cliffs Steel Corporation - Middletown Works,OH,steel,2017,113,101,4569484.428,4417271.59,False,False,False,False,,False,c
+1000274,Cleveland-Cliffs Steel Corporation - Middletown Works,OH,steel,2018,101,102,4417271.59,4419090.466,False,False,False,False,,False,c
+1000274,Cleveland-Cliffs Steel Corporation - Middletown Works,OH,steel,2019,102,113,4419090.466,4377141.214,False,False,False,False,,False,c
+1000330,"BD LAPLACE, LLC",LA,steel,2016,21,14,74865.188,65487.14,False,False,False,True,,False,a
+1000379,MISSISSIPPI LIME CO - HURON PLANT,OH,lime,2013,97,93,313898.288,304830.916,False,False,False,False,,False,b
+1000379,MISSISSIPPI LIME CO - HURON PLANT,OH,lime,2014,93,83,304830.916,349279.666,False,False,False,False,,False,b
+1000379,MISSISSIPPI LIME CO - HURON PLANT,OH,lime,2015,83,69,349279.666,302482.986,False,False,False,True,,False,b
+1000379,MISSISSIPPI LIME CO - HURON PLANT,OH,lime,2016,69,117,302482.986,314071.546,False,False,False,False,,False,b
+1000379,MISSISSIPPI LIME CO - HURON PLANT,OH,lime,2017,117,115,314071.546,342990.288,False,False,False,False,,False,c
+1000379,MISSISSIPPI LIME CO - HURON PLANT,OH,lime,2018,115,12,342990.288,94992.482,True,True,False,True,,False,c
+1000394,CHAPARRAL STEEL,VA,steel,2013,96,68,99706.72,99081.766,False,False,False,False,,False,b
+1000394,CHAPARRAL STEEL,VA,steel,2014,68,60,99081.766,87909.708,False,False,False,True,,False,b
+1000394,CHAPARRAL STEEL,VA,steel,2015,60,63,87909.708,86465.116,False,False,False,False,,False,b
+1000394,CHAPARRAL STEEL,VA,steel,2016,63,65,86465.116,80465.284,False,False,False,False,,False,b
+1000394,CHAPARRAL STEEL,VA,steel,2017,65,86,80465.284,89295.708,False,False,False,False,,False,b
+1000394,CHAPARRAL STEEL,VA,steel,2018,86,87,89295.708,63300.616,False,True,False,True,,False,b
+1000394,CHAPARRAL STEEL,VA,steel,2019,87,77,63300.616,103783.224,False,False,False,False,,False,b
+1000588,Cleveland-Cliffs Steel LLC,IN,steel,2013,155,144,4748852.788000001,4992190.704,False,False,False,False,,False,c
+1000588,Cleveland-Cliffs Steel LLC,IN,steel,2014,144,139,4992190.704,5020770.348,False,False,False,False,,False,c
+1000588,Cleveland-Cliffs Steel LLC,IN,steel,2015,139,158,5020770.348,3262582.658,False,True,False,True,,False,c
+1000588,Cleveland-Cliffs Steel LLC,IN,steel,2016,158,153,3262582.658,4174697.236,False,False,False,False,,False,c
+1000588,Cleveland-Cliffs Steel LLC,IN,steel,2017,153,133,4174697.236,4737940.316000001,False,False,False,False,,False,c
+1000588,Cleveland-Cliffs Steel LLC,IN,steel,2018,133,106,4737940.316000001,4116378.584,False,False,False,True,,False,c
+1000588,Cleveland-Cliffs Steel LLC,IN,steel,2019,106,104,4116378.584,4566781.224,False,False,False,False,,False,c
+1000633,ROANOKE CEMENT CO - CLOVERDALE,VA,cement,2018,22,2,868203.51,810243.82,True,False,False,False,,False,a
+1001619,US Steel - Lorain Tubular Operations,OH,steel,2013,50,36,115826.064,124047.932,False,False,False,False,,False,b
+1001619,US Steel - Lorain Tubular Operations,OH,steel,2014,36,20,124047.932,112596.976,False,False,False,False,,False,a
+1001619,US Steel - Lorain Tubular Operations,OH,steel,2015,20,1,112596.976,61206.92,True,True,False,True,,False,a
+1001620,US Steel - Midwest Plant,IN,steel,2013,21,9,133463.748,141625.216,True,False,False,False,,False,a
+1001689,Drake Cement,AZ,cement,2015,33,24,363499.67,358854.34,False,False,False,False,,False,a
+1001689,Drake Cement,AZ,cement,2016,24,20,358854.34,414250.868,False,False,False,False,,False,a
+1001689,Drake Cement,AZ,cement,2017,20,31,414250.868,446972.286,False,False,False,False,,False,a
+1001689,Drake Cement,AZ,cement,2018,31,28,446972.286,500974.972,False,False,False,False,,False,a
+1001689,Drake Cement,AZ,cement,2019,28,41,500974.972,487108.32,False,False,False,False,,False,a
+1001835,HEIDELBERG MATERIALS US CEMENT LLC/ NAZARETH,PA,cement,2013,61,58,680210.942,671928.148,False,False,False,False,,False,b
+1001835,HEIDELBERG MATERIALS US CEMENT LLC/ NAZARETH,PA,cement,2014,58,55,671928.148,694348.888,False,False,False,False,,False,b
+1001835,HEIDELBERG MATERIALS US CEMENT LLC/ NAZARETH,PA,cement,2015,55,58,694348.888,881251.446,False,False,False,False,,False,b
+1001835,HEIDELBERG MATERIALS US CEMENT LLC/ NAZARETH,PA,cement,2016,58,42,881251.446,726208.896,False,False,False,True,,False,b
+1001835,HEIDELBERG MATERIALS US CEMENT LLC/ NAZARETH,PA,cement,2017,42,46,726208.896,719454.962,False,False,False,False,,False,b
+1001835,HEIDELBERG MATERIALS US CEMENT LLC/ NAZARETH,PA,cement,2018,46,28,719454.962,684766.712,False,False,False,False,,False,b
+1001835,HEIDELBERG MATERIALS US CEMENT LLC/ NAZARETH,PA,cement,2019,28,38,684766.712,754527.64,False,False,False,False,,False,a
+1002209,ARKANSAS LIME COMPANY,AR,lime,2013,180,157,435943.39,409862.912,False,False,False,False,,False,c
+1002209,ARKANSAS LIME COMPANY,AR,lime,2014,157,187,409862.912,502541.252,False,False,False,False,,False,c
+1002209,ARKANSAS LIME COMPANY,AR,lime,2015,187,142,502541.252,407755.93,False,False,False,True,,False,c
+1002209,ARKANSAS LIME COMPANY,AR,lime,2016,142,206,407755.93,420090.344,False,False,False,False,,False,c
+1002209,ARKANSAS LIME COMPANY,AR,lime,2017,206,174,420090.344,423261.41,False,False,False,False,,False,c
+1002209,ARKANSAS LIME COMPANY,AR,lime,2018,174,200,423261.41,487620.722,False,False,False,False,,False,c
+1002209,ARKANSAS LIME COMPANY,AR,lime,2019,200,198,487620.722,513751.634,False,False,False,False,,False,c
+1002403,Lhoist North America /Clifton Plant,TX,lime,2013,95,78,417686.654,409399.466,False,False,False,False,,False,b
+1002403,Lhoist North America /Clifton Plant,TX,lime,2014,78,136,409399.466,468465.6,False,False,False,False,,False,b
+1002403,Lhoist North America /Clifton Plant,TX,lime,2015,136,128,468465.6,457017.474,False,False,False,False,,False,c
+1002403,Lhoist North America /Clifton Plant,TX,lime,2016,128,152,457017.474,449677.66,False,False,False,False,,False,c
+1002403,Lhoist North America /Clifton Plant,TX,lime,2017,152,132,449677.66,426298.248,False,False,False,False,,False,c
+1002403,Lhoist North America /Clifton Plant,TX,lime,2018,132,114,426298.248,464489.226,False,False,False,False,,False,c
+1002403,Lhoist North America /Clifton Plant,TX,lime,2019,114,152,464489.226,520715.032,False,False,False,False,,False,c
+1002432,Lhoist North America New Braunfels Plant,TX,cement,2013,130,138,2110544.858,1839439.396,False,False,False,True,,False,c
+1002432,Lhoist North America New Braunfels Plant,TX,cement,2014,138,124,1839439.396,2011084.7140000002,False,False,False,False,,False,c
+1002432,Lhoist North America New Braunfels Plant,TX,cement,2015,124,133,2011084.7140000002,2143572.788,False,False,False,False,,False,c
+1002432,Lhoist North America New Braunfels Plant,TX,cement,2016,133,121,2143572.788,1898057.804,False,False,False,True,,False,c
+1002432,Lhoist North America New Braunfels Plant,TX,cement,2017,121,93,1898057.804,1938422.728,False,False,False,False,,False,c
+1002432,Lhoist North America New Braunfels Plant,TX,cement,2018,93,98,1938422.728,1900266.93,False,False,False,False,,False,b
+1002432,Lhoist North America New Braunfels Plant,TX,cement,2019,98,128,1900266.93,2046901.98,False,False,False,False,,False,b
+1002517,Heidelberg Materials US Cement LLC,IN,cement,2014,57,30,604397.26,633404.026,False,False,False,False,,False,b
+1002517,Heidelberg Materials US Cement LLC,IN,cement,2015,30,67,633404.026,641774.51,False,False,False,False,,False,a
+1002517,Heidelberg Materials US Cement LLC,IN,cement,2016,67,76,641774.51,434178.816,False,True,False,True,,False,b
+1002517,Heidelberg Materials US Cement LLC,IN,cement,2017,76,71,434178.816,532909.032,False,False,False,False,,False,b
+1002517,Heidelberg Materials US Cement LLC,IN,cement,2018,71,90,532909.032,580916.544,False,False,False,False,,False,b
+1002517,Heidelberg Materials US Cement LLC,IN,cement,2019,90,65,580916.544,446093.06,False,False,False,True,,False,b
+1002527,ASH GROVE CEMENT COMPANY-DURKEE,OR,cement,2013,38,48,453138.25,491868.244,False,False,False,False,,False,a
+1002527,ASH GROVE CEMENT COMPANY-DURKEE,OR,cement,2014,48,49,491868.244,696286.67,False,False,False,False,,False,b
+1002527,ASH GROVE CEMENT COMPANY-DURKEE,OR,cement,2015,49,39,696286.67,715119.18,False,False,False,False,,False,b
+1002527,ASH GROVE CEMENT COMPANY-DURKEE,OR,cement,2016,39,34,715119.18,571087.59,False,False,False,True,,False,a
+1002527,ASH GROVE CEMENT COMPANY-DURKEE,OR,cement,2017,34,48,571087.59,715805.52,False,False,False,False,,False,a
+1002527,ASH GROVE CEMENT COMPANY-DURKEE,OR,cement,2018,48,68,715805.52,713769.92,False,False,False,False,,False,b
+1002527,ASH GROVE CEMENT COMPANY-DURKEE,OR,cement,2019,68,56,713769.92,692998.07,False,False,False,False,,False,b
+1002566,Tehachapi Cement Plant,CA,cement,2013,20,14,543581.536,468606.542,False,False,False,True,,False,a
+1002566,Tehachapi Cement Plant,CA,cement,2015,34,57,572261.0,560662.674,False,False,False,False,,False,a
+1002566,Tehachapi Cement Plant,CA,cement,2016,57,37,560662.674,574313.484,False,False,False,False,,False,b
+1002566,Tehachapi Cement Plant,CA,cement,2017,37,28,574313.484,598790.8,False,False,False,False,,False,a
+1002566,Tehachapi Cement Plant,CA,cement,2018,28,24,598790.8,624481.72,False,False,False,False,,False,a
+1002566,Tehachapi Cement Plant,CA,cement,2019,24,21,624481.72,553979.752,False,False,False,True,,False,a
+1002601,LHOIST NORTH AMERICA -  NATIVIDAD PLANT,CA,lime,2018,33,20,105539.384,85022.156,False,False,False,True,,False,a
+1002601,LHOIST NORTH AMERICA -  NATIVIDAD PLANT,CA,lime,2019,20,15,85022.156,82028.808,False,False,False,False,,False,a
+1002620,LHOIST NORTH AMERICA,MO,lime,2013,193,181,993333.468,1033367.744,False,False,False,False,,False,c
+1002620,LHOIST NORTH AMERICA,MO,lime,2014,181,169,1033367.744,1105013.306,False,False,False,False,,False,c
+1002620,LHOIST NORTH AMERICA,MO,lime,2015,169,159,1105013.306,1041200.262,False,False,False,False,,False,c
+1002620,LHOIST NORTH AMERICA,MO,lime,2016,159,199,1041200.262,929564.308,False,False,False,True,,False,c
+1002620,LHOIST NORTH AMERICA,MO,lime,2017,199,190,929564.308,865506.08,False,False,False,False,,False,c
+1002620,LHOIST NORTH AMERICA,MO,lime,2018,190,184,865506.08,1029626.872,False,False,False,False,,False,c
+1002620,LHOIST NORTH AMERICA,MO,lime,2019,184,159,1029626.872,813662.272,False,False,False,True,,False,c
+1002621,"NUCOR STEEL KANKAKEE, INC.",IL,steel,2013,146,136,113793.16,130034.208,False,False,False,False,,False,c
+1002621,"NUCOR STEEL KANKAKEE, INC.",IL,steel,2014,136,153,130034.208,127271.748,False,False,False,False,,False,c
+1002621,"NUCOR STEEL KANKAKEE, INC.",IL,steel,2015,153,133,127271.748,105482.96,False,False,False,True,,False,c
+1002621,"NUCOR STEEL KANKAKEE, INC.",IL,steel,2016,133,125,105482.96,86254.668,False,False,False,True,,False,c
+1002621,"NUCOR STEEL KANKAKEE, INC.",IL,steel,2017,125,126,86254.668,100838.468,False,False,False,False,,False,c
+1002621,"NUCOR STEEL KANKAKEE, INC.",IL,steel,2018,126,158,100838.468,128831.2,False,False,False,False,,False,c
+1002621,"NUCOR STEEL KANKAKEE, INC.",IL,steel,2019,158,138,128831.2,131108.388,False,False,False,False,,False,c
+1002724,Graymont Western Lime GREEN BAY,WI,lime,2013,47,55,256910.62,244187.47,False,False,False,False,,False,b
+1002724,Graymont Western Lime GREEN BAY,WI,lime,2014,55,54,244187.47,238892.394,False,False,False,False,,False,b
+1002724,Graymont Western Lime GREEN BAY,WI,lime,2015,54,48,238892.394,164020.366,False,True,False,True,,False,b
+1002724,Graymont Western Lime GREEN BAY,WI,lime,2016,48,30,164020.366,150944.618,False,False,False,False,,False,b
+1002724,Graymont Western Lime GREEN BAY,WI,lime,2017,30,11,150944.618,68444.448,True,True,False,True,,False,a
+1002724,Graymont Western Lime GREEN BAY,WI,lime,2019,29,29,104700.34,148331.628,False,False,False,False,,False,a
+1002768,Vallourec Star,OH,steel,2013,24,27,167013.916,183224.4,False,False,False,False,,False,a
+1002768,Vallourec Star,OH,steel,2014,27,27,183224.4,238167.036,False,False,False,False,,False,a
+1002768,Vallourec Star,OH,steel,2015,27,4,238167.036,90383.58,True,True,False,True,,False,a
+1002768,Vallourec Star,OH,steel,2018,35,22,156956.92,176197.32,False,False,False,False,,False,a
+1002768,Vallourec Star,OH,steel,2019,22,13,176197.32,144019.792,False,False,False,True,,False,a
+1002903,Cleveland-Cliffs Steel Corporation /BUTLER WORKS,PA,steel,2013,85,96,277601.392,297410.24,False,False,False,False,,False,b
+1002903,Cleveland-Cliffs Steel Corporation /BUTLER WORKS,PA,steel,2014,96,81,297410.24,314396.8,False,False,False,False,,False,b
+1002903,Cleveland-Cliffs Steel Corporation /BUTLER WORKS,PA,steel,2015,81,39,314396.8,268048.124,True,False,False,True,,False,b
+1002903,Cleveland-Cliffs Steel Corporation /BUTLER WORKS,PA,steel,2016,39,66,268048.124,264915.456,False,False,False,False,,False,a
+1002903,Cleveland-Cliffs Steel Corporation /BUTLER WORKS,PA,steel,2017,66,61,264915.456,275177.922,False,False,False,False,,False,b
+1002903,Cleveland-Cliffs Steel Corporation /BUTLER WORKS,PA,steel,2018,61,80,275177.922,306021.482,False,False,False,False,,False,b
+1002903,Cleveland-Cliffs Steel Corporation /BUTLER WORKS,PA,steel,2019,80,60,306021.482,257978.286,False,False,False,True,,False,b
+1002928,GRAYMONT WESTERN US INC. CRICKET MOUNTAIN,UT,lime,2013,211,230,887223.686,1123412.65,False,False,False,False,,False,c
+1002928,GRAYMONT WESTERN US INC. CRICKET MOUNTAIN,UT,lime,2014,230,224,1123412.65,954658.658,False,False,False,True,,False,c
+1002928,GRAYMONT WESTERN US INC. CRICKET MOUNTAIN,UT,lime,2015,224,222,954658.658,862731.368,False,False,False,False,,False,c
+1002928,GRAYMONT WESTERN US INC. CRICKET MOUNTAIN,UT,lime,2016,222,202,862731.368,766231.418,False,False,False,True,,False,c
+1002928,GRAYMONT WESTERN US INC. CRICKET MOUNTAIN,UT,lime,2017,202,206,766231.418,880876.178,False,False,False,False,,False,c
+1002928,GRAYMONT WESTERN US INC. CRICKET MOUNTAIN,UT,lime,2018,206,222,880876.178,839534.172,False,False,False,False,,False,c
+1002928,GRAYMONT WESTERN US INC. CRICKET MOUNTAIN,UT,lime,2019,222,220,839534.172,855094.334,False,False,False,False,,False,c
+1002958,NUCOR STEEL HERTFORD COUNTY,NC,steel,2013,167,173,332208.5,351571.25,False,False,False,False,,False,c
+1002958,NUCOR STEEL HERTFORD COUNTY,NC,steel,2014,173,182,351571.25,438538.288,False,False,False,False,,False,c
+1002958,NUCOR STEEL HERTFORD COUNTY,NC,steel,2015,182,160,438538.288,327822.532,False,True,False,True,,False,c
+1002958,NUCOR STEEL HERTFORD COUNTY,NC,steel,2016,160,168,327822.532,338621.804,False,False,False,False,,False,c
+1002958,NUCOR STEEL HERTFORD COUNTY,NC,steel,2017,168,168,338621.804,326150.1,False,False,False,False,,False,c
+1002958,NUCOR STEEL HERTFORD COUNTY,NC,steel,2018,168,170,326150.1,309477.232,False,False,False,False,,False,c
+1002958,NUCOR STEEL HERTFORD COUNTY,NC,steel,2019,170,173,309477.232,270940.712,False,False,False,True,,False,c
+1002969,"CC METALS & ALLOYS, LLC",KY,steel,2013,40,8,399332.634,301820.48,True,False,False,True,,False,b
+1002969,"CC METALS & ALLOYS, LLC",KY,steel,2015,36,15,311326.85,259501.15,True,False,False,True,,False,a
+1002969,"CC METALS & ALLOYS, LLC",KY,steel,2018,21,4,304994.332,256578.884,True,False,False,True,,False,a
+1003067,GCC RIO GRANDE INC,CO,cement,2013,37,43,621877.14,614364.9,False,False,False,False,,False,a
+1003067,GCC RIO GRANDE INC,CO,cement,2014,43,34,614364.9,615200.37,False,False,False,False,,False,b
+1003067,GCC RIO GRANDE INC,CO,cement,2015,34,48,615200.37,655223.888,False,False,False,False,,False,a
+1003067,GCC RIO GRANDE INC,CO,cement,2016,48,53,655223.888,709855.414,False,False,False,False,,False,b
+1003067,GCC RIO GRANDE INC,CO,cement,2017,53,55,709855.414,735229.632,False,False,False,False,,False,b
+1003067,GCC RIO GRANDE INC,CO,cement,2018,55,60,735229.632,639143.708,False,False,False,True,,False,b
+1003067,GCC RIO GRANDE INC,CO,cement,2019,60,66,639143.708,741982.774,False,False,False,False,,False,b
+1003093,NUCOR STEEL MEMPHIS INC,TN,steel,2013,95,92,79487.61,103134.922,False,False,False,False,,False,b
+1003093,NUCOR STEEL MEMPHIS INC,TN,steel,2014,92,103,103134.922,105804.416,False,False,False,False,,False,b
+1003093,NUCOR STEEL MEMPHIS INC,TN,steel,2015,103,81,105804.416,83851.774,False,False,False,True,,False,c
+1003093,NUCOR STEEL MEMPHIS INC,TN,steel,2016,81,138,83851.774,105879.638,False,False,False,False,,False,b
+1003093,NUCOR STEEL MEMPHIS INC,TN,steel,2017,138,159,105879.638,171174.044,False,False,False,False,,False,c
+1003093,NUCOR STEEL MEMPHIS INC,TN,steel,2018,159,164,171174.044,196262.808,False,False,False,False,,False,c
+1003093,NUCOR STEEL MEMPHIS INC,TN,steel,2019,164,147,196262.808,157366.392,False,False,False,True,,False,c
+1003268,ALTON STEEL COMPANY,IL,steel,2013,46,60,64545.108,57712.064,False,False,False,True,,False,b
+1003268,ALTON STEEL COMPANY,IL,steel,2014,60,67,57712.064,59393.212,False,False,False,False,,False,b
+1003268,ALTON STEEL COMPANY,IL,steel,2015,67,51,59393.212,41463.996,False,True,False,True,,False,b
+1003268,ALTON STEEL COMPANY,IL,steel,2016,51,39,41463.996,32031.844,False,False,False,True,,False,b
+1003268,ALTON STEEL COMPANY,IL,steel,2017,39,95,32031.844,33929.94,False,False,False,False,,False,a
+1003268,ALTON STEEL COMPANY,IL,steel,2018,95,94,33929.94,33551.38,False,False,False,False,,False,b
+1003268,ALTON STEEL COMPANY,IL,steel,2019,94,89,33551.38,34862.128,False,False,False,False,,False,b
+1003403,CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS,MI,steel,2013,190,192,1496832.594,1575322.312,False,False,False,False,,False,c
+1003403,CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS,MI,steel,2014,192,179,1575322.312,1465908.204,False,False,False,False,,False,c
+1003403,CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS,MI,steel,2015,179,181,1465908.204,1440877.778,False,False,False,False,,False,c
+1003403,CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS,MI,steel,2016,181,215,1440877.778,1515419.344,False,False,False,False,,False,c
+1003403,CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS,MI,steel,2017,215,202,1515419.344,1240664.998,False,False,False,True,,False,c
+1003403,CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS,MI,steel,2018,202,179,1240664.998,1385878.706,False,False,False,False,,False,c
+1003403,CLEVELAND-CLIFFS STEEL CORPORATION DEARBORN WORKS,MI,steel,2019,179,164,1385878.706,1224068.958,False,False,False,True,,False,c
+1003457,"Nucor Steel Tuscaloosa, Inc.",AL,steel,2013,186,192,275103.18,244694.004,False,False,False,True,,False,c
+1003457,"Nucor Steel Tuscaloosa, Inc.",AL,steel,2014,192,214,244694.004,302859.688,False,False,False,False,,False,c
+1003457,"Nucor Steel Tuscaloosa, Inc.",AL,steel,2015,214,156,302859.688,243297.42,False,False,False,True,,False,c
+1003457,"Nucor Steel Tuscaloosa, Inc.",AL,steel,2016,156,189,243297.42,265734.544,False,False,False,False,,False,c
+1003457,"Nucor Steel Tuscaloosa, Inc.",AL,steel,2017,189,204,265734.544,307954.468,False,False,False,False,,False,c
+1003457,"Nucor Steel Tuscaloosa, Inc.",AL,steel,2018,204,202,307954.468,281210.66,False,False,False,False,,False,c
+1003457,"Nucor Steel Tuscaloosa, Inc.",AL,steel,2019,202,168,281210.66,225305.12,False,False,False,True,,False,c
+1003474,CHARTER STEEL CLEVELAND *,OH,steel,2013,153,129,128043.812,128293.372,False,False,False,False,,False,c
+1003474,CHARTER STEEL CLEVELAND *,OH,steel,2014,129,119,128293.372,145501.648,False,False,False,False,,False,c
+1003474,CHARTER STEEL CLEVELAND *,OH,steel,2015,119,127,145501.648,155223.308,False,False,False,False,,False,c
+1003474,CHARTER STEEL CLEVELAND *,OH,steel,2016,127,157,155223.308,117498.116,False,False,False,True,,False,c
+1003474,CHARTER STEEL CLEVELAND *,OH,steel,2017,157,139,117498.116,126736.344,False,False,False,False,,False,c
+1003474,CHARTER STEEL CLEVELAND *,OH,steel,2018,139,119,126736.344,142342.648,False,False,False,False,,False,c
+1003474,CHARTER STEEL CLEVELAND *,OH,steel,2019,119,128,142342.648,123758.876,False,False,False,True,,False,c
+1003507,"Gerdau Ameristeel US, Inc - Charlotte Mill",NC,steel,2013,103,92,47378.852,51491.78,False,False,False,False,,False,c
+1003507,"Gerdau Ameristeel US, Inc - Charlotte Mill",NC,steel,2014,92,112,51491.78,48970.596,False,False,False,False,,False,b
+1003507,"Gerdau Ameristeel US, Inc - Charlotte Mill",NC,steel,2015,112,54,48970.596,33824.528,True,True,False,True,,False,c
+1003507,"Gerdau Ameristeel US, Inc - Charlotte Mill",NC,steel,2016,54,80,33824.528,34754.628,False,False,False,False,,False,b
+1003507,"Gerdau Ameristeel US, Inc - Charlotte Mill",NC,steel,2017,80,87,34754.628,42165.428,False,False,False,False,,False,b
+1003507,"Gerdau Ameristeel US, Inc - Charlotte Mill",NC,steel,2018,87,94,42165.428,46157.52,False,False,False,False,,False,b
+1003507,"Gerdau Ameristeel US, Inc - Charlotte Mill",NC,steel,2019,94,109,46157.52,55844.008,False,False,False,False,,False,b
+1003643,PHOENIX CEMENT COMPANY\S CLARKDALE FACILITY,AZ,cement,2013,33,41,350988.864,435656.806,False,False,False,False,,False,a
+1003643,PHOENIX CEMENT COMPANY\S CLARKDALE FACILITY,AZ,cement,2014,41,19,435656.806,450080.838,True,False,False,False,,False,b
+1003643,PHOENIX CEMENT COMPANY\S CLARKDALE FACILITY,AZ,cement,2016,35,62,533508.068,424915.128,False,False,False,True,,False,a
+1003643,PHOENIX CEMENT COMPANY\S CLARKDALE FACILITY,AZ,cement,2017,62,53,424915.128,501744.908,False,False,False,False,,False,b
+1003643,PHOENIX CEMENT COMPANY\S CLARKDALE FACILITY,AZ,cement,2018,53,49,501744.908,653574.768,False,False,False,False,,False,b
+1003643,PHOENIX CEMENT COMPANY\S CLARKDALE FACILITY,AZ,cement,2019,49,86,653574.768,626465.708,False,False,False,False,,False,b
+1003716,"Ferroglobe USA Bridgeport, LLC, FKA-TENNESSEE ALLOYS CORPORATION",AL,steel,2013,69,92,138358.244,158931.646,False,False,False,False,,False,b
+1003716,"Ferroglobe USA Bridgeport, LLC, FKA-TENNESSEE ALLOYS CORPORATION",AL,steel,2014,92,61,158931.646,139747.258,False,False,False,True,,False,b
+1003716,"Ferroglobe USA Bridgeport, LLC, FKA-TENNESSEE ALLOYS CORPORATION",AL,steel,2015,61,74,139747.258,164580.822,False,False,False,False,,False,b
+1003716,"Ferroglobe USA Bridgeport, LLC, FKA-TENNESSEE ALLOYS CORPORATION",AL,steel,2016,74,74,164580.822,136532.026,False,False,False,True,,False,b
+1003716,"Ferroglobe USA Bridgeport, LLC, FKA-TENNESSEE ALLOYS CORPORATION",AL,steel,2017,74,107,136532.026,171163.526,False,False,False,False,,False,b
+1003716,"Ferroglobe USA Bridgeport, LLC, FKA-TENNESSEE ALLOYS CORPORATION",AL,steel,2018,107,84,171163.526,162097.674,False,False,False,False,,False,c
+1003716,"Ferroglobe USA Bridgeport, LLC, FKA-TENNESSEE ALLOYS CORPORATION",AL,steel,2019,84,69,162097.674,115442.33,False,True,False,True,,False,b
+1003757,"Amsted Rail Company, Inc.",IL,steel,2013,241,213,3774775.984,3932627.618,False,False,False,False,,False,c
+1003757,"Amsted Rail Company, Inc.",IL,steel,2014,213,206,3932627.618,3680635.95,False,False,False,False,,False,c
+1003757,"Amsted Rail Company, Inc.",IL,steel,2015,206,188,3680635.95,1956876.098,False,True,False,True,,False,c
+1003757,"Amsted Rail Company, Inc.",IL,steel,2016,188,196,1956876.098,249593.014,False,True,False,True,,False,c
+1003757,"Amsted Rail Company, Inc.",IL,steel,2017,196,190,249593.014,322335.68,False,False,False,False,,False,c
+1003757,"Amsted Rail Company, Inc.",IL,steel,2018,190,174,322335.68,1525822.088,False,False,False,False,,False,c
+1003757,"Amsted Rail Company, Inc.",IL,steel,2019,174,204,1525822.088,3063637.8439999996,False,False,False,False,,False,c
+1003799,Republic Steel - Canton Plant,OH,steel,2013,62,50,271563.588,229646.604,False,False,False,True,,False,b
+1003799,Republic Steel - Canton Plant,OH,steel,2014,50,42,229646.604,241384.612,False,False,False,False,,False,b
+1003799,Republic Steel - Canton Plant,OH,steel,2015,42,34,241384.612,176159.292,False,True,False,True,,False,b
+1003799,Republic Steel - Canton Plant,OH,steel,2016,34,29,176159.292,155774.12,False,False,False,True,,False,a
+1003799,Republic Steel - Canton Plant,OH,steel,2017,29,33,155774.12,190740.024,False,False,False,False,,False,a
+1003799,Republic Steel - Canton Plant,OH,steel,2018,33,20,190740.024,65214.104,False,True,False,True,,False,a
+1003799,Republic Steel - Canton Plant,OH,steel,2019,20,14,65214.104,31878.048,False,True,False,True,,False,a
+1003891,Heidelberg Materials US Cement LLC,IN,cement,2013,125,107,576912.218,531420.354,False,False,False,False,,False,c
+1003891,Heidelberg Materials US Cement LLC,IN,cement,2014,107,114,531420.354,569117.904,False,False,False,False,,False,c
+1003891,Heidelberg Materials US Cement LLC,IN,cement,2015,114,74,569117.904,496920.276,False,False,False,True,,False,c
+1003891,Heidelberg Materials US Cement LLC,IN,cement,2016,74,116,496920.276,574495.928,False,False,False,False,,False,b
+1003891,Heidelberg Materials US Cement LLC,IN,cement,2017,116,100,574495.928,628118.524,False,False,False,False,,False,c
+1003891,Heidelberg Materials US Cement LLC,IN,cement,2018,100,92,628118.524,509571.542,False,False,False,True,,False,c
+1003891,Heidelberg Materials US Cement LLC,IN,cement,2019,92,123,509571.542,564335.822,False,False,False,False,,False,b
+1003902,CF & I STEEL L P/ DBA ROCKY MOUNTAIN STEEL MILLS,CO,steel,2013,205,164,347443.26,321829.26,False,False,False,False,,False,c
+1003902,CF & I STEEL L P/ DBA ROCKY MOUNTAIN STEEL MILLS,CO,steel,2014,164,178,321829.26,313284.214,False,False,False,False,,False,c
+1003902,CF & I STEEL L P/ DBA ROCKY MOUNTAIN STEEL MILLS,CO,steel,2015,178,163,313284.214,302345.328,False,False,False,False,,False,c
+1003902,CF & I STEEL L P/ DBA ROCKY MOUNTAIN STEEL MILLS,CO,steel,2016,163,116,302345.328,249971.688,False,False,False,True,,False,c
+1003902,CF & I STEEL L P/ DBA ROCKY MOUNTAIN STEEL MILLS,CO,steel,2017,116,136,249971.688,289926.758,False,False,False,False,,False,c
+1003902,CF & I STEEL L P/ DBA ROCKY MOUNTAIN STEEL MILLS,CO,steel,2018,136,142,289926.758,342437.99,False,False,False,False,,False,c
+1003902,CF & I STEEL L P/ DBA ROCKY MOUNTAIN STEEL MILLS,CO,steel,2019,142,155,342437.99,305674.0,False,False,False,True,,False,c
+1004078,"Holcim (US), Inc.",MD,cement,2013,47,34,449555.108,411884.222,False,False,False,False,,False,b
+1004078,"Holcim (US), Inc.",MD,cement,2014,34,54,411884.222,527481.826,False,False,False,False,,False,a
+1004078,"Holcim (US), Inc.",MD,cement,2015,54,39,527481.826,508220.968,False,False,False,False,,False,b
+1004078,"Holcim (US), Inc.",MD,cement,2016,39,0,508220.968,241933.072,True,True,False,True,,False,a
+1004081,"CARMEUSE LIME, INC.  GRAND RIVER OPERATIONS (0243030257)",OH,lime,2013,99,37,420734.86,295518.116,True,True,False,True,,False,b
+1004081,"CARMEUSE LIME, INC.  GRAND RIVER OPERATIONS (0243030257)",OH,lime,2014,37,70,295518.116,359503.494,False,False,False,False,,False,a
+1004081,"CARMEUSE LIME, INC.  GRAND RIVER OPERATIONS (0243030257)",OH,lime,2015,70,33,359503.494,261701.68,True,True,False,True,,False,b
+1004081,"CARMEUSE LIME, INC.  GRAND RIVER OPERATIONS (0243030257)",OH,lime,2016,33,93,261701.68,282638.75,False,False,False,False,,False,a
+1004081,"CARMEUSE LIME, INC.  GRAND RIVER OPERATIONS (0243030257)",OH,lime,2017,93,69,282638.75,336950.26,False,False,False,False,,False,b
+1004081,"CARMEUSE LIME, INC.  GRAND RIVER OPERATIONS (0243030257)",OH,lime,2018,69,76,336950.26,383897.11,False,False,False,False,,False,b
+1004081,"CARMEUSE LIME, INC.  GRAND RIVER OPERATIONS (0243030257)",OH,lime,2019,76,46,383897.11,301071.718,False,False,False,True,,False,b
+1004174,NEVADA CEMENT COMPANY,NV,cement,2013,142,169,396821.68,437996.132,False,False,False,False,,False,c
+1004174,NEVADA CEMENT COMPANY,NV,cement,2014,169,201,437996.132,453727.29,False,False,False,False,,False,c
+1004174,NEVADA CEMENT COMPANY,NV,cement,2015,201,184,453727.29,446543.686,False,False,False,False,,False,c
+1004174,NEVADA CEMENT COMPANY,NV,cement,2016,184,157,446543.686,455607.178,False,False,False,False,,False,c
+1004174,NEVADA CEMENT COMPANY,NV,cement,2017,157,84,455607.178,364473.75,False,False,False,True,,False,c
+1004174,NEVADA CEMENT COMPANY,NV,cement,2018,84,207,364473.75,410471.284,False,False,False,False,,False,b
+1004174,NEVADA CEMENT COMPANY,NV,cement,2019,207,164,410471.284,336015.366,False,False,False,True,,False,c
+1004215,Cleveland-Cliffs Steelton LLC,PA,steel,2013,79,66,146449.11,143146.52,False,False,False,False,,False,b
+1004215,Cleveland-Cliffs Steelton LLC,PA,steel,2014,66,73,143146.52,135596.484,False,False,False,False,,False,b
+1004215,Cleveland-Cliffs Steelton LLC,PA,steel,2015,73,65,135596.484,113544.828,False,False,False,True,,False,b
+1004215,Cleveland-Cliffs Steelton LLC,PA,steel,2016,65,49,113544.828,84102.856,False,True,False,True,,False,b
+1004215,Cleveland-Cliffs Steelton LLC,PA,steel,2017,49,71,84102.856,103102.508,False,False,False,False,,False,b
+1004215,Cleveland-Cliffs Steelton LLC,PA,steel,2018,71,55,103102.508,99224.108,False,False,False,False,,False,b
+1004215,Cleveland-Cliffs Steelton LLC,PA,steel,2019,55,57,99224.108,96954.976,False,False,False,False,,False,b
+1004385,Central Plains Cement Company LLC,MO,cement,2017,23,21,806351.75,779624.34,False,False,False,False,,False,a
+1004385,Central Plains Cement Company LLC,MO,cement,2018,21,28,779624.34,753817.65,False,False,False,False,,False,a
+1004385,Central Plains Cement Company LLC,MO,cement,2019,28,17,753817.65,742502.64,False,False,False,False,,False,a
+1004386,MISSISSIPPI LIME COMPANY,MO,lime,2013,225,208,2575783.72,2583643.386,False,False,False,False,,False,c
+1004386,MISSISSIPPI LIME COMPANY,MO,lime,2014,208,190,2583643.386,2718218.546,False,False,False,False,,False,c
+1004386,MISSISSIPPI LIME COMPANY,MO,lime,2015,190,188,2718218.546,2430415.33,False,False,False,True,,False,c
+1004386,MISSISSIPPI LIME COMPANY,MO,lime,2016,188,218,2430415.33,2379369.006,False,False,False,False,,False,c
+1004386,MISSISSIPPI LIME COMPANY,MO,lime,2017,218,206,2379369.006,2514353.378,False,False,False,False,,False,c
+1004386,MISSISSIPPI LIME COMPANY,MO,lime,2018,206,187,2514353.378,2659138.974,False,False,False,False,,False,c
+1004386,MISSISSIPPI LIME COMPANY,MO,lime,2019,187,184,2659138.974,2613596.922,False,False,False,False,,False,c
+1004517,MISSISSIPPI LIME CO - VERONA PLANT,KY,lime,2013,51,43,297762.658,294945.148,False,False,False,False,,False,b
+1004517,MISSISSIPPI LIME CO - VERONA PLANT,KY,lime,2014,43,53,294945.148,330782.554,False,False,False,False,,False,b
+1004517,MISSISSIPPI LIME CO - VERONA PLANT,KY,lime,2015,53,55,330782.554,297455.144,False,False,False,True,,False,b
+1004517,MISSISSIPPI LIME CO - VERONA PLANT,KY,lime,2016,55,82,297455.144,326600.09,False,False,False,False,,False,b
+1004517,MISSISSIPPI LIME CO - VERONA PLANT,KY,lime,2017,82,72,326600.09,331310.95,False,False,False,False,,False,b
+1004517,MISSISSIPPI LIME CO - VERONA PLANT,KY,lime,2018,72,54,331310.95,333312.518,False,False,False,False,,False,b
+1004517,MISSISSIPPI LIME CO - VERONA PLANT,KY,lime,2019,54,44,333312.518,326482.53,False,False,False,False,,False,b
+1004569,CARMEUSE LIME & STONE INC,AL,lime,2013,199,198,772861.614,791331.818,False,False,False,False,,False,c
+1004569,CARMEUSE LIME & STONE INC,AL,lime,2014,198,203,791331.818,781028.178,False,False,False,False,,False,c
+1004569,CARMEUSE LIME & STONE INC,AL,lime,2015,203,196,781028.178,830116.28,False,False,False,False,,False,c
+1004569,CARMEUSE LIME & STONE INC,AL,lime,2016,196,217,830116.28,761649.55,False,False,False,False,,False,c
+1004569,CARMEUSE LIME & STONE INC,AL,lime,2017,217,201,761649.55,761536.88,False,False,False,False,,False,c
+1004569,CARMEUSE LIME & STONE INC,AL,lime,2018,201,200,761536.88,757134.044,False,False,False,False,,False,c
+1004569,CARMEUSE LIME & STONE INC,AL,lime,2019,200,202,757134.044,722451.238,False,False,False,False,,False,c
+1004616,"Steel Dynamics Columbus, LLC",MS,steel,2013,228,210,568649.36,643269.84,False,False,False,False,,False,c
+1004616,"Steel Dynamics Columbus, LLC",MS,steel,2014,210,219,643269.84,736244.956,False,False,False,False,,False,c
+1004616,"Steel Dynamics Columbus, LLC",MS,steel,2015,219,190,736244.956,656464.54,False,False,False,True,,False,c
+1004616,"Steel Dynamics Columbus, LLC",MS,steel,2016,190,222,656464.54,604279.94,False,False,False,False,,False,c
+1004616,"Steel Dynamics Columbus, LLC",MS,steel,2017,222,218,604279.94,513854.852,False,False,False,True,,False,c
+1004616,"Steel Dynamics Columbus, LLC",MS,steel,2018,218,212,513854.852,569446.724,False,False,False,False,,False,c
+1004616,"Steel Dynamics Columbus, LLC",MS,steel,2019,212,210,569446.724,514108.016,False,False,False,False,,False,c
+1004811,KEYSTONE STEEL & WIRE CO,IL,steel,2013,167,126,160234.48,156088.236,False,False,False,False,,False,c
+1004811,KEYSTONE STEEL & WIRE CO,IL,steel,2014,126,116,156088.236,135702.504,False,False,False,True,,False,c
+1004811,KEYSTONE STEEL & WIRE CO,IL,steel,2015,116,140,135702.504,166598.084,False,False,False,False,,False,c
+1004811,KEYSTONE STEEL & WIRE CO,IL,steel,2016,140,150,166598.084,133173.988,False,False,False,True,,False,c
+1004811,KEYSTONE STEEL & WIRE CO,IL,steel,2017,150,154,133173.988,148411.576,False,False,False,False,,False,c
+1004811,KEYSTONE STEEL & WIRE CO,IL,steel,2018,154,159,148411.576,160937.336,False,False,False,False,,False,c
+1004811,KEYSTONE STEEL & WIRE CO,IL,steel,2019,159,110,160937.336,137908.988,False,False,False,True,,False,c
+1004899,ST MARYS CEMENT INC-DIXON PLANT,IL,cement,2017,25,14,245725.57,173136.27,False,True,False,True,,False,a
+1005003,BRACKENRIDGE PLANT,PA,steel,2013,45,27,154143.124,157590.192,False,False,False,False,,False,b
+1005003,BRACKENRIDGE PLANT,PA,steel,2014,27,35,157590.192,216261.384,False,False,False,False,,False,a
+1005003,BRACKENRIDGE PLANT,PA,steel,2015,35,5,216261.384,146125.26,True,True,False,True,,False,a
+1005283,SSAB ALABAMA INCORPORATED,AL,steel,2013,219,227,287821.028,321569.956,False,False,False,False,,False,c
+1005283,SSAB ALABAMA INCORPORATED,AL,steel,2014,227,230,321569.956,328172.756,False,False,False,False,,False,c
+1005283,SSAB ALABAMA INCORPORATED,AL,steel,2015,230,212,328172.756,277196.98,False,False,False,True,,False,c
+1005283,SSAB ALABAMA INCORPORATED,AL,steel,2016,212,230,277196.98,293388.112,False,False,False,False,,False,c
+1005283,SSAB ALABAMA INCORPORATED,AL,steel,2017,230,235,293388.112,302438.856,False,False,False,False,,False,c
+1005283,SSAB ALABAMA INCORPORATED,AL,steel,2018,235,250,302438.856,334957.42,False,False,False,False,,False,c
+1005283,SSAB ALABAMA INCORPORATED,AL,steel,2019,250,213,334957.42,314646.372,False,False,False,False,,False,c
+1005344,CHAPARRAL STEEL MIDLOTHIAN PLANT,TX,steel,2013,174,166,232393.48,204088.924,False,False,False,True,,False,c
+1005344,CHAPARRAL STEEL MIDLOTHIAN PLANT,TX,steel,2014,166,180,204088.924,230974.104,False,False,False,False,,False,c
+1005344,CHAPARRAL STEEL MIDLOTHIAN PLANT,TX,steel,2015,180,170,230974.104,220142.916,False,False,False,False,,False,c
+1005344,CHAPARRAL STEEL MIDLOTHIAN PLANT,TX,steel,2016,170,142,220142.916,194681.3,False,False,False,True,,False,c
+1005344,CHAPARRAL STEEL MIDLOTHIAN PLANT,TX,steel,2017,142,185,194681.3,211706.856,False,False,False,False,,False,c
+1005344,CHAPARRAL STEEL MIDLOTHIAN PLANT,TX,steel,2018,185,185,211706.856,247221.048,False,False,False,False,,False,c
+1005344,CHAPARRAL STEEL MIDLOTHIAN PLANT,TX,steel,2019,185,195,247221.048,261478.04,False,False,False,False,,False,c
+1005629,St Marys Cement INC,MI,cement,2013,67,52,875935.556,941254.222,False,False,False,False,,False,b
+1005629,St Marys Cement INC,MI,cement,2014,52,56,941254.222,831404.684,False,False,False,True,,False,b
+1005629,St Marys Cement INC,MI,cement,2015,56,85,831404.684,1019533.922,False,False,False,False,,False,b
+1005629,St Marys Cement INC,MI,cement,2016,85,70,1019533.922,978107.04,False,False,False,False,,False,b
+1005629,St Marys Cement INC,MI,cement,2017,70,53,978107.04,1052516.558,False,False,False,False,,False,b
+1005629,St Marys Cement INC,MI,cement,2018,53,43,1052516.558,919630.058,False,False,False,True,,False,b
+1005629,St Marys Cement INC,MI,cement,2019,43,42,919630.058,1193690.682,False,False,False,False,,False,b
+1005700,Nucor Steel Gallatin LLC,KY,steel,2013,138,132,191487.624,199455.324,False,False,False,False,,False,c
+1005700,Nucor Steel Gallatin LLC,KY,steel,2014,132,118,199455.324,239035.232,False,False,False,False,,False,c
+1005700,Nucor Steel Gallatin LLC,KY,steel,2015,118,103,239035.232,227887.664,False,False,False,False,,False,c
+1005700,Nucor Steel Gallatin LLC,KY,steel,2016,103,130,227887.664,224878.532,False,False,False,False,,False,c
+1005700,Nucor Steel Gallatin LLC,KY,steel,2017,130,135,224878.532,287762.376,False,False,False,False,,False,c
+1005700,Nucor Steel Gallatin LLC,KY,steel,2018,135,127,287762.376,321468.68,False,False,False,False,,False,c
+1005700,Nucor Steel Gallatin LLC,KY,steel,2019,127,128,321468.68,263210.584,False,False,False,True,,False,c
+1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,2013,40,22,656713.0,706686.0,False,False,False,False,,False,b
+1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,2014,22,31,706686.0,653361.778,False,False,False,False,,False,a
+1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,2015,31,33,653361.778,785720.282,False,False,False,False,,False,a
+1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,2016,33,53,785720.282,730113.974,False,False,False,False,,False,a
+1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,2017,53,55,730113.974,580479.604,False,False,False,True,,False,b
+1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,2018,55,24,580479.604,437585.664,True,False,False,True,,False,b
+1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,2019,24,45,437585.664,444887.172,False,False,False,False,,False,a
+1005828,GRAYMONT WESTERN US INC PILOT PEAK,NV,lime,2013,195,193,712850.228,752908.184,False,False,False,False,,False,c
+1005828,GRAYMONT WESTERN US INC PILOT PEAK,NV,lime,2014,193,212,752908.184,714616.278,False,False,False,False,,False,c
+1005828,GRAYMONT WESTERN US INC PILOT PEAK,NV,lime,2015,212,190,714616.278,624578.034,False,False,False,True,,False,c
+1005828,GRAYMONT WESTERN US INC PILOT PEAK,NV,lime,2016,190,174,624578.034,580165.832,False,False,False,False,,False,c
+1005828,GRAYMONT WESTERN US INC PILOT PEAK,NV,lime,2017,174,190,580165.832,593672.022,False,False,False,False,,False,c
+1005828,GRAYMONT WESTERN US INC PILOT PEAK,NV,lime,2018,190,203,593672.022,608917.19,False,False,False,False,,False,c
+1005828,GRAYMONT WESTERN US INC PILOT PEAK,NV,lime,2019,203,187,608917.19,655861.84,False,False,False,False,,False,c
+1005832,NUCOR STEEL-TEXAS,TX,steel,2013,165,156,161298.278,167222.98,False,False,False,False,,False,c
+1005832,NUCOR STEEL-TEXAS,TX,steel,2014,156,163,167222.98,173580.038,False,False,False,False,,False,c
+1005832,NUCOR STEEL-TEXAS,TX,steel,2015,163,127,173580.038,134911.336,False,False,False,True,,False,c
+1005832,NUCOR STEEL-TEXAS,TX,steel,2016,127,166,134911.336,182595.078,False,False,False,False,,False,c
+1005832,NUCOR STEEL-TEXAS,TX,steel,2017,166,154,182595.078,164178.28,False,False,False,True,,False,c
+1005832,NUCOR STEEL-TEXAS,TX,steel,2018,154,169,164178.28,168155.356,False,False,False,False,,False,c
+1005832,NUCOR STEEL-TEXAS,TX,steel,2019,169,172,168155.356,179937.91,False,False,False,False,,False,c
+1005874,HOLCIM (US) INC. D/B/A LAFARGE ALPENA,MI,cement,2013,172,149,2303048.11,2199415.438,False,False,False,False,,False,c
+1005874,HOLCIM (US) INC. D/B/A LAFARGE ALPENA,MI,cement,2014,149,128,2199415.438,2005234.658,False,False,False,False,,False,c
+1005874,HOLCIM (US) INC. D/B/A LAFARGE ALPENA,MI,cement,2015,128,161,2005234.658,2167364.07,False,False,False,False,,False,c
+1005874,HOLCIM (US) INC. D/B/A LAFARGE ALPENA,MI,cement,2016,161,172,2167364.07,2129460.922,False,False,False,False,,False,c
+1005874,HOLCIM (US) INC. D/B/A LAFARGE ALPENA,MI,cement,2017,172,132,2129460.922,1840930.8,False,False,False,True,,False,c
+1005874,HOLCIM (US) INC. D/B/A LAFARGE ALPENA,MI,cement,2018,132,157,1840930.8,1709441.292,False,False,False,False,,False,c
+1005874,HOLCIM (US) INC. D/B/A LAFARGE ALPENA,MI,cement,2019,157,137,1709441.292,1792093.716,False,False,False,False,,False,c
+1005976,NUCOR STEEL DECATUR,AL,steel,2013,195,199,343743.604,389986.928,False,False,False,False,,False,c
+1005976,NUCOR STEEL DECATUR,AL,steel,2014,199,201,389986.928,450586.268,False,False,False,False,,False,c
+1005976,NUCOR STEEL DECATUR,AL,steel,2015,201,186,450586.268,453091.968,False,False,False,False,,False,c
+1005976,NUCOR STEEL DECATUR,AL,steel,2016,186,233,453091.968,593651.988,False,False,False,False,,False,c
+1005976,NUCOR STEEL DECATUR,AL,steel,2017,233,204,593651.988,383258.0,False,True,False,True,,False,c
+1005976,NUCOR STEEL DECATUR,AL,steel,2018,204,201,383258.0,401422.34,False,False,False,False,,False,c
+1005976,NUCOR STEEL DECATUR,AL,steel,2019,201,204,401422.34,516196.218,False,False,False,False,,False,c
+1005978,MOUNTAIN CEMENT CO,WY,cement,2013,122,136,609788.416,613013.248,False,False,False,False,,False,c
+1005978,MOUNTAIN CEMENT CO,WY,cement,2014,136,137,613013.248,587959.422,False,False,False,False,,False,c
+1005978,MOUNTAIN CEMENT CO,WY,cement,2015,137,131,587959.422,638045.676,False,False,False,False,,False,c
+1005978,MOUNTAIN CEMENT CO,WY,cement,2016,131,140,638045.676,558141.83,False,False,False,True,,False,c
+1005978,MOUNTAIN CEMENT CO,WY,cement,2017,140,146,558141.83,637499.382,False,False,False,False,,False,c
+1005978,MOUNTAIN CEMENT CO,WY,cement,2018,146,138,637499.382,561643.6,False,False,False,True,,False,c
+1005978,MOUNTAIN CEMENT CO,WY,cement,2019,138,122,561643.6,517318.97,False,False,False,False,,False,c
+1005987,CONTINENTAL CEMENT COMPANY LLC,MO,cement,2013,55,20,733305.444,746494.54,True,False,False,False,,False,b
+1005987,CONTINENTAL CEMENT COMPANY LLC,MO,cement,2014,20,46,746494.54,816898.888,False,False,False,False,,False,a
+1005987,CONTINENTAL CEMENT COMPANY LLC,MO,cement,2015,46,60,816898.888,777575.188,False,False,False,False,,False,b
+1005987,CONTINENTAL CEMENT COMPANY LLC,MO,cement,2016,60,45,777575.188,874850.57,False,False,False,False,,False,b
+1005987,CONTINENTAL CEMENT COMPANY LLC,MO,cement,2017,45,55,874850.57,827917.542,False,False,False,False,,False,b
+1005987,CONTINENTAL CEMENT COMPANY LLC,MO,cement,2018,55,25,827917.542,739982.392,True,False,False,True,,False,b
+1005987,CONTINENTAL CEMENT COMPANY LLC,MO,cement,2019,25,18,739982.392,768152.626,False,False,False,False,,False,a
+1006077,Davenport Plant,IA,cement,2013,103,112,936579.684,1025102.334,False,False,False,False,,False,c
+1006077,Davenport Plant,IA,cement,2014,112,114,1025102.334,1022729.69,False,False,False,False,,False,c
+1006077,Davenport Plant,IA,cement,2015,114,112,1022729.69,1010413.236,False,False,False,False,,False,c
+1006077,Davenport Plant,IA,cement,2016,112,126,1010413.236,1135341.326,False,False,False,False,,False,c
+1006077,Davenport Plant,IA,cement,2017,126,133,1135341.326,1057005.3,False,False,False,False,,False,c
+1006077,Davenport Plant,IA,cement,2018,133,125,1057005.3,889468.176,False,False,False,True,,False,c
+1006077,Davenport Plant,IA,cement,2019,125,105,889468.176,787485.168,False,False,False,True,,False,c
+1006136,Heidelberg Materials,IN,cement,2013,74,98,202405.734,242945.99,False,False,False,False,,False,b
+1006136,Heidelberg Materials,IN,cement,2014,98,86,242945.99,237634.708,False,False,False,False,,False,b
+1006136,Heidelberg Materials,IN,cement,2015,86,141,237634.708,312099.864,False,False,False,False,,False,b
+1006136,Heidelberg Materials,IN,cement,2016,141,133,312099.864,278110.066,False,False,False,True,,False,c
+1006136,Heidelberg Materials,IN,cement,2017,133,141,278110.066,346872.482,False,False,False,False,,False,c
+1006136,Heidelberg Materials,IN,cement,2018,141,118,346872.482,262831.142,False,False,False,True,,False,c
+1006136,Heidelberg Materials,IN,cement,2019,118,125,262831.142,307746.79,False,False,False,False,,False,c
+1006144,NUCOR STEEL JACKSON INC,MS,steel,2013,194,142,77197.332,69291.36,False,False,False,True,,False,c
+1006144,NUCOR STEEL JACKSON INC,MS,steel,2014,142,170,69291.36,72894.168,False,False,False,False,,False,c
+1006144,NUCOR STEEL JACKSON INC,MS,steel,2015,170,94,72894.168,52114.102,False,True,False,True,,False,c
+1006144,NUCOR STEEL JACKSON INC,MS,steel,2016,94,139,52114.102,67417.376,False,False,False,False,,False,b
+1006144,NUCOR STEEL JACKSON INC,MS,steel,2017,139,149,67417.376,81146.672,False,False,False,False,,False,c
+1006144,NUCOR STEEL JACKSON INC,MS,steel,2018,149,198,81146.672,97691.094,False,False,False,False,,False,c
+1006144,NUCOR STEEL JACKSON INC,MS,steel,2019,198,178,97691.094,96210.822,False,False,False,False,,False,c
+1006325,CLEVELAND-CLIFFS RIVERDALE LLC,IL,steel,2013,95,90,144968.42,154181.05,False,False,False,False,,False,b
+1006325,CLEVELAND-CLIFFS RIVERDALE LLC,IL,steel,2014,90,80,154181.05,151520.896,False,False,False,False,,False,b
+1006325,CLEVELAND-CLIFFS RIVERDALE LLC,IL,steel,2015,80,62,151520.896,127749.124,False,False,False,True,,False,b
+1006325,CLEVELAND-CLIFFS RIVERDALE LLC,IL,steel,2016,62,102,127749.124,151711.244,False,False,False,False,,False,b
+1006325,CLEVELAND-CLIFFS RIVERDALE LLC,IL,steel,2017,102,94,151711.244,157221.288,False,False,False,False,,False,c
+1006325,CLEVELAND-CLIFFS RIVERDALE LLC,IL,steel,2018,94,81,157221.288,158125.596,False,False,False,False,,False,b
+1006325,CLEVELAND-CLIFFS RIVERDALE LLC,IL,steel,2019,81,68,158125.596,157859.628,False,False,False,False,,False,b
+1006336,LHOIST NORTH AMERICA OF ALABAMA-ALABASTER PLANT,AL,lime,2016,65,89,129192.772,151619.354,False,False,False,False,,False,b
+1006336,LHOIST NORTH AMERICA OF ALABAMA-ALABASTER PLANT,AL,lime,2017,89,74,151619.354,114367.584,False,False,False,True,,False,b
+1006336,LHOIST NORTH AMERICA OF ALABAMA-ALABASTER PLANT,AL,lime,2018,74,131,114367.584,222619.78,False,False,False,False,,False,b
+1006336,LHOIST NORTH AMERICA OF ALABAMA-ALABASTER PLANT,AL,lime,2019,131,136,222619.78,221645.75,False,False,False,False,,False,c
+1006341,NUCOR STEEL AUBURN INC,NY,steel,2013,37,16,90992.556,85918.948,True,False,False,False,,False,a
+1006341,NUCOR STEEL AUBURN INC,NY,steel,2015,25,16,96632.288,98770.932,False,False,False,False,,False,a
+1006341,NUCOR STEEL AUBURN INC,NY,steel,2017,26,15,102874.088,103971.236,False,False,False,False,,False,a
+1006370,WYOMING LIME PRODUCERS,WY,lime,2013,34,42,181941.682,186916.292,False,False,False,False,,False,a
+1006370,WYOMING LIME PRODUCERS,WY,lime,2014,42,60,186916.292,201703.802,False,False,False,False,,False,b
+1006370,WYOMING LIME PRODUCERS,WY,lime,2015,60,61,201703.802,189417.946,False,False,False,False,,False,b
+1006370,WYOMING LIME PRODUCERS,WY,lime,2016,61,43,189417.946,174307.59,False,False,False,False,,False,b
+1006370,WYOMING LIME PRODUCERS,WY,lime,2017,43,14,174307.59,175590.782,True,False,False,False,,False,b
+1006370,WYOMING LIME PRODUCERS,WY,lime,2019,40,19,199073.416,186322.068,True,False,False,False,,False,b
+1006450,HERCULES CEMENT STOCKERTOWN PLT QUARRY,PA,cement,2015,27,20,669724.82,686849.992,False,False,False,False,,False,a
+1006450,HERCULES CEMENT STOCKERTOWN PLT QUARRY,PA,cement,2016,20,18,686849.992,735684.996,False,False,False,False,,False,a
+1006473,Ferroglobe USA Metallurgical Inc. FKA-GLOBE METALLURGICAL INC. (0684000105),OH,steel,2013,38,13,357019.54,299966.788,True,False,False,True,,False,a
+1006473,Ferroglobe USA Metallurgical Inc. FKA-GLOBE METALLURGICAL INC. (0684000105),OH,steel,2015,23,16,337881.99,298907.592,False,False,False,True,,False,a
+1006473,Ferroglobe USA Metallurgical Inc. FKA-GLOBE METALLURGICAL INC. (0684000105),OH,steel,2018,24,16,330754.588,284104.988,False,False,False,True,,False,a
+1006708,CMC Steel New Jersey,NJ,steel,2013,64,62,45524.96,43451.808,False,False,False,False,,False,b
+1006708,CMC Steel New Jersey,NJ,steel,2014,62,67,43451.808,51904.496,False,False,False,False,,False,b
+1006708,CMC Steel New Jersey,NJ,steel,2015,67,71,51904.496,53447.892,False,False,False,False,,False,b
+1006708,CMC Steel New Jersey,NJ,steel,2016,71,56,53447.892,56650.816,False,False,False,False,,False,b
+1006708,CMC Steel New Jersey,NJ,steel,2017,56,57,56650.816,54017.612,False,False,False,False,,False,b
+1006708,CMC Steel New Jersey,NJ,steel,2018,57,69,54017.612,64034.54,False,False,False,False,,False,b
+1006708,CMC Steel New Jersey,NJ,steel,2019,69,53,64034.54,59135.58,False,False,False,False,,False,b
+1006738,ILLINOIS CEMENT CO,IL,cement,2018,25,27,787179.198,791772.658,False,False,False,False,,False,a
+1006738,ILLINOIS CEMENT CO,IL,cement,2019,27,13,791772.658,651628.804,True,False,False,True,,False,a
+1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,2013,32,48,190881.88,195684.364,False,False,False,False,,False,a
+1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,2014,48,66,195684.364,205604.524,False,False,False,False,,False,b
+1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,2015,66,49,205604.524,160519.896,False,False,False,True,,False,b
+1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,2016,49,62,160519.896,180282.672,False,False,False,False,,False,b
+1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,2017,62,41,180282.672,176917.784,False,False,False,False,,False,b
+1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,2018,41,58,176917.784,176815.284,False,False,False,False,,False,b
+1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,2019,58,33,176815.284,153388.072,False,False,False,True,,False,b
+1006785,ARMSTRONG CEMENT & SUPPLY,PA,cement,2013,53,38,159648.44,155274.06,False,False,False,False,,False,b
+1006785,ARMSTRONG CEMENT & SUPPLY,PA,cement,2014,38,51,155274.06,135075.42,False,False,False,True,,False,a
+1006785,ARMSTRONG CEMENT & SUPPLY,PA,cement,2015,51,38,135075.42,150925.5,False,False,False,False,,False,b
+1006785,ARMSTRONG CEMENT & SUPPLY,PA,cement,2016,38,66,150925.5,198624.9,False,False,False,False,,False,a
+1006785,ARMSTRONG CEMENT & SUPPLY,PA,cement,2017,66,44,198624.9,181805.3,False,False,False,False,,False,b
+1006785,ARMSTRONG CEMENT & SUPPLY,PA,cement,2018,44,32,181805.3,161860.5,False,False,False,True,,False,b
+1006785,ARMSTRONG CEMENT & SUPPLY,PA,cement,2019,32,54,161860.5,192341.94,False,False,False,False,,False,a
+1006911,LHOIST NORTH AMERICA,AZ,lime,2013,254,233,757071.952,778475.924,False,False,False,False,,False,c
+1006911,LHOIST NORTH AMERICA,AZ,lime,2014,233,238,778475.924,722949.284,False,False,False,False,,False,c
+1006911,LHOIST NORTH AMERICA,AZ,lime,2015,238,256,722949.284,720535.98,False,False,False,False,,False,c
+1006911,LHOIST NORTH AMERICA,AZ,lime,2016,256,223,720535.98,758647.168,False,False,False,False,,False,c
+1006911,LHOIST NORTH AMERICA,AZ,lime,2017,223,240,758647.168,815404.698,False,False,False,False,,False,c
+1006911,LHOIST NORTH AMERICA,AZ,lime,2018,240,248,815404.698,810465.5,False,False,False,False,,False,c
+1006911,LHOIST NORTH AMERICA,AZ,lime,2019,248,227,810465.5,791590.7,False,False,False,False,,False,c
+1007177,Cleveland-Cliffs Cleveland Works LLC,OH,steel,2013,202,170,4121427.898,4141485.156,False,False,False,False,,False,c
+1007177,Cleveland-Cliffs Cleveland Works LLC,OH,steel,2014,170,156,4141485.156,4588268.66,False,False,False,False,,False,c
+1007177,Cleveland-Cliffs Cleveland Works LLC,OH,steel,2015,156,167,4588268.66,4382145.26,False,False,False,False,,False,c
+1007177,Cleveland-Cliffs Cleveland Works LLC,OH,steel,2016,167,193,4382145.26,4598319.12,False,False,False,False,,False,c
+1007177,Cleveland-Cliffs Cleveland Works LLC,OH,steel,2017,193,163,4598319.12,4401241.066,False,False,False,False,,False,c
+1007177,Cleveland-Cliffs Cleveland Works LLC,OH,steel,2018,163,153,4401241.066,4190389.274,False,False,False,False,,False,c
+1007177,Cleveland-Cliffs Cleveland Works LLC,OH,steel,2019,153,167,4190389.274,4105846.088,False,False,False,False,,False,c
+1007216,Central Plains Cement Company,OK,cement,2013,134,137,410849.168,488152.978,False,False,False,False,,False,c
+1007216,Central Plains Cement Company,OK,cement,2014,137,133,488152.978,468044.7,False,False,False,False,,False,c
+1007216,Central Plains Cement Company,OK,cement,2015,133,131,468044.7,462474.756,False,False,False,False,,False,c
+1007216,Central Plains Cement Company,OK,cement,2016,131,160,462474.756,515397.202,False,False,False,False,,False,c
+1007216,Central Plains Cement Company,OK,cement,2017,160,166,515397.202,515294.486,False,False,False,False,,False,c
+1007216,Central Plains Cement Company,OK,cement,2018,166,163,515294.486,512302.902,False,False,False,False,,False,c
+1007216,Central Plains Cement Company,OK,cement,2019,163,141,512302.902,438272.338,False,False,False,True,,False,c
+1007563,HOLCIM (US) INC STE GENEVIEVE PLANT,MO,cement,2013,30,27,3015918.436,2776114.778,False,False,False,False,,False,a
+1007563,HOLCIM (US) INC STE GENEVIEVE PLANT,MO,cement,2014,27,16,2776114.778,3059350.642,False,False,False,False,,False,a
+1007563,HOLCIM (US) INC STE GENEVIEVE PLANT,MO,cement,2017,31,17,2414848.9,2826452.84,False,False,False,False,,False,a
+1007695,NUCOR STEEL NEBRASKA,NE,steel,2013,127,96,193606.132,189319.236,False,False,False,False,,False,c
+1007695,NUCOR STEEL NEBRASKA,NE,steel,2014,96,93,189319.236,173980.896,False,False,False,False,,False,b
+1007695,NUCOR STEEL NEBRASKA,NE,steel,2015,93,92,173980.896,151517.804,False,False,False,True,,False,b
+1007695,NUCOR STEEL NEBRASKA,NE,steel,2016,92,108,151517.804,169540.544,False,False,False,False,,False,b
+1007695,NUCOR STEEL NEBRASKA,NE,steel,2017,108,113,169540.544,177839.436,False,False,False,False,,False,c
+1007695,NUCOR STEEL NEBRASKA,NE,steel,2018,113,117,177839.436,208084.788,False,False,False,False,,False,c
+1007695,NUCOR STEEL NEBRASKA,NE,steel,2019,117,92,208084.788,179470.576,False,False,False,True,,False,c
+1007877,CEMEX CONSTRUCTION MATERIALS SOUTH LLC,CO,cement,2013,28,7,372672.15,289195.418,True,False,False,True,,False,a
+1007877,CEMEX CONSTRUCTION MATERIALS SOUTH LLC,CO,cement,2016,21,11,211681.668,252704.872,False,False,False,False,,False,a
+1007877,CEMEX CONSTRUCTION MATERIALS SOUTH LLC,CO,cement,2018,26,20,343783.37,310929.0,False,False,False,False,,False,a
+1007877,CEMEX CONSTRUCTION MATERIALS SOUTH LLC,CO,cement,2019,20,9,310929.0,269351.396,True,False,False,True,,False,a
+1007946,NUCOR STEEL DARLINGTON,SC,steel,2013,120,116,152796.992,170895.636,False,False,False,False,,False,c
+1007946,NUCOR STEEL DARLINGTON,SC,steel,2014,116,137,170895.636,186891.684,False,False,False,False,,False,c
+1007946,NUCOR STEEL DARLINGTON,SC,steel,2015,137,117,186891.684,168750.412,False,False,False,False,,False,c
+1007946,NUCOR STEEL DARLINGTON,SC,steel,2016,117,134,168750.412,184708.04,False,False,False,False,,False,c
+1007946,NUCOR STEEL DARLINGTON,SC,steel,2017,134,132,184708.04,193644.852,False,False,False,False,,False,c
+1007946,NUCOR STEEL DARLINGTON,SC,steel,2018,132,143,193644.852,198863.588,False,False,False,False,,False,c
+1007946,NUCOR STEEL DARLINGTON,SC,steel,2019,143,132,198863.588,182670.312,False,False,False,False,,False,c
+1009018,"GCC RIO GRANDE, INC. TIJERAS PLANT",NM,cement,2014,23,41,287346.488,417753.802,False,False,False,False,,False,a
+1009018,"GCC RIO GRANDE, INC. TIJERAS PLANT",NM,cement,2015,41,63,417753.802,474777.48,False,False,False,False,,False,b
+1009018,"GCC RIO GRANDE, INC. TIJERAS PLANT",NM,cement,2016,63,33,474777.48,485542.066,False,False,False,False,,False,b
+1009018,"GCC RIO GRANDE, INC. TIJERAS PLANT",NM,cement,2017,33,46,485542.066,306846.094,False,True,False,True,,False,a
+1009018,"GCC RIO GRANDE, INC. TIJERAS PLANT",NM,cement,2018,46,49,306846.094,348421.328,False,False,False,False,,False,b
+1009018,"GCC RIO GRANDE, INC. TIJERAS PLANT",NM,cement,2019,49,34,348421.328,294171.51,False,False,False,True,,False,b
+1010763,"Outokumpu Stainless USA, LLC",AL,steel,2013,187,203,33881.576,131760.344,False,False,False,False,,False,c
+1010763,"Outokumpu Stainless USA, LLC",AL,steel,2014,203,225,131760.344,212239.132,False,False,False,False,,False,c
+1010763,"Outokumpu Stainless USA, LLC",AL,steel,2015,225,211,212239.132,143344.124,False,True,False,True,,False,c
+1010763,"Outokumpu Stainless USA, LLC",AL,steel,2016,211,234,143344.124,143954.98,False,False,False,False,,False,c
+1010763,"Outokumpu Stainless USA, LLC",AL,steel,2017,234,236,143954.98,172119.168,False,False,False,False,,False,c
+1010763,"Outokumpu Stainless USA, LLC",AL,steel,2018,236,227,172119.168,167362.112,False,False,False,False,,False,c
+1010763,"Outokumpu Stainless USA, LLC",AL,steel,2019,227,199,167362.112,145377.692,False,False,False,True,,False,c
+1011697,Worthington Industries,OH,steel,2015,162,171,26046.152,22817.164,False,False,False,True,,False,c
+1011697,Worthington Industries,OH,steel,2016,171,193,22817.164,25045.456,False,False,False,False,,False,c
+1011697,Worthington Industries,OH,steel,2017,193,178,25045.456,24201.808,False,False,False,False,,False,c
+1011697,Worthington Industries,OH,steel,2018,178,179,24201.808,23749.66,False,False,False,False,,False,c
+1011697,Worthington Industries,OH,steel,2019,179,161,23749.66,23829.012,False,False,False,False,,False,c
