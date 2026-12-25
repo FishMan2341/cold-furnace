@@ -37,6 +37,7 @@ EPA's own files stop at 2023. The [open list](predictions/LIST.md) has 8 sites f
 - **Expected hit rate: 35 to 45%.** NOAA-20's flags for 2020-23 were right 8 of 23 times. S-NPP's were right 17 of 40 times once sites from the exploration half are added for years nobody had looked at.
 - **Early check of 2024: 5 of 8 right, against 4 of 129 sites not flagged.** The gap is 59 points, with a 95% interval of 23 to 98. This uses EPA reports the Environmental Integrity Project got through a records request, not an EPA release. One of the five only just counts, at 25.1%.
 - **Hand checks of the 14 flags.** News confirms 2, both steel mills their owner idled in mid-2025. One has weak support from Wikipedia. Nothing was found for the other 11, and nothing contradicted a flag.
+- **2025 is still open.** All six 2025 sites had positive 2024 emissions in that copy, so the condition on them is met.
 - **2025 may never be scored.** EPA [proposed ending the program](https://www.epa.gov/system/files/documents/2025-09/reconsideration-of-ghgrp-proposal-fact-sheet.pdf) for most industries after the 2024 reports, and moved the 2025 deadline to October 2026.
 
 There are no 2026 flags. No yearly file exists, and S-NPP data [ended on 2 November 2026](https://www.nesdis.noaa.gov/news/cessation-of-suomi-national-polar-orbiting-partnership-s-npp-data-users-onafter-november-01-2026).
