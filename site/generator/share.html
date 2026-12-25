@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Share image, 1200 by 627</title>
+<style>
+@font-face{font-family:Big;src:url(../fonts/big-shoulders.woff2);font-weight:600 900}
+@font-face{font-family:Atk;src:url(../fonts/atkinson.woff2);font-weight:400 700}
+body{margin:0;width:1200px;height:627px;background:#17110f;color:#f4e9df;font:26px/1.35 Atk;overflow:hidden;position:relative}
+h1{position:absolute;left:48px;top:34px;margin:0;font:850 104px/.94 Big;width:1110px}
+canvas{position:absolute;top:258px;width:536px;height:240px}
+p{position:absolute;margin:0;top:510px}
+b{font:850 44px/1 Big;margin-right:8px}
+footer{position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font-size:23px;color:#c9b9ae}
+</style></head><body>
+<h1>Satellites can see a steel mill go dark</h1>
+<p style="left:616px;top:138px;width:540px;font-size:26px">Checked against reported emissions: 13 of 25 flags were right, and 21 of 34 big drops were missed.</p>
+<canvas style="left:48px" data-n="172" data-d="365"></canvas><canvas style="left:616px" data-n="0" data-d="366"></canvas>
+<p style="left:48px"><b>2015</b>172 hot nights</p><p style="left:616px"><b>2016</b>0 hot nights</p>
+<footer><span>Steelworks, Ashland, Kentucky. One brick per night.</span><span>Cold Furnace</span></footer>
+<script>
+// Same wall as app.js: one brick per night, lit bricks stacked from the bottom
+const R=[[58,46,42],[94,22,14],[194,58,33],[242,122,26],[255,176,58],[255,225,140]];
+const steel=t=>{const x=Math.min(.9999,t)*5,i=x|0;return`rgb(${R[i].map((v,k)=>Math.round(v+(R[i+1][k]-v)*(x-i)))})`};
+document.querySelectorAll("canvas").forEach(c=>{const n=+c.dataset.n,W=536,H=240,cols=20,rows=19,bw=W/(cols+.5),bh=H/rows,g=c.getContext("2d");c.width=W*2;c.height=H*2;g.scale(2,2);
+for(const pass of[0,1])for(let i=0;i<+c.dataset.d;i++){const r=i/cols|0,x=(i%cols+r%2/2)*bw,y=H-(r+1)*bh,z=(Math.sin(i*127.1)*43758.5%1+1)%1,t=i<n?.97-.42*i/190-.12*z:0;
+if(!pass){if(t){g.fillStyle="#5e160e";g.fillRect(x-1,y-1,bw+2,bh+2)}}else{g.fillStyle=steel(t);g.fillRect(x+1,y+1,bw-2,bh-2)}}});
+</script></body></html>
