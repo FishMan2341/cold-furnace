@@ -1,0 +1,1825 @@
+site_id,year,hot_nights,nights_available,emissions_t,status,flag,outcome,note
+1000029,2018,134,275,509135.63599999994,not_tested,,,
+1000029,2019,147,365,545211.86,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000029,2020,132,366,466164.964,tested,0,held,
+1000029,2021,151,365,456566.07,tested,0,held,
+1000029,2022,141,365,399835.262,tested,0,held,
+1000029,2023,154,359,450046.75200000004,tested,0,held,
+1000029,2024,121,364,,tested,0,pending,
+1000029,2025,166,364,,conditional,0,pending,
+1000077,2018,31,275,78801.404,not_tested,,,
+1000077,2019,38,365,71135.432,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000077,2020,26,366,58879.528,tested,0,held,
+1000077,2021,36,365,75641.716,tested,0,held,
+1000077,2022,27,365,59930.524,tested,0,held,
+1000077,2023,12,359,25828.352,tested,1,fell,
+1000077,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1000077,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1000156,2018,142,275,6360091.484,not_tested,,,
+1000156,2019,158,365,6200941.828,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000156,2020,194,366,6173199.148,tested,0,held,
+1000156,2021,200,365,5616103.79,tested,0,held,
+1000156,2022,196,365,5598566.494,tested,0,held,
+1000156,2023,186,359,5783020.53,tested,0,held,
+1000156,2024,195,364,,tested,0,pending,
+1000156,2025,201,364,,conditional,0,pending,
+1000159,2018,0,275,190850.61599999998,not_tested,,,
+1000159,2019,0,365,187336.922,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000159,2020,0,366,171551.382,not_tested,,,fewer than 20 hot nights the year before
+1000159,2021,59,365,228039.394,not_tested,,,fewer than 20 hot nights the year before
+1000159,2022,94,365,248419.468,tested,0,held,
+1000159,2023,89,359,243031.266,tested,0,held,
+1000159,2024,90,364,,tested,0,pending,
+1000159,2025,85,364,,conditional,0,pending,
+1000177,2018,12,275,,not_tested,,,
+1000177,2019,16,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000177,2020,6,366,,not_tested,,,fewer than 20 hot nights the year before
+1000177,2021,23,365,,not_tested,,,fewer than 20 hot nights the year before
+1000177,2022,5,365,,not_tested,,,no emissions report the year before
+1000177,2023,20,359,,not_tested,,,fewer than 20 hot nights the year before
+1000177,2024,63,364,,not_tested,,,no emissions report the year before
+1000177,2025,99,364,,not_tested,,,no emissions report the year before
+1000198,2018,19,275,79702.948,not_tested,,,
+1000198,2019,18,365,95668.978,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000198,2020,24,366,79663.174,not_tested,,,fewer than 20 hot nights the year before
+1000198,2021,45,365,89982.048,tested,0,held,
+1000198,2022,42,365,78838.28,tested,0,held,
+1000198,2023,41,359,82526.03,tested,0,held,
+1000198,2024,50,364,,tested,0,pending,
+1000198,2025,37,364,,conditional,0,pending,
+1000233,2018,138,275,3656206.394,not_tested,,,
+1000233,2019,177,365,3639506.032,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000233,2020,181,366,3471269.932,tested,0,held,
+1000233,2021,194,365,3661556.908,tested,0,held,
+1000233,2022,185,365,2996185.026,tested,0,held,
+1000233,2023,179,359,3576537.488,tested,0,held,
+1000233,2024,198,364,,tested,0,pending,
+1000233,2025,196,364,,conditional,0,pending,
+1000243,2018,63,275,322382.136,not_tested,,,
+1000243,2019,47,365,325475.806,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000243,2020,40,366,345514.926,tested,0,held,
+1000243,2021,48,365,353301.226,tested,0,held,
+1000243,2022,53,365,401580.672,tested,0,held,
+1000243,2023,71,359,380736.644,tested,0,held,
+1000243,2024,63,364,,tested,0,pending,
+1000243,2025,70,364,,conditional,0,pending,
+1000247,2018,1,275,632233.804,not_tested,,,
+1000247,2019,3,365,688436.244,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000247,2020,4,366,660761.232,not_tested,,,fewer than 20 hot nights the year before
+1000247,2021,4,365,706797.58,not_tested,,,fewer than 20 hot nights the year before
+1000247,2022,3,365,733269.79,not_tested,,,fewer than 20 hot nights the year before
+1000247,2023,2,359,814742.644,not_tested,,,fewer than 20 hot nights the year before
+1000247,2024,9,364,,not_tested,,,fewer than 20 hot nights the year before
+1000247,2025,20,364,,not_tested,,,fewer than 20 hot nights the year before
+1000274,2018,96,275,4419090.466,not_tested,,,
+1000274,2019,130,365,4377141.214,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000274,2020,126,366,4069594.746,tested,0,held,
+1000274,2021,110,365,3375590.288,tested,0,held,
+1000274,2022,118,365,3228689.224,tested,0,held,
+1000274,2023,137,359,3512088.156,tested,0,held,
+1000274,2024,149,364,,tested,0,pending,
+1000274,2025,127,364,,conditional,0,pending,
+1000290,2018,3,275,234870.698,not_tested,,,
+1000290,2019,11,365,247459.82,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000290,2020,4,366,188584.94,not_tested,,,fewer than 20 hot nights the year before
+1000290,2021,14,365,237707.432,not_tested,,,fewer than 20 hot nights the year before
+1000290,2022,15,365,247358.23,not_tested,,,fewer than 20 hot nights the year before
+1000290,2023,5,359,61387.72,not_tested,,,fewer than 20 hot nights the year before
+1000290,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1000290,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1000330,2018,17,275,82503.22,not_tested,,,
+1000330,2019,11,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000330,2020,0,366,,not_tested,,,fewer than 20 hot nights the year before
+1000330,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1000330,2022,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1000330,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1000330,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1000330,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1000394,2018,74,275,63300.616,not_tested,,,
+1000394,2019,88,365,103783.224,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000394,2020,72,366,110616.724,tested,0,held,
+1000394,2021,104,365,140044.56,tested,0,held,
+1000394,2022,78,365,107935.616,tested,0,held,
+1000394,2023,79,359,103874.02,tested,0,held,
+1000394,2024,101,364,,tested,0,pending,
+1000394,2025,119,364,,conditional,0,pending,
+1000399,2018,0,275,37495.012,not_tested,,,
+1000399,2019,0,365,34940.22,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000399,2020,0,366,32716.928,not_tested,,,fewer than 20 hot nights the year before
+1000399,2021,0,365,38289.708,not_tested,,,fewer than 20 hot nights the year before
+1000399,2022,1,365,39627.052,not_tested,,,fewer than 20 hot nights the year before
+1000399,2023,0,359,34386.372,not_tested,,,fewer than 20 hot nights the year before
+1000399,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1000399,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1000418,2018,146,275,9647817.272,not_tested,,,
+1000418,2019,149,365,9015960.46,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000418,2020,174,366,8222878.476,tested,0,held,
+1000418,2021,200,365,10438953.98,tested,0,held,
+1000418,2022,192,365,10414363.172,tested,0,held,
+1000418,2023,193,359,10928816.198,tested,0,held,
+1000418,2024,189,364,,tested,0,pending,
+1000418,2025,202,364,,conditional,0,pending,
+1000533,2018,2,275,629933.054,not_tested,,,
+1000533,2019,4,365,602716.454,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000533,2020,1,366,555090.376,not_tested,,,fewer than 20 hot nights the year before
+1000533,2021,5,365,502835.312,not_tested,,,fewer than 20 hot nights the year before
+1000533,2022,20,365,468249.354,not_tested,,,fewer than 20 hot nights the year before
+1000533,2023,16,359,361182.132,tested,0,held,
+1000533,2024,13,364,,not_tested,,,fewer than 20 hot nights the year before
+1000533,2025,10,364,,not_tested,,,fewer than 20 hot nights the year before
+1000588,2018,119,275,4116378.584,not_tested,,,
+1000588,2019,134,365,4566781.224,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000588,2020,143,366,2192968.744,tested,0,fell,
+1000588,2021,148,365,2720082.9800000004,tested,0,held,
+1000588,2022,128,365,1024270.7119999999,tested,0,fell,
+1000588,2023,132,359,703786.832,tested,0,fell,
+1000588,2024,141,364,,tested,0,pending,
+1000588,2025,130,364,,conditional,0,pending,
+1000633,2018,6,275,810243.82,not_tested,,,
+1000633,2019,28,365,796965.43,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000633,2020,24,366,861909.36,tested,0,held,
+1000633,2021,11,365,911696.98,tested,1,held,
+1000633,2022,12,365,844971.1,not_tested,,,fewer than 20 hot nights the year before
+1000633,2023,29,359,799496.87,not_tested,,,fewer than 20 hot nights the year before
+1000633,2024,21,364,,tested,0,pending,
+1000633,2025,30,364,,conditional,0,pending,
+1000714,2018,77,275,103704.748,not_tested,,,
+1000714,2019,110,365,98896.092,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000714,2020,100,366,96970.988,tested,0,held,
+1000714,2021,122,365,100255.516,tested,0,held,
+1000714,2022,109,365,113493.924,tested,0,held,
+1000714,2023,123,359,97145.072,tested,0,held,
+1000714,2024,100,364,,tested,0,pending,
+1000714,2025,102,364,,conditional,0,pending,
+1000802,2018,62,275,402677.972,not_tested,,,
+1000802,2019,61,365,564950.452,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1000802,2020,8,366,371239.278,tested,1,fell,
+1000802,2021,46,365,384877.944,not_tested,,,fewer than 20 hot nights the year before
+1000802,2022,32,365,316988.53,tested,0,held,
+1000802,2023,22,359,362317.85,tested,0,held,
+1000802,2024,33,364,,tested,0,pending,
+1000802,2025,18,364,,conditional,0,pending,
+1001103,2018,101,275,88161.12,not_tested,,,
+1001103,2019,119,365,81378.232,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001103,2020,116,366,84771.744,tested,0,held,
+1001103,2021,141,365,90127.924,tested,0,held,
+1001103,2022,100,365,98773.76,tested,0,held,
+1001103,2023,126,359,86209.26,tested,0,held,
+1001103,2024,106,364,,tested,0,pending,
+1001103,2025,116,364,,conditional,0,pending,
+1001619,2018,0,275,52369.752,not_tested,,,
+1001619,2019,0,365,53180.5,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001619,2020,0,366,22526.216,not_tested,,,fewer than 20 hot nights the year before
+1001619,2021,0,365,1854.844,not_tested,,,fewer than 20 hot nights the year before
+1001619,2022,0,365,1646.244,not_tested,,,fewer than 20 hot nights the year before
+1001619,2023,0,359,827.996,not_tested,,,fewer than 20 hot nights the year before
+1001619,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1001619,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1001620,2018,153,275,8784160.482,not_tested,,,
+1001620,2019,172,365,7976507.5200000005,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001620,2020,202,366,7624475.32,tested,0,held,
+1001620,2021,218,365,7769594.698,tested,0,held,
+1001620,2022,202,365,7044976.278,tested,0,held,
+1001620,2023,210,359,7853970.624,tested,0,held,
+1001620,2024,203,364,,tested,0,pending,
+1001620,2025,210,364,,conditional,0,pending,
+1001662,2018,0,275,73266.962,not_tested,,,
+1001662,2019,1,365,65357.906,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001662,2020,2,366,63822.174,not_tested,,,fewer than 20 hot nights the year before
+1001662,2021,0,365,65905.064,not_tested,,,fewer than 20 hot nights the year before
+1001662,2022,1,365,68704.696,not_tested,,,fewer than 20 hot nights the year before
+1001662,2023,1,359,64144.056,not_tested,,,fewer than 20 hot nights the year before
+1001662,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1001662,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1001665,2018,0,275,64261.778,not_tested,,,
+1001665,2019,0,365,56992.65,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001665,2020,0,366,48428.578,not_tested,,,fewer than 20 hot nights the year before
+1001665,2021,1,365,61530.248,not_tested,,,fewer than 20 hot nights the year before
+1001665,2022,0,365,71570.27,not_tested,,,fewer than 20 hot nights the year before
+1001665,2023,0,359,72223.23,not_tested,,,fewer than 20 hot nights the year before
+1001665,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1001665,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1001689,2018,29,275,500974.972,not_tested,,,
+1001689,2019,43,365,487108.32,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001689,2020,9,366,481499.614,tested,1,held,
+1001689,2021,10,365,456824.354,not_tested,,,fewer than 20 hot nights the year before
+1001689,2022,5,365,515353.25,not_tested,,,fewer than 20 hot nights the year before
+1001689,2023,16,359,483450.39,not_tested,,,fewer than 20 hot nights the year before
+1001689,2024,19,364,,not_tested,,,fewer than 20 hot nights the year before
+1001689,2025,7,364,,not_tested,,,fewer than 20 hot nights the year before
+1001699,2018,14,275,,not_tested,,,
+1001699,2019,29,365,26580.328,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001699,2020,13,366,2999.888,tested,1,fell,
+1001699,2021,13,365,,not_tested,,,fewer than 20 hot nights the year before
+1001699,2022,18,365,8993.416,not_tested,,,fewer than 20 hot nights the year before
+1001699,2023,13,359,13380.9,not_tested,,,fewer than 20 hot nights the year before
+1001699,2024,12,364,,not_tested,,,fewer than 20 hot nights the year before
+1001699,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1001701,2018,3,275,828265.296,not_tested,,,
+1001701,2019,2,365,696172.144,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001701,2020,1,366,829774.172,not_tested,,,fewer than 20 hot nights the year before
+1001701,2021,0,365,893548.24,not_tested,,,fewer than 20 hot nights the year before
+1001701,2022,0,365,933015.196,not_tested,,,fewer than 20 hot nights the year before
+1001701,2023,2,359,939681.096,not_tested,,,fewer than 20 hot nights the year before
+1001701,2024,4,364,,not_tested,,,fewer than 20 hot nights the year before
+1001701,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1001834,2018,131,275,4361999.07,not_tested,,,
+1001834,2019,161,365,3401169.142,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001834,2020,89,366,906108.714,tested,0,fell,
+1001834,2021,155,365,548654.652,tested,0,fell,
+1001834,2022,151,365,521173.992,tested,0,held,
+1001834,2023,160,359,418955.94200000004,tested,0,held,
+1001834,2024,151,364,,tested,0,pending,
+1001834,2025,168,364,,conditional,0,pending,
+1001835,2018,23,275,684766.712,not_tested,,,
+1001835,2019,57,365,754527.64,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001835,2020,41,366,636178.636,tested,0,held,
+1001835,2021,33,365,679570.436,tested,0,held,
+1001835,2022,25,365,677950.988,tested,0,held,
+1001835,2023,38,359,646387.056,tested,0,held,
+1001835,2024,49,364,,tested,0,pending,
+1001835,2025,39,364,,conditional,0,pending,
+1001840,2018,15,275,100684.42,not_tested,,,
+1001840,2019,17,365,103642.76,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001840,2020,12,366,82291.64,not_tested,,,fewer than 20 hot nights the year before
+1001840,2021,8,365,89732.512,not_tested,,,fewer than 20 hot nights the year before
+1001840,2022,12,365,83551.436,not_tested,,,fewer than 20 hot nights the year before
+1001840,2023,25,359,92843.0,not_tested,,,fewer than 20 hot nights the year before
+1001840,2024,6,364,,tested,1,pending,
+1001840,2025,7,364,,not_tested,,,fewer than 20 hot nights the year before
+1001863,2018,2,275,316198.564,not_tested,,,
+1001863,2019,0,365,287964.074,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1001863,2020,0,366,212300.33,not_tested,,,fewer than 20 hot nights the year before
+1001863,2021,0,365,257985.28399999999,not_tested,,,fewer than 20 hot nights the year before
+1001863,2022,1,365,281660.894,not_tested,,,fewer than 20 hot nights the year before
+1001863,2023,3,359,251149.562,not_tested,,,fewer than 20 hot nights the year before
+1001863,2024,4,364,,not_tested,,,fewer than 20 hot nights the year before
+1001863,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1002049,2018,33,275,125247.6,not_tested,,,
+1002049,2019,74,365,124030.6,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002049,2020,72,366,104417.4,tested,0,held,
+1002049,2021,102,365,111675.5,tested,0,held,
+1002049,2022,84,365,79348.248,tested,0,fell,
+1002049,2023,85,359,80285.248,tested,0,held,
+1002049,2024,95,364,,tested,0,pending,
+1002049,2025,85,364,,conditional,0,pending,
+1002102,2018,0,275,1005947.168,not_tested,,,
+1002102,2019,0,365,1033699.444,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002102,2020,1,366,1023165.96,not_tested,,,fewer than 20 hot nights the year before
+1002102,2021,0,365,1328394.2,not_tested,,,fewer than 20 hot nights the year before
+1002102,2022,0,365,875085.576,not_tested,,,fewer than 20 hot nights the year before
+1002102,2023,0,359,818238.268,not_tested,,,fewer than 20 hot nights the year before
+1002102,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002102,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002147,2018,118,275,379091.364,not_tested,,,
+1002147,2019,143,365,378342.7,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002147,2020,161,366,411429.1,tested,0,held,
+1002147,2021,164,365,349495.952,tested,0,held,
+1002147,2022,161,365,285162.824,tested,0,held,
+1002147,2023,180,359,295476.268,tested,0,held,
+1002147,2024,175,364,,tested,0,pending,
+1002147,2025,175,364,,conditional,0,pending,
+1002204,2018,10,275,394473.31,not_tested,,,
+1002204,2019,14,365,444272.75,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002204,2020,2,366,373393.7,not_tested,,,fewer than 20 hot nights the year before
+1002204,2021,16,365,322820.87,not_tested,,,fewer than 20 hot nights the year before
+1002204,2022,37,365,365074.786,not_tested,,,fewer than 20 hot nights the year before
+1002204,2023,18,359,429906.5,tested,1,held,
+1002204,2024,23,364,,not_tested,,,fewer than 20 hot nights the year before
+1002204,2025,14,364,,conditional,0,pending,
+1002209,2018,167,275,487620.722,not_tested,,,
+1002209,2019,211,365,513751.634,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002209,2020,164,366,416896.442,tested,0,held,
+1002209,2021,179,365,427193.956,tested,0,held,
+1002209,2022,183,365,438969.084,tested,0,held,
+1002209,2023,190,359,419337.866,tested,0,held,
+1002209,2024,164,364,,tested,0,pending,
+1002209,2025,195,364,,conditional,0,pending,
+1002216,2018,46,275,80958.544,not_tested,,,
+1002216,2019,61,365,101401.688,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002216,2020,51,366,99477.912,tested,0,held,
+1002216,2021,50,365,96233.808,tested,0,held,
+1002216,2022,60,365,104501.804,tested,0,held,
+1002216,2023,59,359,96116.996,tested,0,held,
+1002216,2024,62,364,,tested,0,pending,
+1002216,2025,70,364,,conditional,0,pending,
+1002266,2018,185,275,666332.02,not_tested,,,
+1002266,2019,238,365,649166.348,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002266,2020,222,366,653514.15,tested,0,held,
+1002266,2021,252,365,696472.268,tested,0,held,
+1002266,2022,230,365,589768.032,tested,0,held,
+1002266,2023,221,359,598948.496,tested,0,held,
+1002266,2024,239,364,,tested,0,pending,
+1002266,2025,244,364,,conditional,0,pending,
+1002397,2018,0,275,217685.854,not_tested,,,
+1002397,2019,0,365,156877.962,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002397,2020,0,366,156877.962,not_tested,,,fewer than 20 hot nights the year before
+1002397,2021,0,365,138911.636,not_tested,,,fewer than 20 hot nights the year before
+1002397,2022,0,365,156222.05,not_tested,,,fewer than 20 hot nights the year before
+1002397,2023,0,359,141610.336,not_tested,,,fewer than 20 hot nights the year before
+1002397,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002397,2025,3,364,,not_tested,,,fewer than 20 hot nights the year before
+1002403,2018,113,275,464489.226,not_tested,,,
+1002403,2019,156,365,520715.032,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002403,2020,161,366,517327.692,tested,0,held,
+1002403,2021,186,365,563592.28,tested,0,held,
+1002403,2022,171,365,493360.112,tested,0,held,
+1002403,2023,155,359,453290.302,tested,0,held,
+1002403,2024,161,364,,tested,0,pending,
+1002403,2025,149,364,,conditional,0,pending,
+1002405,2018,0,275,211834.804,not_tested,,,
+1002405,2019,0,365,188859.572,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002405,2020,1,366,192843.52,not_tested,,,fewer than 20 hot nights the year before
+1002405,2021,0,365,222618.6,not_tested,,,fewer than 20 hot nights the year before
+1002405,2022,0,365,339570.168,not_tested,,,fewer than 20 hot nights the year before
+1002405,2023,0,359,376224.392,not_tested,,,fewer than 20 hot nights the year before
+1002405,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002405,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002431,2018,96,275,879255.56,not_tested,,,
+1002431,2019,125,365,771202.92,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002431,2020,27,366,185625.522,tested,1,fell,
+1002431,2021,0,365,19.7,tested,1,fell,
+1002431,2022,0,365,15.1,not_tested,,,fewer than 20 hot nights the year before
+1002431,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1002431,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002431,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002432,2018,77,275,1900266.93,not_tested,,,
+1002432,2019,150,365,2046901.98,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002432,2020,148,366,1857078.19,tested,0,held,
+1002432,2021,131,365,1611640.4200000002,tested,0,held,
+1002432,2022,155,365,1592337.854,tested,0,held,
+1002432,2023,140,359,1645620.95,tested,0,held,
+1002432,2024,90,364,,tested,0,pending,
+1002432,2025,97,364,,conditional,0,pending,
+1002455,2018,95,275,327614.888,not_tested,,,
+1002455,2019,98,365,310710.432,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002455,2020,109,366,278373.316,tested,0,held,
+1002455,2021,123,365,327979.854,tested,0,held,
+1002455,2022,103,365,302518.77,tested,0,held,
+1002455,2023,129,359,328455.2,tested,0,held,
+1002455,2024,126,364,,tested,0,pending,
+1002455,2025,115,364,,conditional,0,pending,
+1002517,2018,96,275,580916.544,not_tested,,,
+1002517,2019,84,365,446093.06,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002517,2020,47,366,392246.35,tested,0,held,
+1002517,2021,61,365,520938.5,tested,0,held,
+1002517,2022,64,365,427289.62,tested,0,held,
+1002517,2023,2,359,67822.182,tested,1,fell,
+1002517,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002517,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002527,2018,73,275,713769.92,not_tested,,,
+1002527,2019,54,365,692998.07,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002527,2020,49,366,685016.71,tested,0,held,
+1002527,2021,62,365,690675.07,tested,0,held,
+1002527,2022,58,365,680159.47,tested,0,held,
+1002527,2023,52,359,580298.5,tested,0,held,
+1002527,2024,38,364,,tested,0,pending,
+1002527,2025,68,364,,conditional,0,pending,
+1002531,2018,10,275,301516.498,not_tested,,,
+1002531,2019,24,365,301601.37,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002531,2020,24,366,320046.372,tested,0,held,
+1002531,2021,27,365,316495.088,tested,0,held,
+1002531,2022,7,365,342054.86,tested,1,held,
+1002531,2023,8,359,323957.688,not_tested,,,fewer than 20 hot nights the year before
+1002531,2024,15,364,,not_tested,,,fewer than 20 hot nights the year before
+1002531,2025,10,364,,not_tested,,,fewer than 20 hot nights the year before
+1002549,2018,144,275,848877.636,not_tested,,,
+1002549,2019,170,365,848448.636,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002549,2020,161,366,674108.532,tested,0,held,
+1002549,2021,172,365,778330.028,tested,0,held,
+1002549,2022,199,365,759740.58,tested,0,held,
+1002549,2023,188,359,600150.484,tested,0,held,
+1002549,2024,196,364,,tested,0,pending,
+1002549,2025,217,364,,conditional,0,pending,
+1002551,2018,0,275,679345.8,not_tested,,,
+1002551,2019,0,365,688004.368,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002551,2020,0,366,740125.788,not_tested,,,fewer than 20 hot nights the year before
+1002551,2021,0,365,602513.478,not_tested,,,fewer than 20 hot nights the year before
+1002551,2022,0,365,610994.192,not_tested,,,fewer than 20 hot nights the year before
+1002551,2023,0,359,585504.172,not_tested,,,fewer than 20 hot nights the year before
+1002551,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002551,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1002553,2018,121,275,542694.002,not_tested,,,
+1002553,2019,178,365,538605.662,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002553,2020,150,366,428775.378,tested,0,held,
+1002553,2021,184,365,462167.28,tested,0,held,
+1002553,2022,168,365,425835.504,tested,0,held,
+1002553,2023,149,359,246826.346,tested,0,fell,
+1002553,2024,39,364,,tested,1,pending,
+1002553,2025,0,364,,conditional,1,pending,
+1002566,2018,22,275,624481.72,not_tested,,,
+1002566,2019,30,365,553979.752,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002566,2020,35,366,527207.95,tested,0,held,
+1002566,2021,27,365,691618.826,tested,0,held,
+1002566,2022,28,365,625621.626,tested,0,held,
+1002566,2023,23,359,510013.166,tested,0,held,
+1002566,2024,9,364,,tested,1,pending,
+1002566,2025,23,364,,not_tested,,,fewer than 20 hot nights the year before
+1002598,2018,172,275,2314042.034,not_tested,,,
+1002598,2019,211,365,2333938.826,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002598,2020,209,366,2276483.936,tested,0,held,
+1002598,2021,218,365,2444466.6859999998,tested,0,held,
+1002598,2022,239,365,2311829.788,tested,0,held,
+1002598,2023,228,359,2498180.044,tested,0,held,
+1002598,2024,227,364,,tested,0,pending,
+1002598,2025,241,364,,conditional,0,pending,
+1002601,2018,5,275,85022.156,not_tested,,,
+1002601,2019,13,365,82028.808,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002601,2020,10,366,64319.124,not_tested,,,fewer than 20 hot nights the year before
+1002601,2021,4,365,63037.628,not_tested,,,fewer than 20 hot nights the year before
+1002601,2022,4,365,53239.044,not_tested,,,fewer than 20 hot nights the year before
+1002601,2023,0,359,2871.944,not_tested,,,fewer than 20 hot nights the year before
+1002601,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002601,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002620,2018,159,275,1029626.872,not_tested,,,
+1002620,2019,163,365,813662.272,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002620,2020,184,366,765517.78,tested,0,held,
+1002620,2021,192,365,910572.168,tested,0,held,
+1002620,2022,211,365,849470.176,tested,0,held,
+1002620,2023,201,359,845891.584,tested,0,held,
+1002620,2024,193,364,,tested,0,pending,
+1002620,2025,196,364,,conditional,0,pending,
+1002621,2018,140,275,128831.2,not_tested,,,
+1002621,2019,147,365,131108.388,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002621,2020,138,366,120616.448,tested,0,held,
+1002621,2021,161,365,112760.88,tested,0,held,
+1002621,2022,157,365,125830.416,tested,0,held,
+1002621,2023,146,359,120039.208,tested,0,held,
+1002621,2024,139,364,,tested,0,pending,
+1002621,2025,153,364,,conditional,0,pending,
+1002665,2018,38,275,1137222.564,not_tested,,,
+1002665,2019,24,365,1009027.444,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002665,2020,44,366,1129062.724,tested,0,held,
+1002665,2021,46,365,1325735.204,tested,0,held,
+1002665,2022,45,365,1398631.804,tested,0,held,
+1002665,2023,39,359,1299989.504,tested,0,held,
+1002665,2024,46,364,,tested,0,pending,
+1002665,2025,47,364,,conditional,0,pending,
+1002722,2018,3,275,187275.198,not_tested,,,
+1002722,2019,13,365,191628.292,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002722,2020,6,366,204034.188,not_tested,,,fewer than 20 hot nights the year before
+1002722,2021,18,365,207047.442,not_tested,,,fewer than 20 hot nights the year before
+1002722,2022,20,365,188719.396,not_tested,,,fewer than 20 hot nights the year before
+1002722,2023,9,359,150549.01,tested,1,held,
+1002722,2024,11,364,,not_tested,,,fewer than 20 hot nights the year before
+1002722,2025,23,364,,not_tested,,,fewer than 20 hot nights the year before
+1002724,2018,37,275,104700.34,not_tested,,,
+1002724,2019,36,365,148331.628,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002724,2020,11,366,123755.246,tested,1,held,
+1002724,2021,32,365,172448.0,not_tested,,,fewer than 20 hot nights the year before
+1002724,2022,35,365,173010.004,tested,0,held,
+1002724,2023,40,359,161964.298,tested,0,held,
+1002724,2024,21,364,,tested,0,pending,
+1002724,2025,31,364,,conditional,0,pending,
+1002756,2018,1,275,236141.658,not_tested,,,
+1002756,2019,0,365,213378.87,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002756,2020,1,366,171228.622,not_tested,,,fewer than 20 hot nights the year before
+1002756,2021,0,365,199483.648,not_tested,,,fewer than 20 hot nights the year before
+1002756,2022,0,365,206705.066,not_tested,,,fewer than 20 hot nights the year before
+1002756,2023,0,359,210470.59,not_tested,,,fewer than 20 hot nights the year before
+1002756,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002756,2025,2,364,,not_tested,,,fewer than 20 hot nights the year before
+1002768,2018,16,275,176197.32,not_tested,,,
+1002768,2019,14,365,144019.792,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002768,2020,7,366,111849.26,not_tested,,,fewer than 20 hot nights the year before
+1002768,2021,12,365,148541.624,not_tested,,,fewer than 20 hot nights the year before
+1002768,2022,18,365,188074.42,not_tested,,,fewer than 20 hot nights the year before
+1002768,2023,6,359,152234.044,not_tested,,,fewer than 20 hot nights the year before
+1002768,2024,18,364,,not_tested,,,fewer than 20 hot nights the year before
+1002768,2025,21,364,,not_tested,,,fewer than 20 hot nights the year before
+1002773,2018,17,275,266245.688,not_tested,,,
+1002773,2019,26,365,322196.754,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002773,2020,49,366,304549.986,tested,0,held,
+1002773,2021,66,365,320027.57,tested,0,held,
+1002773,2022,54,365,318795.61,tested,0,held,
+1002773,2023,13,359,276270.856,tested,1,held,
+1002773,2024,46,364,,not_tested,,,fewer than 20 hot nights the year before
+1002773,2025,29,364,,conditional,0,pending,
+1002787,2018,89,275,1814727.894,not_tested,,,
+1002787,2019,106,365,1842548.154,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002787,2020,103,366,2028969.094,tested,0,held,
+1002787,2021,121,365,1876897.544,tested,0,held,
+1002787,2022,110,365,1919704.122,tested,0,held,
+1002787,2023,110,359,1857877.616,tested,0,held,
+1002787,2024,106,364,,tested,0,pending,
+1002787,2025,97,364,,conditional,0,pending,
+1002903,2018,74,275,306021.482,not_tested,,,
+1002903,2019,61,365,257978.286,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002903,2020,30,366,207983.804,tested,1,held,
+1002903,2021,63,365,250613.454,tested,0,held,
+1002903,2022,57,365,283111.964,tested,0,held,
+1002903,2023,55,359,269984.592,tested,0,held,
+1002903,2024,45,364,,tested,0,pending,
+1002903,2025,43,364,,conditional,0,pending,
+1002919,2018,120,275,597021.176,not_tested,,,
+1002919,2019,123,365,507132.11,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002919,2020,134,366,462248.92,tested,0,held,
+1002919,2021,152,365,462602.462,tested,0,held,
+1002919,2022,131,365,468104.086,tested,0,held,
+1002919,2023,164,359,521550.87,tested,0,held,
+1002919,2024,188,364,,tested,0,pending,
+1002919,2025,180,364,,conditional,0,pending,
+1002920,2018,0,275,21.5,not_tested,,,
+1002920,2019,0,365,22.1,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002920,2020,1,366,,not_tested,,,fewer than 20 hot nights the year before
+1002920,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1002920,2022,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1002920,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1002920,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002920,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002928,2018,190,275,839534.172,not_tested,,,
+1002928,2019,221,365,855094.334,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002928,2020,221,366,682597.792,tested,0,held,
+1002928,2021,219,365,693062.41,tested,0,held,
+1002928,2022,217,365,732333.002,tested,0,held,
+1002928,2023,196,359,785085.32,tested,0,held,
+1002928,2024,226,364,,tested,0,pending,
+1002928,2025,195,364,,conditional,0,pending,
+1002958,2018,139,275,309477.232,not_tested,,,
+1002958,2019,169,365,270940.712,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002958,2020,161,366,251729.896,tested,0,held,
+1002958,2021,191,365,231434.212,tested,0,held,
+1002958,2022,133,365,199975.792,tested,0,held,
+1002958,2023,162,359,216464.492,tested,0,held,
+1002958,2024,155,364,,tested,0,pending,
+1002958,2025,148,364,,conditional,0,pending,
+1002969,2018,5,275,256578.884,not_tested,,,
+1002969,2019,13,365,253503.732,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002969,2020,6,366,119250.686,not_tested,,,fewer than 20 hot nights the year before
+1002969,2021,24,365,180619.642,not_tested,,,fewer than 20 hot nights the year before
+1002969,2022,29,365,232808.284,tested,0,held,
+1002969,2023,14,359,204520.136,tested,1,held,
+1002969,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1002969,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1002994,2018,79,275,347835.74,not_tested,,,
+1002994,2019,90,365,330526.788,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1002994,2020,73,366,236512.282,tested,0,fell,
+1002994,2021,76,365,247773.394,tested,0,held,
+1002994,2022,98,365,258845.722,tested,0,held,
+1002994,2023,105,359,278549.214,tested,0,held,
+1002994,2024,117,364,,tested,0,pending,
+1002994,2025,108,364,,conditional,0,pending,
+1003002,2018,90,275,1792999.098,not_tested,,,
+1003002,2019,63,365,1689285.562,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003002,2020,82,366,1882231.232,tested,0,held,
+1003002,2021,108,365,1903878.098,tested,0,held,
+1003002,2022,109,365,1834353.878,tested,0,held,
+1003002,2023,102,359,1557124.602,tested,0,held,
+1003002,2024,90,364,,tested,0,pending,
+1003002,2025,84,364,,conditional,0,pending,
+1003005,2018,154,275,1215084.912,not_tested,,,
+1003005,2019,184,365,916795.176,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003005,2020,183,366,1006769.088,tested,0,held,
+1003005,2021,201,365,1123261.092,tested,0,held,
+1003005,2022,206,365,1050319.124,tested,0,held,
+1003005,2023,185,359,886781.38,tested,0,held,
+1003005,2024,202,364,,tested,0,pending,
+1003005,2025,191,364,,conditional,0,pending,
+1003052,2018,7,275,85908.948,not_tested,,,
+1003052,2019,12,365,88078.488,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003052,2020,2,366,71874.904,not_tested,,,fewer than 20 hot nights the year before
+1003052,2021,3,365,94661.7,not_tested,,,fewer than 20 hot nights the year before
+1003052,2022,5,365,79829.368,not_tested,,,fewer than 20 hot nights the year before
+1003052,2023,5,359,76305.292,not_tested,,,fewer than 20 hot nights the year before
+1003052,2024,4,364,,not_tested,,,fewer than 20 hot nights the year before
+1003052,2025,5,364,,not_tested,,,fewer than 20 hot nights the year before
+1003067,2018,65,275,639143.708,not_tested,,,
+1003067,2019,66,365,741982.774,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003067,2020,95,366,787256.268,tested,0,held,
+1003067,2021,78,365,738518.742,tested,0,held,
+1003067,2022,74,365,666455.686,tested,0,held,
+1003067,2023,51,359,608676.634,tested,0,held,
+1003067,2024,54,364,,tested,0,pending,
+1003067,2025,59,364,,conditional,0,pending,
+1003093,2018,127,275,196262.808,not_tested,,,
+1003093,2019,146,365,157366.392,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003093,2020,114,366,140828.568,tested,0,held,
+1003093,2021,123,365,152655.508,tested,0,held,
+1003093,2022,161,365,151962.24,tested,0,held,
+1003093,2023,134,359,141215.124,tested,0,held,
+1003093,2024,135,364,,tested,0,pending,
+1003093,2025,146,364,,conditional,0,pending,
+1003268,2018,85,275,33551.38,not_tested,,,
+1003268,2019,82,365,34862.128,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003268,2020,67,366,30371.288,tested,0,held,
+1003268,2021,82,365,35073.788,tested,0,held,
+1003268,2022,70,365,22162.344,tested,0,fell,
+1003268,2023,57,359,24279.296,tested,0,held,
+1003268,2024,65,364,,tested,0,pending,
+1003268,2025,61,364,,conditional,0,pending,
+1003303,2018,3,275,1011328.814,not_tested,,,
+1003303,2019,0,365,968182.74,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003303,2020,2,366,810587.696,not_tested,,,fewer than 20 hot nights the year before
+1003303,2021,9,365,785254.734,not_tested,,,fewer than 20 hot nights the year before
+1003303,2022,5,365,758507.776,not_tested,,,fewer than 20 hot nights the year before
+1003303,2023,1,359,731487.652,not_tested,,,fewer than 20 hot nights the year before
+1003303,2024,5,364,,not_tested,,,fewer than 20 hot nights the year before
+1003303,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003403,2018,133,275,1385878.706,not_tested,,,
+1003403,2019,164,365,1224068.958,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003403,2020,156,366,832270.954,tested,0,fell,
+1003403,2021,188,365,1146388.758,tested,0,held,
+1003403,2022,160,365,1015784.764,tested,0,held,
+1003403,2023,179,359,1006822.77,tested,0,held,
+1003403,2024,166,364,,tested,0,pending,
+1003403,2025,126,364,,conditional,0,pending,
+1003457,2018,158,275,281210.66,not_tested,,,
+1003457,2019,164,365,225305.12,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003457,2020,154,366,275136.816,tested,0,held,
+1003457,2021,192,365,247481.15,tested,0,held,
+1003457,2022,155,365,187534.036,tested,0,held,
+1003457,2023,168,359,199908.716,tested,0,held,
+1003457,2024,150,364,,tested,0,pending,
+1003457,2025,181,364,,conditional,0,pending,
+1003474,2018,86,275,142342.648,not_tested,,,
+1003474,2019,104,365,123758.876,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003474,2020,98,366,112768.492,tested,0,held,
+1003474,2021,100,365,143122.512,tested,0,held,
+1003474,2022,78,365,134763.676,tested,0,held,
+1003474,2023,103,359,130935.032,tested,0,held,
+1003474,2024,84,364,,tested,0,pending,
+1003474,2025,96,364,,conditional,0,pending,
+1003487,2018,38,275,233868.286,not_tested,,,
+1003487,2019,14,365,127335.486,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003487,2020,0,366,0.0,not_tested,,,fewer than 20 hot nights the year before
+1003487,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1003487,2022,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1003487,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1003487,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003487,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003507,2018,71,275,46157.52,not_tested,,,
+1003507,2019,114,365,55844.008,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003507,2020,104,366,55922.208,tested,0,held,
+1003507,2021,128,365,62120.396,tested,0,held,
+1003507,2022,114,365,54655.352,tested,0,held,
+1003507,2023,100,359,50136.46,tested,0,held,
+1003507,2024,114,364,,tested,0,pending,
+1003507,2025,97,364,,conditional,0,pending,
+1003577,2018,7,275,30930.508,not_tested,,,
+1003577,2019,5,365,29551.86,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003577,2020,10,366,29940.508,not_tested,,,fewer than 20 hot nights the year before
+1003577,2021,7,365,29827.208,not_tested,,,fewer than 20 hot nights the year before
+1003577,2022,2,365,29350.66,not_tested,,,fewer than 20 hot nights the year before
+1003577,2023,4,359,31886.756,not_tested,,,fewer than 20 hot nights the year before
+1003577,2024,5,364,,not_tested,,,fewer than 20 hot nights the year before
+1003577,2025,8,364,,not_tested,,,fewer than 20 hot nights the year before
+1003580,2018,84,275,46417.356,not_tested,,,
+1003580,2019,102,365,66033.92,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003580,2020,101,366,57102.292,tested,0,held,
+1003580,2021,123,365,51196.128,tested,0,held,
+1003580,2022,101,365,46862.432,tested,0,held,
+1003580,2023,90,359,42501.196,tested,0,held,
+1003580,2024,101,364,,tested,0,pending,
+1003580,2025,107,364,,conditional,0,pending,
+1003594,2018,0,275,362036.652,not_tested,,,
+1003594,2019,1,365,332211.62,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003594,2020,0,366,321247.436,not_tested,,,fewer than 20 hot nights the year before
+1003594,2021,0,365,293967.91,not_tested,,,fewer than 20 hot nights the year before
+1003594,2022,1,365,241611.294,not_tested,,,fewer than 20 hot nights the year before
+1003594,2023,0,359,236952.996,not_tested,,,fewer than 20 hot nights the year before
+1003594,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003594,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003643,2018,58,275,653574.768,not_tested,,,
+1003643,2019,97,365,626465.708,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003643,2020,150,366,774663.948,tested,0,held,
+1003643,2021,115,365,795292.752,tested,0,held,
+1003643,2022,101,365,835673.646,tested,0,held,
+1003643,2023,121,359,768127.186,tested,0,held,
+1003643,2024,91,364,,tested,0,pending,
+1003643,2025,50,364,,conditional,0,pending,
+1003668,2018,2,275,164158.812,not_tested,,,
+1003668,2019,1,365,147500.82,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003668,2020,2,366,138018.384,not_tested,,,fewer than 20 hot nights the year before
+1003668,2021,0,365,149470.436,not_tested,,,fewer than 20 hot nights the year before
+1003668,2022,1,365,148234.168,not_tested,,,fewer than 20 hot nights the year before
+1003668,2023,1,359,150075.948,not_tested,,,fewer than 20 hot nights the year before
+1003668,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003668,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003688,2018,108,275,185156.412,not_tested,,,
+1003688,2019,126,365,167303.404,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003688,2020,116,366,169088.896,tested,0,held,
+1003688,2021,120,365,192832.548,tested,0,held,
+1003688,2022,131,365,203495.072,tested,0,held,
+1003688,2023,125,359,186944.324,tested,0,held,
+1003688,2024,129,364,,tested,0,pending,
+1003688,2025,113,364,,conditional,0,pending,
+1003716,2018,84,275,162097.674,not_tested,,,
+1003716,2019,75,365,115442.33,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003716,2020,80,366,166346.426,tested,0,held,
+1003716,2021,65,365,160820.782,tested,0,held,
+1003716,2022,67,365,160149.13,tested,0,held,
+1003716,2023,76,359,158997.676,tested,0,held,
+1003716,2024,113,364,,tested,0,pending,
+1003716,2025,83,364,,conditional,0,pending,
+1003757,2018,168,275,1525822.088,not_tested,,,
+1003757,2019,202,365,3063637.8439999996,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003757,2020,205,366,2519511.764,tested,0,held,
+1003757,2021,213,365,2152110.86,tested,0,held,
+1003757,2022,208,365,1992232.138,tested,0,held,
+1003757,2023,213,359,1757626.36,tested,0,held,
+1003757,2024,197,364,,tested,0,pending,
+1003757,2025,180,364,,conditional,0,pending,
+1003777,2018,2,275,133828.194,not_tested,,,
+1003777,2019,0,365,0.1,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003777,2020,0,366,19.6,not_tested,,,fewer than 20 hot nights the year before
+1003777,2021,0,365,31.0,not_tested,,,fewer than 20 hot nights the year before
+1003777,2022,0,365,74567.696,not_tested,,,fewer than 20 hot nights the year before
+1003777,2023,13,359,56809.746,not_tested,,,fewer than 20 hot nights the year before
+1003777,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003777,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003799,2018,24,275,65214.104,not_tested,,,
+1003799,2019,15,365,31878.048,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003799,2020,8,366,138827.216,not_tested,,,fewer than 20 hot nights the year before
+1003799,2021,18,365,142200.86,not_tested,,,fewer than 20 hot nights the year before
+1003799,2022,8,365,126271.148,not_tested,,,fewer than 20 hot nights the year before
+1003799,2023,4,359,71750.088,not_tested,,,fewer than 20 hot nights the year before
+1003799,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003799,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003860,2018,65,275,433421.888,not_tested,,,
+1003860,2019,49,365,307144.932,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003860,2020,34,366,203449.388,tested,0,fell,
+1003860,2021,4,365,251409.42,tested,1,held,
+1003860,2022,0,365,283291.976,not_tested,,,fewer than 20 hot nights the year before
+1003860,2023,1,359,320347.334,not_tested,,,fewer than 20 hot nights the year before
+1003860,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1003860,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1003872,2018,0,275,,not_tested,,,
+1003872,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003872,2020,0,366,,not_tested,,,fewer than 20 hot nights the year before
+1003872,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1003872,2022,1,365,,not_tested,,,fewer than 20 hot nights the year before
+1003872,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1003872,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003872,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003883,2018,1,275,569739.56,not_tested,,,
+1003883,2019,7,365,504585.0,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003883,2020,0,366,534985.506,not_tested,,,fewer than 20 hot nights the year before
+1003883,2021,10,365,527352.044,not_tested,,,fewer than 20 hot nights the year before
+1003883,2022,1,365,609028.932,not_tested,,,fewer than 20 hot nights the year before
+1003883,2023,2,359,567263.076,not_tested,,,fewer than 20 hot nights the year before
+1003883,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003883,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003891,2018,93,275,509571.542,not_tested,,,
+1003891,2019,113,365,564335.822,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003891,2020,134,366,601079.488,tested,0,held,
+1003891,2021,147,365,596746.3,tested,0,held,
+1003891,2022,142,365,640964.018,tested,0,held,
+1003891,2023,89,359,833267.038,tested,0,held,
+1003891,2024,92,364,,tested,0,pending,
+1003891,2025,85,364,,conditional,0,pending,
+1003902,2018,127,275,342437.99,not_tested,,,
+1003902,2019,166,365,305674.0,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003902,2020,153,366,268013.822,tested,0,held,
+1003902,2021,157,365,291434.272,tested,0,held,
+1003902,2022,138,365,293862.736,tested,0,held,
+1003902,2023,147,359,275194.204,tested,0,held,
+1003902,2024,129,364,,tested,0,pending,
+1003902,2025,157,364,,conditional,0,pending,
+1003965,2018,0,275,62492.98,not_tested,,,
+1003965,2019,2,365,43545.952,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003965,2020,0,366,23927.088,not_tested,,,fewer than 20 hot nights the year before
+1003965,2021,0,365,14669.744,not_tested,,,fewer than 20 hot nights the year before
+1003965,2022,0,365,15366.392,not_tested,,,fewer than 20 hot nights the year before
+1003965,2023,0,359,12539.252,not_tested,,,fewer than 20 hot nights the year before
+1003965,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003965,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1003981,2018,123,275,114697.052,not_tested,,,
+1003981,2019,143,365,103565.272,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1003981,2020,156,366,107313.244,tested,0,held,
+1003981,2021,165,365,111063.98,tested,0,held,
+1003981,2022,165,365,116299.08,tested,0,held,
+1003981,2023,138,359,95472.52,tested,0,held,
+1003981,2024,148,364,,tested,0,pending,
+1003981,2025,173,364,,conditional,0,pending,
+1004020,2018,135,275,589401.574,not_tested,,,
+1004020,2019,151,365,579498.134,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004020,2020,187,366,500343.668,tested,0,held,
+1004020,2021,182,365,541064.108,tested,0,held,
+1004020,2022,163,365,556130.754,tested,0,held,
+1004020,2023,172,359,485543.888,tested,0,held,
+1004020,2024,172,364,,tested,0,pending,
+1004020,2025,166,364,,conditional,0,pending,
+1004036,2018,7,275,174375.136,not_tested,,,
+1004036,2019,4,365,168992.24,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004036,2020,10,366,139046.844,not_tested,,,fewer than 20 hot nights the year before
+1004036,2021,12,365,150750.756,not_tested,,,fewer than 20 hot nights the year before
+1004036,2022,8,365,157987.58,not_tested,,,fewer than 20 hot nights the year before
+1004036,2023,17,359,168154.952,not_tested,,,fewer than 20 hot nights the year before
+1004036,2024,9,364,,not_tested,,,fewer than 20 hot nights the year before
+1004036,2025,2,364,,not_tested,,,fewer than 20 hot nights the year before
+1004038,2018,15,275,39785.692,not_tested,,,
+1004038,2019,20,365,39493.04,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004038,2020,21,366,59233.744,tested,0,held,
+1004038,2021,21,365,60956.792,tested,0,held,
+1004038,2022,11,365,53113.102,tested,0,held,
+1004038,2023,30,359,67983.568,not_tested,,,fewer than 20 hot nights the year before
+1004038,2024,53,364,,tested,0,pending,
+1004038,2025,55,364,,conditional,0,pending,
+1004078,2018,0,275,392600.17,not_tested,,,
+1004078,2019,1,365,419296.448,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004078,2020,8,366,477275.278,not_tested,,,fewer than 20 hot nights the year before
+1004078,2021,13,365,577699.988,not_tested,,,fewer than 20 hot nights the year before
+1004078,2022,15,365,562674.838,not_tested,,,fewer than 20 hot nights the year before
+1004078,2023,20,359,451527.498,not_tested,,,fewer than 20 hot nights the year before
+1004078,2024,7,364,,tested,1,pending,
+1004078,2025,4,364,,not_tested,,,fewer than 20 hot nights the year before
+1004081,2018,75,275,383897.11,not_tested,,,
+1004081,2019,49,365,301071.718,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004081,2020,47,366,200600.774,tested,0,fell,
+1004081,2021,93,365,270993.036,tested,0,held,
+1004081,2022,125,365,354011.538,tested,0,held,
+1004081,2023,97,359,304546.196,tested,0,held,
+1004081,2024,128,364,,tested,0,pending,
+1004081,2025,128,364,,conditional,0,pending,
+1004097,2018,137,275,1444308.602,not_tested,,,
+1004097,2019,155,365,1316068.036,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004097,2020,201,366,1209625.584,tested,0,held,
+1004097,2021,193,365,1370488.41,tested,0,held,
+1004097,2022,170,365,1248975.962,tested,0,held,
+1004097,2023,178,359,1314749.77,tested,0,held,
+1004097,2024,193,364,,tested,0,pending,
+1004097,2025,191,364,,conditional,0,pending,
+1004131,2018,5,275,722997.98,not_tested,,,
+1004131,2019,4,365,687806.79,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004131,2020,22,366,690197.94,not_tested,,,fewer than 20 hot nights the year before
+1004131,2021,9,365,741584.0,tested,1,held,
+1004131,2022,16,365,711044.9,not_tested,,,fewer than 20 hot nights the year before
+1004131,2023,5,359,579151.57,not_tested,,,fewer than 20 hot nights the year before
+1004131,2024,8,364,,not_tested,,,fewer than 20 hot nights the year before
+1004131,2025,7,364,,not_tested,,,fewer than 20 hot nights the year before
+1004151,2018,162,275,357828.938,not_tested,,,
+1004151,2019,155,365,366189.05,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004151,2020,174,366,333176.29,tested,0,held,
+1004151,2021,186,365,354315.678,tested,0,held,
+1004151,2022,173,365,282402.442,tested,0,held,
+1004151,2023,179,359,255383.476,tested,0,held,
+1004151,2024,181,364,,tested,0,pending,
+1004151,2025,179,364,,conditional,0,pending,
+1004152,2018,111,275,273040.256,not_tested,,,
+1004152,2019,123,365,218432.724,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004152,2020,110,366,239390.64,tested,0,held,
+1004152,2021,135,365,264493.908,tested,0,held,
+1004152,2022,146,365,246636.852,tested,0,held,
+1004152,2023,140,359,248267.65600000002,tested,0,held,
+1004152,2024,143,364,,tested,0,pending,
+1004152,2025,157,364,,conditional,0,pending,
+1004174,2018,168,275,410471.284,not_tested,,,
+1004174,2019,173,365,336015.366,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004174,2020,198,366,319311.188,tested,0,held,
+1004174,2021,180,365,379280.654,tested,0,held,
+1004174,2022,199,365,407693.274,tested,0,held,
+1004174,2023,159,359,385164.99,tested,0,held,
+1004174,2024,150,364,,tested,0,pending,
+1004174,2025,183,364,,conditional,0,pending,
+1004187,2018,0,275,947551.156,not_tested,,,
+1004187,2019,1,365,872062.966,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004187,2020,0,366,882068.904,not_tested,,,fewer than 20 hot nights the year before
+1004187,2021,0,365,702341.056,not_tested,,,fewer than 20 hot nights the year before
+1004187,2022,0,365,996215.182,not_tested,,,fewer than 20 hot nights the year before
+1004187,2023,0,359,896322.774,not_tested,,,fewer than 20 hot nights the year before
+1004187,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004187,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004215,2018,52,275,99224.108,not_tested,,,
+1004215,2019,63,365,96954.976,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004215,2020,39,366,85391.748,tested,0,held,
+1004215,2021,43,365,102985.956,tested,0,held,
+1004215,2022,63,365,114270.648,tested,0,held,
+1004215,2023,63,359,124747.112,tested,0,held,
+1004215,2024,59,364,,tested,0,pending,
+1004215,2025,13,364,,conditional,1,pending,
+1004259,2018,132,275,215804.184,not_tested,,,
+1004259,2019,167,365,263783.784,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004259,2020,200,366,251958.136,tested,0,held,
+1004259,2021,192,365,222319.828,tested,0,held,
+1004259,2022,203,365,193786.832,tested,0,held,
+1004259,2023,161,359,213757.176,tested,0,held,
+1004259,2024,192,364,,tested,0,pending,
+1004259,2025,208,364,,conditional,0,pending,
+1004273,2018,13,275,31991.134,not_tested,,,
+1004273,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004273,2020,0,366,,not_tested,,,fewer than 20 hot nights the year before
+1004273,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1004273,2022,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1004273,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1004273,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004273,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004375,2018,34,275,181371.956,not_tested,,,
+1004375,2019,37,365,178852.704,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004375,2020,27,366,118683.65,tested,0,fell,
+1004375,2021,52,365,168739.146,tested,0,held,
+1004375,2022,34,365,180249.824,tested,0,held,
+1004375,2023,24,359,160190.21,tested,0,held,
+1004375,2024,40,364,,tested,0,pending,
+1004375,2025,23,364,,conditional,0,pending,
+1004385,2018,32,275,753817.65,not_tested,,,
+1004385,2019,16,365,742502.64,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004385,2020,32,366,772344.62,not_tested,,,fewer than 20 hot nights the year before
+1004385,2021,35,365,766244.79,tested,0,held,
+1004385,2022,31,365,806284.26,tested,0,held,
+1004385,2023,28,359,745107.296,tested,0,held,
+1004385,2024,25,364,,tested,0,pending,
+1004385,2025,25,364,,conditional,0,pending,
+1004386,2018,157,275,2659138.974,not_tested,,,
+1004386,2019,185,365,2613596.922,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004386,2020,199,366,2376496.626,tested,0,held,
+1004386,2021,203,365,2582205.098,tested,0,held,
+1004386,2022,224,365,2591481.306,tested,0,held,
+1004386,2023,214,359,2525594.148,tested,0,held,
+1004386,2024,209,364,,tested,0,pending,
+1004386,2025,207,364,,conditional,0,pending,
+1004411,2018,39,275,117800.528,not_tested,,,
+1004411,2019,29,365,105459.184,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004411,2020,33,366,100043.804,tested,0,held,
+1004411,2021,29,365,109758.676,tested,0,held,
+1004411,2022,30,365,116453.22,tested,0,held,
+1004411,2023,41,359,115862.776,tested,0,held,
+1004411,2024,36,364,,tested,0,pending,
+1004411,2025,33,364,,conditional,0,pending,
+1004453,2018,6,275,49969.936,not_tested,,,
+1004453,2019,8,365,55590.536,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004453,2020,13,366,55294.384,not_tested,,,fewer than 20 hot nights the year before
+1004453,2021,16,365,48019.04,not_tested,,,fewer than 20 hot nights the year before
+1004453,2022,6,365,36288.596,not_tested,,,fewer than 20 hot nights the year before
+1004453,2023,8,359,33828.452,not_tested,,,fewer than 20 hot nights the year before
+1004453,2024,10,364,,not_tested,,,fewer than 20 hot nights the year before
+1004453,2025,5,364,,not_tested,,,fewer than 20 hot nights the year before
+1004478,2018,2,275,33057.676,not_tested,,,
+1004478,2019,0,365,33316.524,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004478,2020,0,366,35225.568,not_tested,,,fewer than 20 hot nights the year before
+1004478,2021,0,365,37885.508,not_tested,,,fewer than 20 hot nights the year before
+1004478,2022,1,365,30896.784,not_tested,,,fewer than 20 hot nights the year before
+1004478,2023,0,359,28086.444,not_tested,,,fewer than 20 hot nights the year before
+1004478,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004478,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004493,2018,99,275,107923.836,not_tested,,,
+1004493,2019,110,365,87027.512,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004493,2020,93,366,90866.94,tested,0,held,
+1004493,2021,119,365,91522.956,tested,0,held,
+1004493,2022,142,365,100973.208,tested,0,held,
+1004493,2023,133,359,88005.124,tested,0,held,
+1004493,2024,98,364,,tested,0,pending,
+1004493,2025,123,364,,conditional,0,pending,
+1004517,2018,38,275,333312.518,not_tested,,,
+1004517,2019,50,365,326482.53,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004517,2020,46,366,308667.9,tested,0,held,
+1004517,2021,32,365,297113.838,tested,0,held,
+1004517,2022,51,365,307749.64,tested,0,held,
+1004517,2023,64,359,322597.484,tested,0,held,
+1004517,2024,66,364,,tested,0,pending,
+1004517,2025,37,364,,conditional,0,pending,
+1004569,2018,163,275,1478437.84,not_tested,,,
+1004569,2019,214,365,1429503.212,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004569,2020,209,366,1273620.19,tested,0,held,
+1004569,2021,211,365,1308936.01,tested,0,held,
+1004569,2022,229,365,998203.87,tested,0,held,
+1004569,2023,219,359,1012161.658,tested,0,held,
+1004569,2024,212,364,,tested,0,pending,
+1004569,2025,230,364,,conditional,0,pending,
+1004612,2018,6,275,318411.848,not_tested,,,
+1004612,2019,24,365,293213.326,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004612,2020,36,366,283688.608,tested,0,held,
+1004612,2021,58,365,336590.284,tested,0,held,
+1004612,2022,27,365,445565.848,tested,1,held,
+1004612,2023,72,359,365332.298,tested,0,held,
+1004612,2024,56,364,,tested,0,pending,
+1004612,2025,37,364,,conditional,0,pending,
+1004616,2018,166,275,569446.724,not_tested,,,
+1004616,2019,209,365,514108.016,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004616,2020,202,366,537319.264,tested,0,held,
+1004616,2021,215,365,575208.928,tested,0,held,
+1004616,2022,232,365,562862.636,tested,0,held,
+1004616,2023,223,359,498161.676,tested,0,held,
+1004616,2024,212,364,,tested,0,pending,
+1004616,2025,233,364,,conditional,0,pending,
+1004632,2018,0,275,72512.446,not_tested,,,
+1004632,2019,0,365,76861.984,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004632,2020,0,366,68308.066,not_tested,,,fewer than 20 hot nights the year before
+1004632,2021,1,365,68695.266,not_tested,,,fewer than 20 hot nights the year before
+1004632,2022,0,365,68851.816,not_tested,,,fewer than 20 hot nights the year before
+1004632,2023,0,359,64409.284,not_tested,,,fewer than 20 hot nights the year before
+1004632,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004632,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004754,2018,0,275,81780.444,not_tested,,,
+1004754,2019,0,365,94978.938,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004754,2020,0,366,89609.216,not_tested,,,fewer than 20 hot nights the year before
+1004754,2021,1,365,89009.236,not_tested,,,fewer than 20 hot nights the year before
+1004754,2022,1,365,45181.548,not_tested,,,fewer than 20 hot nights the year before
+1004754,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1004754,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004754,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004758,2018,0,275,766344.75,not_tested,,,
+1004758,2019,1,365,709544.98,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004758,2020,0,366,675314.6,not_tested,,,fewer than 20 hot nights the year before
+1004758,2021,1,365,684728.02,not_tested,,,fewer than 20 hot nights the year before
+1004758,2022,1,365,559288.57,not_tested,,,fewer than 20 hot nights the year before
+1004758,2023,1,359,575919.95,not_tested,,,fewer than 20 hot nights the year before
+1004758,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004758,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1004810,2018,3,275,476599.54,not_tested,,,
+1004810,2019,15,365,562407.44,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004810,2020,15,366,393338.09,not_tested,,,fewer than 20 hot nights the year before
+1004810,2021,17,365,655346.8,not_tested,,,fewer than 20 hot nights the year before
+1004810,2022,15,365,710301.65,not_tested,,,fewer than 20 hot nights the year before
+1004810,2023,15,359,615635.97,not_tested,,,fewer than 20 hot nights the year before
+1004810,2024,14,364,,not_tested,,,fewer than 20 hot nights the year before
+1004810,2025,17,364,,not_tested,,,fewer than 20 hot nights the year before
+1004811,2018,135,275,160937.336,not_tested,,,
+1004811,2019,104,365,137908.988,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1004811,2020,136,366,131617.744,tested,0,held,
+1004811,2021,139,365,142039.06,tested,0,held,
+1004811,2022,110,365,119701.34,tested,0,held,
+1004811,2023,115,359,126064.376,tested,0,held,
+1004811,2024,88,364,,tested,0,pending,
+1004811,2025,63,364,,conditional,0,pending,
+1005003,2018,2,275,125252.908,not_tested,,,
+1005003,2019,4,365,154047.104,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005003,2020,4,366,120280.912,not_tested,,,fewer than 20 hot nights the year before
+1005003,2021,5,365,111357.948,not_tested,,,fewer than 20 hot nights the year before
+1005003,2022,3,365,120279.64,not_tested,,,fewer than 20 hot nights the year before
+1005003,2023,1,359,121703.668,not_tested,,,fewer than 20 hot nights the year before
+1005003,2024,5,364,,not_tested,,,fewer than 20 hot nights the year before
+1005003,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1005163,2018,134,275,321556.8,not_tested,,,
+1005163,2019,158,365,339909.436,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005163,2020,186,366,320599.36799999996,tested,0,held,
+1005163,2021,179,365,328392.612,tested,0,held,
+1005163,2022,161,365,378936.356,tested,0,held,
+1005163,2023,181,359,466853.664,tested,0,held,
+1005163,2024,196,364,,tested,0,pending,
+1005163,2025,205,364,,conditional,0,pending,
+1005190,2018,16,275,77227.544,not_tested,,,
+1005190,2019,16,365,67899.644,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005190,2020,0,366,12396.268,not_tested,,,fewer than 20 hot nights the year before
+1005190,2021,3,365,26201.768,not_tested,,,fewer than 20 hot nights the year before
+1005190,2022,13,365,63619.896,not_tested,,,fewer than 20 hot nights the year before
+1005190,2023,12,359,66232.644,not_tested,,,fewer than 20 hot nights the year before
+1005190,2024,20,364,,not_tested,,,fewer than 20 hot nights the year before
+1005190,2025,5,364,,conditional,1,pending,
+1005283,2018,199,275,334957.42,not_tested,,,
+1005283,2019,218,365,314646.372,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005283,2020,220,366,332972.768,tested,0,held,
+1005283,2021,211,365,303822.716,tested,0,held,
+1005283,2022,246,365,353880.736,tested,0,held,
+1005283,2023,237,359,335796.532,tested,0,held,
+1005283,2024,221,364,,tested,0,pending,
+1005283,2025,230,364,,conditional,0,pending,
+1005302,2018,20,275,920798.482,not_tested,,,
+1005302,2019,15,365,948683.384,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005302,2020,13,366,1013842.622,not_tested,,,fewer than 20 hot nights the year before
+1005302,2021,13,365,788104.31,not_tested,,,fewer than 20 hot nights the year before
+1005302,2022,15,365,1005549.718,not_tested,,,fewer than 20 hot nights the year before
+1005302,2023,12,359,1028904.308,not_tested,,,fewer than 20 hot nights the year before
+1005302,2024,18,364,,not_tested,,,fewer than 20 hot nights the year before
+1005302,2025,18,364,,not_tested,,,fewer than 20 hot nights the year before
+1005344,2018,145,275,1310750.778,not_tested,,,
+1005344,2019,205,365,1633397.4980000001,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005344,2020,195,366,1577514.698,tested,0,held,
+1005344,2021,206,365,1728586.244,tested,0,held,
+1005344,2022,233,365,1776943.0499999998,tested,0,held,
+1005344,2023,202,359,1594248.266,tested,0,held,
+1005344,2024,186,364,,tested,0,pending,
+1005344,2025,209,364,,conditional,0,pending,
+1005346,2018,100,275,83377.71,not_tested,,,
+1005346,2019,91,365,96524.26,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005346,2020,83,366,104345.812,tested,0,held,
+1005346,2021,88,365,104370.894,tested,0,held,
+1005346,2022,102,365,129148.172,tested,0,held,
+1005346,2023,107,359,131132.636,tested,0,held,
+1005346,2024,99,364,,tested,0,pending,
+1005346,2025,112,364,,conditional,0,pending,
+1005385,2018,0,275,65754.252,not_tested,,,
+1005385,2019,0,365,61851.468,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005385,2020,0,366,57855.632,not_tested,,,fewer than 20 hot nights the year before
+1005385,2021,0,365,58550.68,not_tested,,,fewer than 20 hot nights the year before
+1005385,2022,0,365,63133.712,not_tested,,,fewer than 20 hot nights the year before
+1005385,2023,0,359,61586.568,not_tested,,,fewer than 20 hot nights the year before
+1005385,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1005385,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1005423,2018,1,275,47748.784,not_tested,,,
+1005423,2019,0,365,46008.988,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005423,2020,0,366,35569.072,not_tested,,,fewer than 20 hot nights the year before
+1005423,2021,0,365,36152.82,not_tested,,,fewer than 20 hot nights the year before
+1005423,2022,0,365,38637.86,not_tested,,,fewer than 20 hot nights the year before
+1005423,2023,0,359,42448.248,not_tested,,,fewer than 20 hot nights the year before
+1005423,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1005423,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1005458,2018,4,275,803030.14,not_tested,,,
+1005458,2019,1,365,922416.17,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005458,2020,12,366,832281.24,not_tested,,,fewer than 20 hot nights the year before
+1005458,2021,9,365,1065705.7,not_tested,,,fewer than 20 hot nights the year before
+1005458,2022,6,365,1058173.67,not_tested,,,fewer than 20 hot nights the year before
+1005458,2023,3,359,808553.77,not_tested,,,fewer than 20 hot nights the year before
+1005458,2024,2,364,,not_tested,,,fewer than 20 hot nights the year before
+1005458,2025,5,364,,not_tested,,,fewer than 20 hot nights the year before
+1005491,2018,177,275,687241.504,not_tested,,,
+1005491,2019,215,365,669689.6680000001,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005491,2020,178,366,627230.696,tested,0,held,
+1005491,2021,222,365,765291.212,tested,0,held,
+1005491,2022,244,365,693021.008,tested,0,held,
+1005491,2023,220,359,722588.2239999999,tested,0,held,
+1005491,2024,216,364,,tested,0,pending,
+1005491,2025,237,364,,conditional,0,pending,
+1005515,2018,0,275,66112.242,not_tested,,,
+1005515,2019,0,365,51040.638,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005515,2020,1,366,39226.71,not_tested,,,fewer than 20 hot nights the year before
+1005515,2021,2,365,38609.356,not_tested,,,fewer than 20 hot nights the year before
+1005515,2022,1,365,38266.36,not_tested,,,fewer than 20 hot nights the year before
+1005515,2023,1,359,36545.312,not_tested,,,fewer than 20 hot nights the year before
+1005515,2024,8,364,,not_tested,,,fewer than 20 hot nights the year before
+1005515,2025,5,364,,not_tested,,,fewer than 20 hot nights the year before
+1005516,2018,9,275,525769.486,not_tested,,,
+1005516,2019,12,365,500686.038,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005516,2020,3,366,475669.338,not_tested,,,fewer than 20 hot nights the year before
+1005516,2021,6,365,525334.74,not_tested,,,fewer than 20 hot nights the year before
+1005516,2022,2,365,433752.14,not_tested,,,fewer than 20 hot nights the year before
+1005516,2023,1,359,414450.09,not_tested,,,fewer than 20 hot nights the year before
+1005516,2024,7,364,,not_tested,,,fewer than 20 hot nights the year before
+1005516,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1005584,2018,139,275,948793.616,not_tested,,,
+1005584,2019,164,365,956812.18,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005584,2020,186,366,978029.248,tested,0,held,
+1005584,2021,180,365,922011.396,tested,0,held,
+1005584,2022,171,365,920300.156,tested,0,held,
+1005584,2023,180,359,982503.42,tested,0,held,
+1005584,2024,180,364,,tested,0,pending,
+1005584,2025,193,364,,conditional,0,pending,
+1005622,2018,0,275,450014.4,not_tested,,,
+1005622,2019,37,365,538779.112,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005622,2020,67,366,602863.56,tested,0,held,
+1005622,2021,71,365,697879.814,tested,0,held,
+1005622,2022,54,365,633332.098,tested,0,held,
+1005622,2023,85,359,684874.088,tested,0,held,
+1005622,2024,100,364,,tested,0,pending,
+1005622,2025,77,364,,conditional,0,pending,
+1005629,2018,41,275,919630.058,not_tested,,,
+1005629,2019,51,365,1193690.682,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005629,2020,51,366,1445344.642,tested,0,held,
+1005629,2021,77,365,1426484.324,tested,0,held,
+1005629,2022,50,365,1371765.022,tested,0,held,
+1005629,2023,57,359,1425742.296,tested,0,held,
+1005629,2024,49,364,,tested,0,pending,
+1005629,2025,54,364,,conditional,0,pending,
+1005639,2018,2,275,310640.924,not_tested,,,
+1005639,2019,6,365,380012.694,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005639,2020,1,366,345774.11,not_tested,,,fewer than 20 hot nights the year before
+1005639,2021,7,365,376169.938,not_tested,,,fewer than 20 hot nights the year before
+1005639,2022,26,365,436502.564,not_tested,,,fewer than 20 hot nights the year before
+1005639,2023,1,359,295726.088,tested,1,fell,
+1005639,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1005639,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1005700,2018,106,275,321468.68,not_tested,,,
+1005700,2019,144,365,263210.584,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005700,2020,104,366,215528.216,tested,0,held,
+1005700,2021,108,365,219010.36,tested,0,held,
+1005700,2022,88,365,233636.112,tested,0,held,
+1005700,2023,113,359,378215.676,tested,0,held,
+1005700,2024,151,364,,tested,0,pending,
+1005700,2025,156,364,,conditional,0,pending,
+1005742,2018,21,275,437585.664,not_tested,,,
+1005742,2019,41,365,444887.172,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005742,2020,41,366,437396.73,tested,0,held,
+1005742,2021,61,365,523191.272,tested,0,held,
+1005742,2022,76,365,573770.942,tested,0,held,
+1005742,2023,64,359,558292.002,tested,0,held,
+1005742,2024,29,364,,tested,1,pending,
+1005742,2025,47,364,,conditional,0,pending,
+1005755,2018,94,275,76199.328,not_tested,,,
+1005755,2019,98,365,76591.472,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005755,2020,114,366,84439.576,tested,0,held,
+1005755,2021,91,365,68457.352,tested,0,held,
+1005755,2022,99,365,72599.728,tested,0,held,
+1005755,2023,100,359,75234.72,tested,0,held,
+1005755,2024,101,364,,tested,0,pending,
+1005755,2025,120,364,,conditional,0,pending,
+1005777,2018,51,275,248509.59,not_tested,,,
+1005777,2019,39,365,248406.496,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005777,2020,33,366,263659.228,tested,0,held,
+1005777,2021,28,365,265248.31,tested,0,held,
+1005777,2022,41,365,255959.58,tested,0,held,
+1005777,2023,33,359,243502.736,tested,0,held,
+1005777,2024,39,364,,tested,0,pending,
+1005777,2025,47,364,,conditional,0,pending,
+1005800,2018,184,275,75376.292,not_tested,,,
+1005800,2019,118,365,47646.024,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005800,2020,11,366,18399.58,tested,1,fell,
+1005800,2021,0,365,102.9,not_tested,,,fewer than 20 hot nights the year before
+1005800,2022,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1005800,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1005800,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1005800,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1005801,2018,3,275,72100.716,not_tested,,,
+1005801,2019,8,365,58586.176,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005801,2020,6,366,65059.348,not_tested,,,fewer than 20 hot nights the year before
+1005801,2021,9,365,52644.944,not_tested,,,fewer than 20 hot nights the year before
+1005801,2022,10,365,56498.196,not_tested,,,fewer than 20 hot nights the year before
+1005801,2023,9,359,31146.768,not_tested,,,fewer than 20 hot nights the year before
+1005801,2024,2,364,,not_tested,,,fewer than 20 hot nights the year before
+1005801,2025,6,364,,not_tested,,,fewer than 20 hot nights the year before
+1005828,2018,186,275,608917.19,not_tested,,,
+1005828,2019,195,365,655861.84,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005828,2020,224,366,640224.3,tested,0,held,
+1005828,2021,211,365,573310.312,tested,0,held,
+1005828,2022,168,365,475637.016,tested,0,held,
+1005828,2023,160,359,504922.466,tested,0,held,
+1005828,2024,195,364,,tested,0,pending,
+1005828,2025,209,364,,conditional,0,pending,
+1005832,2018,142,275,168155.356,not_tested,,,
+1005832,2019,172,365,179937.91,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005832,2020,155,366,160664.368,tested,0,held,
+1005832,2021,185,365,176528.392,tested,0,held,
+1005832,2022,202,365,176985.994,tested,0,held,
+1005832,2023,162,359,181047.508,tested,0,held,
+1005832,2024,173,364,,tested,0,pending,
+1005832,2025,185,364,,conditional,0,pending,
+1005874,2018,128,275,1709441.292,not_tested,,,
+1005874,2019,144,365,1792093.716,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005874,2020,152,366,1740159.0,tested,0,held,
+1005874,2021,171,365,1760792.23,tested,0,held,
+1005874,2022,157,365,1808143.34,tested,0,held,
+1005874,2023,175,359,1769012.8,tested,0,held,
+1005874,2024,172,364,,tested,0,pending,
+1005874,2025,166,364,,conditional,0,pending,
+1005918,2018,62,275,237401.904,not_tested,,,
+1005918,2019,61,365,210095.70799999998,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005918,2020,21,366,146163.24800000002,tested,1,fell,
+1005918,2021,81,365,209854.60799999998,tested,0,held,
+1005918,2022,48,365,130575.16,tested,0,fell,
+1005918,2023,50,359,139015.976,tested,0,held,
+1005918,2024,61,364,,tested,0,pending,
+1005918,2025,57,364,,conditional,0,pending,
+1005976,2018,167,275,401422.34,not_tested,,,
+1005976,2019,200,365,516196.218,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005976,2020,201,366,551514.698,tested,0,held,
+1005976,2021,209,365,497720.156,tested,0,held,
+1005976,2022,215,365,490813.99,tested,0,held,
+1005976,2023,202,359,452134.224,tested,0,held,
+1005976,2024,202,364,,tested,0,pending,
+1005976,2025,211,364,,conditional,0,pending,
+1005978,2018,137,275,561643.6,not_tested,,,
+1005978,2019,130,365,517318.97,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005978,2020,155,366,502250.478,tested,0,held,
+1005978,2021,156,365,486624.048,tested,0,held,
+1005978,2022,134,365,474100.97,tested,0,held,
+1005978,2023,134,359,522258.23,tested,0,held,
+1005978,2024,166,364,,tested,0,pending,
+1005978,2025,137,364,,conditional,0,pending,
+1005987,2018,28,275,739982.392,not_tested,,,
+1005987,2019,22,365,768152.626,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005987,2020,37,366,623562.106,tested,0,held,
+1005987,2021,41,365,681271.998,tested,0,held,
+1005987,2022,53,365,627918.34,tested,0,held,
+1005987,2023,32,359,548810.864,tested,0,held,
+1005987,2024,42,364,,tested,0,pending,
+1005987,2025,62,364,,conditional,0,pending,
+1005990,2018,0,275,190681.32,not_tested,,,
+1005990,2019,0,365,195498.718,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1005990,2020,0,366,186637.03,not_tested,,,fewer than 20 hot nights the year before
+1005990,2021,0,365,190456.58,not_tested,,,fewer than 20 hot nights the year before
+1005990,2022,0,365,198099.286,not_tested,,,fewer than 20 hot nights the year before
+1005990,2023,0,359,189158.328,not_tested,,,fewer than 20 hot nights the year before
+1005990,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1005990,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006015,2018,0,275,136802.42,not_tested,,,
+1006015,2019,0,365,125564.838,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006015,2020,0,366,135581.098,not_tested,,,fewer than 20 hot nights the year before
+1006015,2021,0,365,153381.816,not_tested,,,fewer than 20 hot nights the year before
+1006015,2022,1,365,158307.002,not_tested,,,fewer than 20 hot nights the year before
+1006015,2023,0,359,154837.142,not_tested,,,fewer than 20 hot nights the year before
+1006015,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006015,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006077,2018,122,275,889468.176,not_tested,,,
+1006077,2019,118,365,787485.168,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006077,2020,148,366,825058.258,tested,0,held,
+1006077,2021,108,365,799969.758,tested,0,held,
+1006077,2022,66,365,995177.702,tested,0,held,
+1006077,2023,94,359,1028210.812,tested,0,held,
+1006077,2024,90,364,,tested,0,pending,
+1006077,2025,40,364,,conditional,1,pending,
+1006110,2018,0,275,594301.722,not_tested,,,
+1006110,2019,2,365,649984.162,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006110,2020,0,366,641152.412,not_tested,,,fewer than 20 hot nights the year before
+1006110,2021,0,365,696346.76,not_tested,,,fewer than 20 hot nights the year before
+1006110,2022,0,365,690011.614,not_tested,,,fewer than 20 hot nights the year before
+1006110,2023,2,359,632181.206,not_tested,,,fewer than 20 hot nights the year before
+1006110,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006110,2025,6,364,,not_tested,,,fewer than 20 hot nights the year before
+1006112,2018,0,275,818214.822,not_tested,,,
+1006112,2019,0,365,743219.648,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006112,2020,0,366,866806.83,not_tested,,,fewer than 20 hot nights the year before
+1006112,2021,1,365,905162.694,not_tested,,,fewer than 20 hot nights the year before
+1006112,2022,1,365,822231.984,not_tested,,,fewer than 20 hot nights the year before
+1006112,2023,4,359,866805.38,not_tested,,,fewer than 20 hot nights the year before
+1006112,2024,6,364,,not_tested,,,fewer than 20 hot nights the year before
+1006112,2025,9,364,,not_tested,,,fewer than 20 hot nights the year before
+1006136,2018,101,275,262831.142,not_tested,,,
+1006136,2019,136,365,307746.79,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006136,2020,146,366,381388.312,tested,0,held,
+1006136,2021,146,365,454492.33,tested,0,held,
+1006136,2022,157,365,531427.756,tested,0,held,
+1006136,2023,173,359,444881.372,tested,0,held,
+1006136,2024,160,364,,tested,0,pending,
+1006136,2025,121,364,,conditional,0,pending,
+1006144,2018,154,275,97691.094,not_tested,,,
+1006144,2019,177,365,96210.822,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006144,2020,167,366,103343.168,tested,0,held,
+1006144,2021,204,365,117384.74,tested,0,held,
+1006144,2022,195,365,93598.456,tested,0,held,
+1006144,2023,206,359,81932.32,tested,0,held,
+1006144,2024,179,364,,tested,0,pending,
+1006144,2025,218,364,,conditional,0,pending,
+1006185,2018,92,275,298454.754,not_tested,,,
+1006185,2019,82,365,277001.486,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006185,2020,109,366,251350.252,tested,0,held,
+1006185,2021,114,365,305309.242,tested,0,held,
+1006185,2022,114,365,299006.45,tested,0,held,
+1006185,2023,93,359,250489.474,tested,0,held,
+1006185,2024,107,364,,tested,0,pending,
+1006185,2025,107,364,,conditional,0,pending,
+1006212,2018,3,275,487852.54,not_tested,,,
+1006212,2019,7,365,501472.07,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006212,2020,3,366,539609.86,not_tested,,,fewer than 20 hot nights the year before
+1006212,2021,26,365,513567.51,not_tested,,,fewer than 20 hot nights the year before
+1006212,2022,16,365,491197.62,tested,0,held,
+1006212,2023,25,359,478199.81,not_tested,,,fewer than 20 hot nights the year before
+1006212,2024,30,364,,tested,0,pending,
+1006212,2025,15,364,,conditional,1,pending,
+1006269,2018,6,275,87886.124,not_tested,,,
+1006269,2019,4,365,82484.632,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006269,2020,14,366,82945.74,not_tested,,,fewer than 20 hot nights the year before
+1006269,2021,4,365,87895.912,not_tested,,,fewer than 20 hot nights the year before
+1006269,2022,7,365,82949.892,not_tested,,,fewer than 20 hot nights the year before
+1006269,2023,9,359,85048.448,not_tested,,,fewer than 20 hot nights the year before
+1006269,2024,12,364,,not_tested,,,fewer than 20 hot nights the year before
+1006269,2025,10,364,,not_tested,,,fewer than 20 hot nights the year before
+1006325,2018,66,275,158125.596,not_tested,,,
+1006325,2019,73,365,157859.628,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006325,2020,79,366,151322.94,tested,0,held,
+1006325,2021,92,365,149832.092,tested,0,held,
+1006325,2022,75,365,135041.344,tested,0,held,
+1006325,2023,91,359,147555.848,tested,0,held,
+1006325,2024,93,364,,tested,0,pending,
+1006325,2025,37,364,,conditional,1,pending,
+1006341,2018,16,275,103818.924,not_tested,,,
+1006341,2019,30,365,100913.688,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006341,2020,27,366,87275.944,tested,0,held,
+1006341,2021,18,365,93218.636,tested,0,held,
+1006341,2022,27,365,78970.156,not_tested,,,fewer than 20 hot nights the year before
+1006341,2023,21,359,80823.548,tested,0,held,
+1006341,2024,19,364,,tested,0,pending,
+1006341,2025,17,364,,not_tested,,,fewer than 20 hot nights the year before
+1006370,2018,48,275,199073.416,not_tested,,,
+1006370,2019,27,365,186322.068,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006370,2020,47,366,168434.16,tested,0,held,
+1006370,2021,51,365,166647.018,tested,0,held,
+1006370,2022,48,365,185951.728,tested,0,held,
+1006370,2023,27,359,160424.716,tested,0,held,
+1006370,2024,56,364,,tested,0,pending,
+1006370,2025,57,364,,conditional,0,pending,
+1006401,2018,0,275,,not_tested,,,
+1006401,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006401,2020,2,366,,not_tested,,,fewer than 20 hot nights the year before
+1006401,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1006401,2022,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1006401,2023,1,359,,not_tested,,,fewer than 20 hot nights the year before
+1006401,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1006401,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006450,2018,9,275,612085.178,not_tested,,,
+1006450,2019,23,365,559371.364,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006450,2020,16,366,588608.688,tested,0,held,
+1006450,2021,17,365,582534.79,not_tested,,,fewer than 20 hot nights the year before
+1006450,2022,11,365,551910.036,not_tested,,,fewer than 20 hot nights the year before
+1006450,2023,3,359,438412.426,not_tested,,,fewer than 20 hot nights the year before
+1006450,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1006450,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1006473,2018,13,275,284104.988,not_tested,,,
+1006473,2019,1,365,265842.386,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006473,2020,41,366,305325.838,not_tested,,,fewer than 20 hot nights the year before
+1006473,2021,47,365,329257.49,tested,0,held,
+1006473,2022,12,365,269119.44,tested,1,held,
+1006473,2023,21,359,293877.09,not_tested,,,fewer than 20 hot nights the year before
+1006473,2024,14,364,,tested,0,pending,
+1006473,2025,12,364,,not_tested,,,fewer than 20 hot nights the year before
+1006530,2018,31,275,127394.392,not_tested,,,
+1006530,2019,26,365,136047.588,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006530,2020,17,366,140426.284,tested,0,held,
+1006530,2021,25,365,117381.932,not_tested,,,fewer than 20 hot nights the year before
+1006530,2022,15,365,131544.596,tested,0,held,
+1006530,2023,31,359,126555.8,not_tested,,,fewer than 20 hot nights the year before
+1006530,2024,31,364,,tested,0,pending,
+1006530,2025,33,364,,conditional,0,pending,
+1006642,2018,11,275,807060.312,not_tested,,,
+1006642,2019,23,365,795656.282,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006642,2020,53,366,836389.122,tested,0,held,
+1006642,2021,61,365,862052.158,tested,0,held,
+1006642,2022,58,365,849705.894,tested,0,held,
+1006642,2023,74,359,683489.066,tested,0,held,
+1006642,2024,50,364,,tested,0,pending,
+1006642,2025,69,364,,conditional,0,pending,
+1006669,2018,0,275,954085.85,not_tested,,,
+1006669,2019,1,365,893555.52,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006669,2020,39,366,798137.838,not_tested,,,fewer than 20 hot nights the year before
+1006669,2021,36,365,849023.066,tested,0,held,
+1006669,2022,22,365,807225.658,tested,0,held,
+1006669,2023,0,359,789422.276,tested,1,held,
+1006669,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006669,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006708,2018,65,275,64034.54,not_tested,,,
+1006708,2019,62,365,59135.58,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006708,2020,51,366,56390.736,tested,0,held,
+1006708,2021,60,365,66529.116,tested,0,held,
+1006708,2022,62,365,60466.168,tested,0,held,
+1006708,2023,78,359,75626.996,tested,0,held,
+1006708,2024,71,364,,tested,0,pending,
+1006708,2025,56,364,,conditional,0,pending,
+1006738,2018,28,275,791772.658,not_tested,,,
+1006738,2019,14,365,651628.804,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006738,2020,16,366,700143.848,not_tested,,,fewer than 20 hot nights the year before
+1006738,2021,19,365,794564.304,not_tested,,,fewer than 20 hot nights the year before
+1006738,2022,20,365,759864.756,not_tested,,,fewer than 20 hot nights the year before
+1006738,2023,31,359,761560.736,tested,0,held,
+1006738,2024,52,364,,tested,0,pending,
+1006738,2025,44,364,,conditional,0,pending,
+1006761,2018,48,275,176815.284,not_tested,,,
+1006761,2019,46,365,153388.072,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006761,2020,59,366,124533.332,tested,0,held,
+1006761,2021,75,365,167893.668,tested,0,held,
+1006761,2022,55,365,137415.784,tested,0,held,
+1006761,2023,71,359,164102.332,tested,0,held,
+1006761,2024,33,364,,tested,1,pending,
+1006761,2025,46,364,,conditional,0,pending,
+1006785,2018,33,275,161860.5,not_tested,,,
+1006785,2019,58,365,192341.94,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006785,2020,38,366,183951.16,tested,0,held,
+1006785,2021,51,365,191012.52,tested,0,held,
+1006785,2022,68,365,214892.0,tested,0,held,
+1006785,2023,23,359,184560.81,tested,1,held,
+1006785,2024,44,364,,tested,0,pending,
+1006785,2025,52,364,,conditional,0,pending,
+1006815,2018,1,275,1214997.356,not_tested,,,
+1006815,2019,0,365,1230927.662,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006815,2020,0,366,1104673.382,not_tested,,,fewer than 20 hot nights the year before
+1006815,2021,0,365,1165163.432,not_tested,,,fewer than 20 hot nights the year before
+1006815,2022,0,365,1360214.212,not_tested,,,fewer than 20 hot nights the year before
+1006815,2023,0,359,1205311.276,not_tested,,,fewer than 20 hot nights the year before
+1006815,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006815,2025,12,364,,not_tested,,,fewer than 20 hot nights the year before
+1006901,2018,7,275,158457.816,not_tested,,,
+1006901,2019,1,365,134500.708,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006901,2020,8,366,135068.716,not_tested,,,fewer than 20 hot nights the year before
+1006901,2021,22,365,148804.968,not_tested,,,fewer than 20 hot nights the year before
+1006901,2022,4,365,133895.672,tested,1,held,
+1006901,2023,12,359,143250.74,not_tested,,,fewer than 20 hot nights the year before
+1006901,2024,12,364,,not_tested,,,fewer than 20 hot nights the year before
+1006901,2025,9,364,,not_tested,,,fewer than 20 hot nights the year before
+1006906,2018,106,275,90409.232,not_tested,,,
+1006906,2019,133,365,75125.592,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006906,2020,142,366,101038.916,tested,0,held,
+1006906,2021,159,365,89981.36,tested,0,held,
+1006906,2022,176,365,112259.764,tested,0,held,
+1006906,2023,166,359,124968.36,tested,0,held,
+1006906,2024,172,364,,tested,0,pending,
+1006906,2025,148,364,,conditional,0,pending,
+1006911,2018,201,275,810465.5,not_tested,,,
+1006911,2019,232,365,791590.7,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006911,2020,274,366,767242.4,tested,0,held,
+1006911,2021,247,365,795954.0,tested,0,held,
+1006911,2022,251,365,780624.7,tested,0,held,
+1006911,2023,240,359,787419.8,tested,0,held,
+1006911,2024,230,364,,tested,0,pending,
+1006911,2025,212,364,,conditional,0,pending,
+1006972,2018,0,275,55725.416,not_tested,,,
+1006972,2019,0,365,56965.712,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006972,2020,0,366,54731.416,not_tested,,,fewer than 20 hot nights the year before
+1006972,2021,0,365,43149.556,not_tested,,,fewer than 20 hot nights the year before
+1006972,2022,0,365,45414.752,not_tested,,,fewer than 20 hot nights the year before
+1006972,2023,1,359,55477.668,not_tested,,,fewer than 20 hot nights the year before
+1006972,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1006972,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006980,2018,0,275,51611.382,not_tested,,,
+1006980,2019,0,365,46187.772,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1006980,2020,0,366,37834.314,not_tested,,,fewer than 20 hot nights the year before
+1006980,2021,0,365,42886.176,not_tested,,,fewer than 20 hot nights the year before
+1006980,2022,1,365,44506.552,not_tested,,,fewer than 20 hot nights the year before
+1006980,2023,0,359,45627.398,not_tested,,,fewer than 20 hot nights the year before
+1006980,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1006980,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1007177,2018,118,275,4190389.274,not_tested,,,
+1007177,2019,178,365,4105846.088,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007177,2020,185,366,2963277.986,tested,0,fell,
+1007177,2021,179,365,3637237.632,tested,0,held,
+1007177,2022,168,365,2943276.934,tested,0,held,
+1007177,2023,164,359,4269451.93,tested,0,held,
+1007177,2024,176,364,,tested,0,pending,
+1007177,2025,180,364,,conditional,0,pending,
+1007216,2018,132,275,512302.902,not_tested,,,
+1007216,2019,139,365,438272.338,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007216,2020,159,366,464375.876,tested,0,held,
+1007216,2021,170,365,488346.264,tested,0,held,
+1007216,2022,173,365,511839.23,tested,0,held,
+1007216,2023,191,359,490541.666,tested,0,held,
+1007216,2024,183,364,,tested,0,pending,
+1007216,2025,195,364,,conditional,0,pending,
+1007346,2018,55,275,203841.262,not_tested,,,
+1007346,2019,90,365,249979.048,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007346,2020,114,366,226951.412,tested,0,held,
+1007346,2021,118,365,213643.334,tested,0,held,
+1007346,2022,130,365,210780.592,tested,0,held,
+1007346,2023,127,359,232312.512,tested,0,held,
+1007346,2024,8,364,,tested,1,pending,
+1007346,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1007348,2018,0,275,89679.94,not_tested,,,
+1007348,2019,2,365,83644.444,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007348,2020,0,366,91501.34,not_tested,,,fewer than 20 hot nights the year before
+1007348,2021,0,365,71537.272,not_tested,,,fewer than 20 hot nights the year before
+1007348,2022,0,365,81707.7,not_tested,,,fewer than 20 hot nights the year before
+1007348,2023,0,359,100347.992,not_tested,,,fewer than 20 hot nights the year before
+1007348,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1007348,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1007552,2018,108,275,722383.244,not_tested,,,
+1007552,2019,98,365,604769.046,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007552,2020,135,366,577517.612,tested,0,held,
+1007552,2021,157,365,712440.52,tested,0,held,
+1007552,2022,150,365,721231.572,tested,0,held,
+1007552,2023,148,359,612374.98,tested,0,held,
+1007552,2024,153,364,,tested,0,pending,
+1007552,2025,136,364,,conditional,0,pending,
+1007563,2018,22,275,3259401.306,not_tested,,,
+1007563,2019,16,365,2879881.426,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007563,2020,24,366,3102197.648,not_tested,,,fewer than 20 hot nights the year before
+1007563,2021,17,365,3017424.632,tested,0,held,
+1007563,2022,24,365,2982720.226,not_tested,,,fewer than 20 hot nights the year before
+1007563,2023,29,359,2967850.702,tested,0,held,
+1007563,2024,25,364,,tested,0,pending,
+1007563,2025,23,364,,conditional,0,pending,
+1007566,2018,40,275,878900.964,not_tested,,,
+1007566,2019,88,365,1026935.486,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007566,2020,49,366,866766.086,tested,0,held,
+1007566,2021,62,365,900616.712,tested,0,held,
+1007566,2022,56,365,937470.27,tested,0,held,
+1007566,2023,52,359,846191.73,tested,0,held,
+1007566,2024,69,364,,tested,0,pending,
+1007566,2025,48,364,,conditional,0,pending,
+1007577,2018,95,275,96176.9,not_tested,,,
+1007577,2019,93,365,69577.984,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007577,2020,110,366,77700.624,tested,0,held,
+1007577,2021,125,365,72851.212,tested,0,held,
+1007577,2022,96,365,62910.62,tested,0,held,
+1007577,2023,119,359,67861.856,tested,0,held,
+1007577,2024,114,364,,tested,0,pending,
+1007577,2025,116,364,,conditional,0,pending,
+1007606,2018,17,275,944440.49,not_tested,,,
+1007606,2019,15,365,916250.412,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007606,2020,42,366,856858.272,not_tested,,,fewer than 20 hot nights the year before
+1007606,2021,18,365,887250.228,tested,1,held,
+1007606,2022,19,365,727215.05,not_tested,,,fewer than 20 hot nights the year before
+1007606,2023,28,359,884374.698,not_tested,,,fewer than 20 hot nights the year before
+1007606,2024,11,364,,tested,1,pending,
+1007606,2025,27,364,,not_tested,,,fewer than 20 hot nights the year before
+1007621,2018,0,275,1148786.81,not_tested,,,
+1007621,2019,1,365,1150807.26,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007621,2020,3,366,1325764.83,not_tested,,,fewer than 20 hot nights the year before
+1007621,2021,4,365,1251059.81,not_tested,,,fewer than 20 hot nights the year before
+1007621,2022,3,365,1169027.37,not_tested,,,fewer than 20 hot nights the year before
+1007621,2023,1,359,1289116.35,not_tested,,,fewer than 20 hot nights the year before
+1007621,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1007621,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1007642,2018,145,275,475703.694,not_tested,,,
+1007642,2019,171,365,410211.642,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007642,2020,160,366,399978.312,tested,0,held,
+1007642,2021,203,365,454106.278,tested,0,held,
+1007642,2022,213,365,428125.874,tested,0,held,
+1007642,2023,180,359,375416.836,tested,0,held,
+1007642,2024,178,364,,tested,0,pending,
+1007642,2025,201,364,,conditional,0,pending,
+1007695,2018,101,275,208084.788,not_tested,,,
+1007695,2019,79,365,179470.576,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007695,2020,111,366,189438.012,tested,0,held,
+1007695,2021,134,365,205785.772,tested,0,held,
+1007695,2022,116,365,168712.604,tested,0,held,
+1007695,2023,111,359,190236.48,tested,0,held,
+1007695,2024,136,364,,tested,0,pending,
+1007695,2025,131,364,,conditional,0,pending,
+1007877,2018,22,275,310929.0,not_tested,,,
+1007877,2019,9,365,269351.396,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007877,2020,9,366,358036.98,not_tested,,,fewer than 20 hot nights the year before
+1007877,2021,17,365,292877.08,not_tested,,,fewer than 20 hot nights the year before
+1007877,2022,2,365,320928.188,not_tested,,,fewer than 20 hot nights the year before
+1007877,2023,26,359,243722.174,not_tested,,,fewer than 20 hot nights the year before
+1007877,2024,46,364,,tested,0,pending,
+1007877,2025,35,364,,conditional,0,pending,
+1007921,2018,164,275,376064.64,not_tested,,,
+1007921,2019,215,365,386843.488,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007921,2020,201,366,425375.044,tested,0,held,
+1007921,2021,215,365,469007.624,tested,0,held,
+1007921,2022,230,365,396435.698,tested,0,held,
+1007921,2023,149,359,372388.688,tested,0,held,
+1007921,2024,181,364,,tested,0,pending,
+1007921,2025,215,364,,conditional,0,pending,
+1007927,2018,159,275,1065741.6,not_tested,,,
+1007927,2019,218,365,1250995.688,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007927,2020,250,366,1375061.31,tested,0,held,
+1007927,2021,275,365,1423755.26,tested,0,held,
+1007927,2022,300,365,1493186.31,tested,0,held,
+1007927,2023,271,359,1424150.09,tested,0,held,
+1007927,2024,285,364,,tested,0,pending,
+1007927,2025,280,364,,conditional,0,pending,
+1007946,2018,105,275,198863.588,not_tested,,,
+1007946,2019,143,365,182670.312,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007946,2020,123,366,203666.256,tested,0,held,
+1007946,2021,141,365,179163.358,tested,0,held,
+1007946,2022,117,365,173593.704,tested,0,held,
+1007946,2023,98,359,185444.564,tested,0,held,
+1007946,2024,92,364,,tested,0,pending,
+1007946,2025,115,364,,conditional,0,pending,
+1007980,2018,0,275,43267.212,not_tested,,,
+1007980,2019,0,365,42110.316,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007980,2020,0,366,33985.294,not_tested,,,fewer than 20 hot nights the year before
+1007980,2021,0,365,33018.812,not_tested,,,fewer than 20 hot nights the year before
+1007980,2022,0,365,34308.044,not_tested,,,fewer than 20 hot nights the year before
+1007980,2023,0,359,33735.004,not_tested,,,fewer than 20 hot nights the year before
+1007980,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1007980,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1007985,2018,54,275,888377.108,not_tested,,,
+1007985,2019,68,365,837587.07,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007985,2020,95,366,633569.776,tested,0,held,
+1007985,2021,86,365,846060.93,tested,0,held,
+1007985,2022,72,365,611584.48,tested,0,fell,
+1007985,2023,60,359,895357.12,tested,0,held,
+1007985,2024,72,364,,tested,0,pending,
+1007985,2025,63,364,,conditional,0,pending,
+1007997,2018,2,275,1009435.018,not_tested,,,
+1007997,2019,0,365,1043948.992,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1007997,2020,0,366,1050335.73,not_tested,,,fewer than 20 hot nights the year before
+1007997,2021,3,365,1152170.342,not_tested,,,fewer than 20 hot nights the year before
+1007997,2022,2,365,1254608.632,not_tested,,,fewer than 20 hot nights the year before
+1007997,2023,2,359,1320866.448,not_tested,,,fewer than 20 hot nights the year before
+1007997,2024,4,364,,not_tested,,,fewer than 20 hot nights the year before
+1007997,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1008263,2018,0,275,,not_tested,,,
+1008263,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1008263,2020,0,366,,not_tested,,,fewer than 20 hot nights the year before
+1008263,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1008263,2022,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1008263,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1008263,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1008263,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1008735,2018,3,275,44834.656,not_tested,,,
+1008735,2019,0,365,41499.112,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1008735,2020,0,366,37284.376,not_tested,,,fewer than 20 hot nights the year before
+1008735,2021,0,365,41603.912,not_tested,,,fewer than 20 hot nights the year before
+1008735,2022,0,365,41902.308,not_tested,,,fewer than 20 hot nights the year before
+1008735,2023,0,359,34617.38,not_tested,,,fewer than 20 hot nights the year before
+1008735,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1008735,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1008986,2018,0,275,,not_tested,,,
+1008986,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1008986,2020,0,366,,not_tested,,,fewer than 20 hot nights the year before
+1008986,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1008986,2022,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1008986,2023,0,359,,not_tested,,,fewer than 20 hot nights the year before
+1008986,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1008986,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1009018,2018,57,275,348421.328,not_tested,,,
+1009018,2019,36,365,294171.51,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1009018,2020,29,366,317286.03,tested,0,held,
+1009018,2021,44,365,310275.61,tested,0,held,
+1009018,2022,27,365,328715.006,tested,0,held,
+1009018,2023,17,359,304226.7,tested,0,held,
+1009018,2024,23,364,,not_tested,,,fewer than 20 hot nights the year before
+1009018,2025,15,364,,conditional,0,pending,
+1009437,2018,12,275,50915.15,not_tested,,,
+1009437,2019,23,365,82487.55,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1009437,2020,20,366,71787.65,tested,0,held,
+1009437,2021,27,365,75924.4,tested,0,held,
+1009437,2022,38,365,77847.35,tested,0,held,
+1009437,2023,43,359,76235.0,tested,0,held,
+1009437,2024,38,364,,tested,0,pending,
+1009437,2025,41,364,,conditional,0,pending,
+1009622,2018,0,275,69271.138,not_tested,,,
+1009622,2019,0,365,49827.732,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1009622,2020,0,366,52955.286,not_tested,,,fewer than 20 hot nights the year before
+1009622,2021,0,365,51589.838,not_tested,,,fewer than 20 hot nights the year before
+1009622,2022,1,365,42193.284,not_tested,,,fewer than 20 hot nights the year before
+1009622,2023,0,359,35221.46,not_tested,,,fewer than 20 hot nights the year before
+1009622,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1009622,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1010632,2018,41,275,104933.286,not_tested,,,
+1010632,2019,44,365,139903.642,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1010632,2020,40,366,132796.002,tested,0,held,
+1010632,2021,26,365,146681.318,tested,0,held,
+1010632,2022,27,365,151760.852,tested,0,held,
+1010632,2023,30,359,136129.372,tested,0,held,
+1010632,2024,38,364,,tested,0,pending,
+1010632,2025,34,364,,conditional,0,pending,
+1010766,2018,0,275,1031807.46,not_tested,,,
+1010766,2019,0,365,978660.638,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1010766,2020,0,366,1068284.524,not_tested,,,fewer than 20 hot nights the year before
+1010766,2021,0,365,1093103.664,not_tested,,,fewer than 20 hot nights the year before
+1010766,2022,0,365,1060020.096,not_tested,,,fewer than 20 hot nights the year before
+1010766,2023,0,359,1086837.452,not_tested,,,fewer than 20 hot nights the year before
+1010766,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1010766,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1011242,2018,1,275,30463.124,not_tested,,,
+1011242,2019,3,365,28610.64,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1011242,2020,2,366,24740.296,not_tested,,,fewer than 20 hot nights the year before
+1011242,2021,3,365,29441.088,not_tested,,,fewer than 20 hot nights the year before
+1011242,2022,2,365,27963.94,not_tested,,,fewer than 20 hot nights the year before
+1011242,2023,1,359,27198.292,not_tested,,,fewer than 20 hot nights the year before
+1011242,2024,4,364,,not_tested,,,fewer than 20 hot nights the year before
+1011242,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1011726,2018,2,275,19409.08,not_tested,,,
+1011726,2019,0,365,24311.712,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1011726,2020,1,366,16720.74,not_tested,,,fewer than 20 hot nights the year before
+1011726,2021,6,365,22326.768,not_tested,,,fewer than 20 hot nights the year before
+1011726,2022,4,365,24891.06,not_tested,,,fewer than 20 hot nights the year before
+1011726,2023,2,359,18662.532,not_tested,,,fewer than 20 hot nights the year before
+1011726,2024,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1011726,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1012352,2018,0,275,69214.552,not_tested,,,
+1012352,2019,0,365,73130.736,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1012352,2020,1,366,60628.684,not_tested,,,fewer than 20 hot nights the year before
+1012352,2021,0,365,59014.24,not_tested,,,fewer than 20 hot nights the year before
+1012352,2022,0,365,58628.536,not_tested,,,fewer than 20 hot nights the year before
+1012352,2023,1,359,59004.584,not_tested,,,fewer than 20 hot nights the year before
+1012352,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1012352,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1012625,2018,47,275,783385.604,not_tested,,,
+1012625,2019,143,365,857709.816,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1012625,2020,161,366,650907.1,tested,0,held,
+1012625,2021,205,365,738881.744,tested,0,held,
+1012625,2022,202,365,788415.816,tested,0,held,
+1012625,2023,170,359,556932.724,tested,0,fell,
+1012625,2024,195,364,,tested,0,pending,
+1012625,2025,205,364,,conditional,0,pending,
+1013051,2018,0,275,38039.016,not_tested,,,
+1013051,2019,61,365,116411.636,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1013051,2020,34,366,51341.572,tested,0,fell,
+1013051,2021,114,365,75390.656,tested,0,held,
+1013051,2022,75,365,70162.648,tested,0,held,
+1013051,2023,131,359,116721.384,tested,0,held,
+1013051,2024,144,364,,tested,0,pending,
+1013051,2025,157,364,,conditional,0,pending,
+1013487,2018,0,275,,not_tested,,,
+1013487,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1013487,2020,0,366,,not_tested,,,fewer than 20 hot nights the year before
+1013487,2021,24,365,25715.988,not_tested,,,fewer than 20 hot nights the year before
+1013487,2022,34,365,36017.292,tested,0,held,
+1013487,2023,25,359,35012.04,tested,0,held,
+1013487,2024,37,364,,tested,0,pending,
+1013487,2025,45,364,,conditional,0,pending,
+1013719,2018,0,275,,not_tested,,,
+1013719,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1013719,2020,21,366,25864.984,not_tested,,,fewer than 20 hot nights the year before
+1013719,2021,33,365,32294.924,tested,0,held,
+1013719,2022,36,365,28391.98,tested,0,held,
+1013719,2023,57,359,25760.684,tested,0,held,
+1013719,2024,49,364,,tested,0,pending,
+1013719,2025,31,364,,conditional,0,pending,
+1014023,2018,0,275,,not_tested,,,
+1014023,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1014023,2020,0,366,43100.388,not_tested,,,fewer than 20 hot nights the year before
+1014023,2021,0,365,50418.912,not_tested,,,fewer than 20 hot nights the year before
+1014023,2022,0,365,72630.876,not_tested,,,fewer than 20 hot nights the year before
+1014023,2023,1,359,79668.2,not_tested,,,fewer than 20 hot nights the year before
+1014023,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1014023,2025,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1014133,2018,0,275,,not_tested,,,
+1014133,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1014133,2020,0,366,59915.072,not_tested,,,fewer than 20 hot nights the year before
+1014133,2021,0,365,32081.78,not_tested,,,fewer than 20 hot nights the year before
+1014133,2022,0,365,32081.78,not_tested,,,fewer than 20 hot nights the year before
+1014133,2023,4,359,31335.532,not_tested,,,fewer than 20 hot nights the year before
+1014133,2024,3,364,,not_tested,,,fewer than 20 hot nights the year before
+1014133,2025,2,364,,not_tested,,,fewer than 20 hot nights the year before
+1014155,2018,0,275,,not_tested,,,
+1014155,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1014155,2020,0,366,,not_tested,,,fewer than 20 hot nights the year before
+1014155,2021,20,365,781296.894,not_tested,,,fewer than 20 hot nights the year before
+1014155,2022,1,365,829059.76,tested,1,held,
+1014155,2023,1,359,802937.54,not_tested,,,fewer than 20 hot nights the year before
+1014155,2024,0,364,,not_tested,,,fewer than 20 hot nights the year before
+1014155,2025,1,364,,not_tested,,,fewer than 20 hot nights the year before
+1014582,2018,1,275,,not_tested,,,
+1014582,2019,2,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1014582,2020,5,366,,not_tested,,,fewer than 20 hot nights the year before
+1014582,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1014582,2022,1,365,,not_tested,,,fewer than 20 hot nights the year before
+1014582,2023,34,359,64560.104,not_tested,,,fewer than 20 hot nights the year before
+1014582,2024,86,364,,tested,0,pending,
+1014582,2025,128,364,,conditional,0,pending,
+1014686,2018,0,275,,not_tested,,,
+1014686,2019,0,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1014686,2020,0,366,,not_tested,,,fewer than 20 hot nights the year before
+1014686,2021,0,365,,not_tested,,,fewer than 20 hot nights the year before
+1014686,2022,3,365,196188.372,not_tested,,,fewer than 20 hot nights the year before
+1014686,2023,5,359,297361.62,not_tested,,,fewer than 20 hot nights the year before
+1014686,2024,6,364,,not_tested,,,fewer than 20 hot nights the year before
+1014686,2025,8,364,,not_tested,,,fewer than 20 hot nights the year before
+1014879,2018,58,275,,not_tested,,,
+1014879,2019,89,365,,year_not_supported,,,"90 nights without satellite data in 2018, more than the 23 the test covered"
+1014879,2020,86,366,,not_tested,,,no emissions report the year before
+1014879,2021,101,365,,not_tested,,,no emissions report the year before
+1014879,2022,52,365,,not_tested,,,no emissions report the year before
+1014879,2023,165,359,26157.714,not_tested,,,no emissions report the year before
+1014879,2024,185,364,,tested,0,pending,
+1014879,2025,218,364,,conditional,0,pending,

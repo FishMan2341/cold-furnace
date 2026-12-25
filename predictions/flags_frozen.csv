@@ -1,0 +1,15 @@
+satellite,year,site_id,name,state,industry,latitude,longitude,test_group,hot_nights_before,hot_nights,status
+noaa20,2024,1007606,ASH GROVE CEMENT-FOREMAN,AR,cement,33.6936,-94.4166,held_out,28,11,tested
+noaa20,2024,1005742,Heidelberg Materials/EVANSVILLE CEMENT PLT & QUARRY,PA,cement,40.47247,-75.89524,discovery_side,64,29,tested
+noaa20,2024,1004078,"Holcim (US), Inc.",MD,cement,39.6524,-77.6805,discovery_side,20,7,tested
+noaa20,2024,1002566,Tehachapi Cement Plant,CA,cement,35.12279,-118.3693,discovery_side,23,9,tested
+noaa20,2024,1007346,AUSTIN WHITE LIME COMPANY MCNEIL PLANT & QUARRY,TX,lime,30.45407,-97.72091,held_out,127,8,tested
+noaa20,2024,1002553,LHOIST NORTH AMERICA OF VIRGINIA INC,VA,lime,37.38156,-80.66442,held_out,149,39,tested
+noaa20,2024,1006761,CALIFORNIA STEEL INDUSTRIES INC,CA,steel,34.07737,-117.49969,discovery_side,71,33,tested
+noaa20,2024,1001840,Evraz Oregon Steel,OR,steel,45.62849,-122.78125,held_out,25,6,tested
+noaa20,2025,1006077,Davenport Plant,IA,cement,41.45906,-90.69525,discovery_side,90,40,conditional
+noaa20,2025,1006212,Fairborn Cement Company LLC,OH,cement,39.7779,-83.9661,held_out,30,15,conditional
+noaa20,2025,1002553,LHOIST NORTH AMERICA OF VIRGINIA INC,VA,lime,37.38156,-80.66442,held_out,39,0,conditional
+noaa20,2025,1006325,CLEVELAND-CLIFFS RIVERDALE LLC,IL,steel,41.65647,-87.62585,discovery_side,93,37,conditional
+noaa20,2025,1004215,Cleveland-Cliffs Steelton LLC,PA,steel,40.22639,-76.84861,discovery_side,59,13,conditional
+noaa20,2025,1005190,IPSCO KOPPEL TUBULARS CORP KOPPEL WORKS,PA,steel,40.83565,-80.31814,held_out,20,5,conditional

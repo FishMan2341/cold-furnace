@@ -1,0 +1,54 @@
+{
+ "plan": "predictions/NOAA20_PLAN.md",
+ "role": "secondary",
+ "nights_missing_noaa20": {
+  "2018": 90,
+  "2019": 0,
+  "2020": 0,
+  "2021": 0,
+  "2022": 0,
+  "2023": 6,
+  "2024": 2,
+  "2025": 1
+ },
+ "years_compared": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2025
+ ],
+ "site_years_compared": 823,
+ "rate_correlation": 0.991,
+ "median_rate_ratio_noaa20_to_snpp": 1.042,
+ "change_years": [
+  2020,
+  2021,
+  2022,
+  2023
+ ],
+ "flag_site_years": 515,
+ "flags_snpp": 26,
+ "flags_noaa20": 23,
+ "flags_shared": 18,
+ "kappa": 0.721,
+ "outcomes_snpp": {
+  "flags": 26,
+  "followed_by_fall": 10,
+  "not_flagged": 489,
+  "not_flagged_but_fell": 16
+ },
+ "outcomes_noaa20": {
+  "flags": 23,
+  "followed_by_fall": 8,
+  "not_flagged": 492,
+  "not_flagged_but_fell": 18
+ },
+ "conditions": {
+  "correlation_at_least_0.90": true,
+  "ratio_0.80_to_1.25": true,
+  "kappa_at_least_0.60": true
+ },
+ "replacement": true
+}

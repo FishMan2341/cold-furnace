@@ -1,0 +1,131 @@
+{
+ "satellite": "snpp",
+ "years": {
+  "2012": {
+   "nights_available": 343,
+   "nights_missing": 23,
+   "file_versions": {
+    "2": 536477
+   },
+   "flags_supported": false,
+   "why_not": "no satellite file for 2011"
+  },
+  "2013": {
+   "nights_available": 365,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 404761
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2014": {
+   "nights_available": 365,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 377204
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2015": {
+   "nights_available": 365,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 581042
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2016": {
+   "nights_available": 366,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 432975
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2017": {
+   "nights_available": 365,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 596168
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2018": {
+   "nights_available": 365,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 556244
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2019": {
+   "nights_available": 364,
+   "nights_missing": 1,
+   "file_versions": {
+    "2": 453400
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2020": {
+   "nights_available": 366,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 672822
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2021": {
+   "nights_available": 364,
+   "nights_missing": 1,
+   "file_versions": {
+    "2": 664995
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2022": {
+   "nights_available": 349,
+   "nights_missing": 16,
+   "file_versions": {
+    "2": 531089
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2023": {
+   "nights_available": 362,
+   "nights_missing": 3,
+   "file_versions": {
+    "2": 388672
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2024": {
+   "nights_available": 341,
+   "nights_missing": 25,
+   "file_versions": {
+    "2": 484736
+   },
+   "flags_supported": false,
+   "why_not": "25 nights without satellite data in 2024, more than the 23 the test covered"
+  },
+  "2025": {
+   "nights_available": 362,
+   "nights_missing": 3,
+   "file_versions": {
+    "2": 469809
+   },
+   "flags_supported": false,
+   "why_not": "25 nights without satellite data in 2024, more than the 23 the test covered"
+  }
+ }
+}

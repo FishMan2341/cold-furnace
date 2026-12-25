@@ -20,7 +20,7 @@ cold-furnace = "coldfurnace.cli:main"
 packages = ["coldfurnace"]
 
 [tool.setuptools.package-data]
-coldfurnace = ["data/*"]
+coldfurnace = ["data/*", "data/noaa20/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

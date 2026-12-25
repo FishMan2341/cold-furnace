@@ -1,0 +1,77 @@
+{
+ "satellite": "noaa20",
+ "years": {
+  "2018": {
+   "nights_available": 275,
+   "nights_missing": 90,
+   "file_versions": {
+    "2": 461477
+   },
+   "flags_supported": false,
+   "why_not": "no satellite file for 2017"
+  },
+  "2019": {
+   "nights_available": 365,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 451429
+   },
+   "flags_supported": false,
+   "why_not": "90 nights without satellite data in 2018, more than the 23 the test covered"
+  },
+  "2020": {
+   "nights_available": 366,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 665078
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2021": {
+   "nights_available": 365,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 670917
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2022": {
+   "nights_available": 365,
+   "nights_missing": 0,
+   "file_versions": {
+    "2": 546431
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2023": {
+   "nights_available": 359,
+   "nights_missing": 6,
+   "file_versions": {
+    "2": 390873
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2024": {
+   "nights_available": 364,
+   "nights_missing": 2,
+   "file_versions": {
+    "2": 535136
+   },
+   "flags_supported": true,
+   "why_not": null
+  },
+  "2025": {
+   "nights_available": 364,
+   "nights_missing": 1,
+   "file_versions": {
+    "2": 485403
+   },
+   "flags_supported": true,
+   "why_not": null
+  }
+ }
+}

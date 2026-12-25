@@ -12,7 +12,7 @@ for d in sys.argv[1:3]:
     tables.append(pd.read_csv(f"{d}/site_years.csv").set_index(["site_id", "year"]))
     cover.append({int(y): v["nights_missing"] for y, v in json.load(open(f"{d}/coverage.json"))["years"].items()})
 good = [y for y in cover[1] if all(c.get(y, 999) <= MAX_MISSING_NIGHTS for c in cover)]
-m = tables[0].join(tables[1], lsuffix="_s", rsuffix="_n", how="outer")
+m = tables[0].add_suffix("_s").join(tables[1].add_suffix("_n"), how="outer")
 m = m[m.index.get_level_values("year").isin(good)]
 m[["hot_nights_s", "hot_nights_n"]] = m[["hot_nights_s", "hot_nights_n"]].fillna(0)
 avail = [m.index.get_level_values("year").map({y: t.nights_available.xs(y, level="year").iloc[0] for y in good}) for t in tables]
