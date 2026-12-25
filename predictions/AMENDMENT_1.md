@@ -8,3 +8,6 @@
 **Check, set before running it** (`outage_check.py`). Take the calendar dates missing in 2024 and delete them from every tested year 2013-2023, then recount all flags on every site: once deleting them from the change-year (2024's position), once from the year before (2025's position). Nights available are recounted too. The cutoff is raised to 25 only if, in both positions, at least 90% of the original flags survive and new flags number no more than 10% of the original ones. If either fails, no list is published.
 
 **If it passes,** the list is published as made under an amended cutoff, and must be described that way.
+
+## Result: the check failed, so there is no S-NPP list
+Full output in `outage_check_output.txt`. With the outage in the change-year, 65 of 68 flags survived but 13 new ones appeared (the limit was 6). With it in the year before, only 55 of 68 survived (the minimum was 62). The cutoff stays at 23 nights and S-NPP gives **no flags for 2024 or 2025**. No count of would-be flags was made.

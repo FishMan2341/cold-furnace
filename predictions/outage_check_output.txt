@@ -1,0 +1,5 @@
+dates missing in 2024: 01-30 05-29 05-30 05-31 06-01 06-02 07-09 07-10 07-11 07-12 07-13 07-14 07-15 07-23 07-24 07-25 07-26 07-27 07-28 09-25 09-26 11-02 11-03 11-04 11-05
+site-years 1452 original flags 68 of which followed by a fall 28
+outage in change-year: 65 of 68 flags survive, 13 new; hits 29 of 78; fail
+outage in year before: 55 of 68 flags survive, 3 new; hits 27 of 58; fail
+NO LIST
